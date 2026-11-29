@@ -1,13 +1,11 @@
 // Research Methodology (MCCJ 521) — end-term question bank with model answers.
-// Built from the predicted final syllabus (quiz.syllabus), checked against Google Classroom on 23 Nov 2026:
-// Chapters 1–9 are taught (Ch 6 Section 2 = bivariate analysis; Ch 8 = research ethics; Ch 9 = drafting
-// research reports). Content analysis (Ch 7) was dropped from the final in class, so the bank is trimmed to
-// 9 must-read questions: one per remaining chapter plus a second for Chapter 6.
+// The 10 most likely questions. Content analysis (Ch 7) is dropped from the final; multivariate analysis,
+// taught in the last class, has its own question. Built from the course slides, handouts and set books.
 HUB.add('quizzes', {
  "id": "rm-final",
  "course": "research-methods",
  "title": "End-term — Research Methodology",
- "scope": "Predicted cumulative final: Chapters 1–9 except Chapter 7 (content analysis, dropped from the final) — research concepts, qualitative research and grounded theory, qualitative approaches, sampling, survey instruments, quantitative analysis (central tendency and bivariate tables), research ethics, and drafting reports and literature reviews. 10-mark questions in 3 parts.",
+ "scope": "Predicted cumulative final: Chapters 1–9 except Chapter 7 (content analysis, dropped) — research concepts, qualitative research and grounded theory, qualitative approaches, sampling, survey instruments, quantitative analysis (central tendency, bivariate and multivariate tables), research ethics, and drafting reports and literature reviews. 10-mark questions in 3 parts.",
  "format": "Broad questions (3 parts) with model answers",
  "notes": "resources/research-methods/rm-final-notes.html",
  "factors": {
@@ -16,7 +14,7 @@ HUB.add('quizzes', {
   "E": "1 = tied to a class exercise, worked example or named study (Whyte, Chaiken & Chaiken, BCS); 0.5 = generic example.",
   "F": "How cleanly it splits into 3–4-mark parts (define → explain/compare → apply or calculate)."
  },
- "probabilityNote": "Scores reflect the predicted final syllabus on the Exam plan tab. Chapters taught after the mid-term (5 Section 1, 6 Sections 1–2, 8, 9) carry the most weight. Chapter 7, content analysis, has been dropped from the final and is left out. Mid-term and quiz chapters stay in, at slightly lower weight, because this teacher's Juvenile Justice final re-examined every chapter of that course.",
+ "probabilityNote": "Scores reflect the predicted final syllabus on the Exam plan tab. The chapters taught last (bivariate and multivariate analysis, ethics, report writing) carry the most weight. Content analysis is dropped. Earlier chapters stay in at slightly lower weight because her finals are cumulative.",
  "topics": [
   {
    "id": "rm-research",
@@ -249,6 +247,16 @@ HUB.add('quizzes', {
    "why": "Defined with components and a full worked example (20 students' marks)."
   },
   {
+   "id": "rm-multi",
+   "group": "Ch 6 · Quantitative data analysis",
+   "name": "Multivariate analysis: control variables, three-variable tables, the elaboration model",
+   "S": 1,
+   "D": 1,
+   "E": 1,
+   "F": 1,
+   "why": "The last class taught: the natural next step after bivariate tables, with a calculation-style table and a clear four-outcome list."
+  },
+  {
    "id": "rm-ethics",
    "group": "Ch 8 · Research ethics",
    "name": "Research ethics: meaning, principles, informed consent, researcher accountability",
@@ -282,55 +290,8 @@ HUB.add('quizzes', {
  "mcq": [],
  "essays": [
   {
-   "id": "q5-survey",
-   "rank": 1,
-   "t": "rm-quest",
-   "covers": [
-    "rm-survey",
-    "rm-quest",
-    "rm-selfreport"
-   ],
-   "marks": 10,
-   "q": "Survey research, questionnaires and self-reports",
-   "parts": [
-    {
-     "marks": 3,
-     "q": "What is survey research? Why is it useful in criminology?",
-     "points": [
-      "Applies a standard instrument systematically to take measures from many units",
-      "Qualitative & quantitative",
-      "Descriptive, explanatory, exploratory, applied",
-      "People as units — respondents/informants"
-     ],
-     "model": "**Survey research** is a data collection method that applies a **standard instrument** in a **systematic** way to take measures from a **large number of units** (slides).\n\n### Why it is useful\n• Flexible methodology — useful for both qualitative and quantitative research.\n• Many purposes — descriptive, explanatory, exploratory and applied research.\n• People as units — optimum where people are the units of analysis, called respondents or informants.\n• Measuring crime — it captures victimisation and offending that never reach the police (the \"dark figure\").\n\n**Crime-analysis examples (slides):** the **National Crime Victimization Survey** and the **Uniform Crime Reports** — used to measure the extent of victimisation and to assess data on offenders and victims."
-    },
-    {
-     "marks": 4,
-     "q": "What are the suggested characteristics of good questionnaire items? Give an example of a poor item and its correction for each.",
-     "points": [
-      "Clarity",
-      "Short items",
-      "Avoid negative items",
-      "Avoid biased items/leading questions",
-      "Double-barrelled avoided"
-     ],
-     "model": "A **questionnaire** literally means a \"collection of questions\", used in both qualitative and quantitative research (slides).\n\n| Characteristic | Poor item | Better item |\n|---|---|---|\n| **Clarity** | \"Do you think the police are doing a good job?\" (which police, which job?) | \"How satisfied are you with how quickly Dhaka Metropolitan Police respond to emergency calls?\" |\n| **Short items** | \"Considering recent events and your experience of living in this area for the past several years, how would you…\" | \"How safe do you feel walking alone in your area after dark?\" |\n| **Avoid negative items** | \"The police should not be allowed to stop and search without a warrant.\" (respondents miss \"not\") | \"The police should need a warrant to stop and search.\" Agree / Disagree |\n| **Avoid biased items and leading terms** | \"Don't you agree that corrupt officers should be punished?\" | \"Should officers found guilty of taking bribes face criminal prosecution?\" |\n| **One question at a time** (no double-barrelled items) | \"Are the police honest and efficient?\" | Two separate items: honesty, then efficiency |\n\n(Maxfield & Babbie, pp. 237–240)"
-    },
-    {
-     "marks": 3,
-     "q": "What is a self-report survey? What does it emphasise?",
-     "points": [
-      "Respondents report crimes they committed (reported or not)",
-      "Widely used to analyse extent of crime",
-      "Emphasis on frequency and prevalence"
-     ],
-     "model": "A **self-report survey** is a tool where informants or respondents report the crimes **they themselves have committed** — whether or not those crimes were ever reported to formal law-enforcement agencies. It is widely used to analyse the extent of crime (slides).\n\n• Frequency — how often each person offends (e.g. 12 thefts a year).\n• Prevalence — what proportion of a group has offended at all (e.g. 30% of youth report shoplifting).\n\nSelf-reports are the main way to measure offending that never enters official records — Maxfield and Babbie also cite the National Survey on Drug Use and Health and Monitoring the Future (pp. 155–158)."
-    }
-   ]
-  },
-  {
    "id": "q-bivariate",
-   "rank": 2,
+   "rank": 1,
    "t": "rm-bivariate",
    "covers": [
     "rm-bivariate",
@@ -361,7 +322,7 @@ HUB.add('quizzes', {
       "Step 4: column percentages = cell ÷ column total × 100; each column sums to 100%",
       "Men: 80% victims, 20% not; women: 92% victims, 8% not; N = 100 each"
      ],
-     "model": "[flow] Five steps (Chapter 6, Section 2)\nIdentify IV and DV → Build the table (IV in columns, DV in rows) → Count raw frequencies and totals → Percentage each column → Interpret\n\n### Steps 1–3: raw frequencies\n| Victim of assault? | Men | Women | Total |\n|---|---|---|---|\n| Yes | 80 | 92 | 172 |\n| No | 20 | 8 | 28 |\n| Total | 100 | 100 | 200 |\n\n### Step 4: column percentages (cell ÷ column total × 100)\n| Victim of assault? | Men | Women |\n|---|---|---|\n| Yes | 80% | 92% |\n| No | 20 | 8 |\n| **100% (N) =** | **(100)** | **(100)** |\n\nWorking: 80 ÷ 100 × 100 = 80%; 20 ÷ 100 × 100 = 20%; 92 ÷ 100 × 100 = 92%; 8 ÷ 100 × 100 = 8%. Each column adds up to 100%, and the base (N) is shown under each column — the same layout as Maxfield & Babbie's Table 14.4."
+     "model": "[flow] Five steps (Chapter 6, Section 2)\nIdentify IV and DV → Build the table (IV in columns, DV in rows) → Count raw frequencies and totals → Percentage each column → Interpret\n\n### Steps 1–3: raw frequencies\n| Victim of assault? | Men | Women | Total |\n|---|---|---|---|\n| Yes | 80 | 92 | 172 |\n| No | 20 | 8 | 28 |\n| Total | 100 | 100 | 200 |\n\n### Step 4: column percentages (cell ÷ column total × 100)\n| Victim of assault? | Men | Women |\n|---|---|---|\n| Yes | 80% | 92% |\n| No | 20 | 8 |\n| **100% (N) =** | **(100)** | **(100)** |\n\nWorking: 80 ÷ 100 × 100 = 80%; 20 ÷ 100 × 100 = 20%; 92 ÷ 100 × 100 = 92%; 8 ÷ 100 × 100 = 8%. Each column adds up to 100%, and the base (N) is shown under each column — the same layout as Maxfield & Babbie's Table 14.4.\n\n[chart] Assault victimisation by sex (column percentages)\nWomen | 92 | 92%\nMen | 80 | 80%"
     },
     {
      "marks": 3,
@@ -372,7 +333,57 @@ HUB.add('quizzes', {
       "Larger percentage differences = stronger association",
       "Benefits: relative frequencies, comparison of unequal groups, trends easy to see"
      ],
-     "model": "### Interpretation\nRead the table by **percentaging down and comparing across**: 92% of women but 80% of men reported being assaulted — a **12-percentage-point difference**. In this sample, sex is associated with victimisation: women were more likely to be victims. The slides note that **the larger the percentage difference, the stronger the association**. (In Maxfield's Table 14.4, the gap in gun ownership was 42% of men vs 25% of women — 17 points.)\n\n### Benefits of percentage tables (slides)\n• Show the **relative frequency** of one variable across the categories of another, so trends and relationships are easy to spot\n• Converting raw counts to percentages lets you **compare groups of different sizes** (e.g. Maxfield's Table 14.5: 127 small-town vs 438 large-city newspapers)\n• Show how the dependent variable's distribution **changes with the independent variable**\n• Quick and easy to read and interpret\n\n**Caution:** an association in one sample does not by itself prove cause — a third variable may explain it."
+     "model": "### Interpretation\nRead the table by **percentaging down and comparing across**: 92% of women but 80% of men reported being assaulted — a **12-percentage-point difference**. In this sample, sex is associated with victimisation: women were more likely to be victims. The slides note that **the larger the percentage difference, the stronger the association**. (In Maxfield's Table 14.4, the gap in gun ownership was 42% of men vs 25% of women — 17 points.)\n\n### Benefits of percentage tables (slides)\n• Show the **relative frequency** of one variable across the categories of another, so trends and relationships are easy to spot\n• Converting raw counts to percentages lets you **compare groups of different sizes** (e.g. Maxfield's Table 14.5: 127 small-town vs 438 large-city newspapers)\n• Show how the dependent variable's distribution **changes with the independent variable**\n• Quick and easy to read and interpret\n\n**Caution:** an association in one sample does not by itself prove cause — a third variable may explain it.\n\n[key] \"Percentage down, compare across: the bigger the percentage-point gap between the columns, the stronger the association, but association alone is not causation.\""
+    }
+   ]
+  },
+  {
+   "id": "q-multivariate",
+   "rank": 2,
+   "t": "rm-multi",
+   "covers": [
+    "rm-multi",
+    "rm-bivariate",
+    "rm-unibi"
+   ],
+   "marks": 10,
+   "q": "Multivariate analysis: controlling for a third variable and the elaboration model",
+   "scenario": "A survey of 400 young adults in Dhaka (200 women, 200 men) finds that 60% of women but only 30% of men are afraid to walk alone at night. A colleague says: \"Maybe it isn't sex at all; women in our sample may simply live in more dangerous areas.\" You decide to control for the type of area (high-crime vs low-crime).",
+   "parts": [
+    {
+     "marks": 3,
+     "q": "What is multivariate analysis? How does it differ from univariate and bivariate analysis, and why do researchers need it?",
+     "points": [
+      "Analysis of three or more variables at the same time",
+      "Univariate (one variable) → bivariate (two) → multivariate (three or more)",
+      "Controls for a third (control/test) variable",
+      "Needed for causation: association, time order, non-spuriousness",
+      "Shows whether a bivariate relationship is real, spurious, explained or conditional"
+     ],
+     "model": "**Multivariate analysis** is the analysis of **three or more variables at the same time**, usually to see how the relationship between an independent and a dependent variable changes when a **third (control or test) variable** is held constant (Maxfield & Babbie, Ch 14; Bachman & Schutt, elaboration analysis).\n\n| | Univariate | Bivariate | Multivariate |\n|---|---|---|---|\n| **Variables** | One | Two | Three or more |\n| **Purpose** | Describe | Find an association | Test and explain the association |\n| **Typical tool** | Frequency table, mean, median | Percentage (cross-) table | Table with a control variable; multiple regression |\n| **Example** | % of the sample afraid at night | Fear by sex | Fear by sex, **controlling for area** |\n\n[flow] From one variable to three\nUnivariate: fear (describe) → Bivariate: sex → fear (association) → Multivariate: sex → fear, holding area constant (is it real?)\n\n### Why it is needed\nTo claim that X **causes** Y, three conditions must be met: **association** (they vary together), **time order** (X comes first), and **non-spuriousness** (no third variable produces both). A bivariate table only shows association. Multivariate analysis tests **non-spuriousness** and shows **how** or **for whom** a relationship holds."
+    },
+    {
+     "marks": 4,
+     "q": "Construct a multivariate (three-variable) percentage table for the data below and interpret it. Women: high-crime area 80 of 100 afraid, low-crime area 40 of 100. Men: high-crime area 50 of 100, low-crime area 10 of 100.",
+     "points": [
+      "Bivariate first: women 60%, men 30% (30-point gap)",
+      "Split by the control variable (area) into partial tables",
+      "IV (sex) in columns within each area; percentage down; compare across",
+      "High-crime: 80% vs 50%; low-crime: 40% vs 10%: gap stays 30 points",
+      "Replication: the relationship is real; area also has its own effect"
+     ],
+     "model": "### Step 1: the original bivariate table\n| Afraid at night? | Women | Men |\n|---|---|---|\n| Yes | 60% | 30% |\n| No | 40% | 70% |\n| **100% (N) =** | **(200)** | **(200)** |\n\nWomen: (80 + 40) ÷ 200 = 60%. Men: (50 + 10) ÷ 200 = 30%. A **30-point** gap.\n\n### Step 2: split by the control variable (area) into partial tables\n| Afraid at night? | High-crime: Women | High-crime: Men | Low-crime: Women | Low-crime: Men |\n|---|---|---|---|---|\n| Yes | 80% | 50% | 40% | 10% |\n| No | 20% | 50% | 60% | 90% |\n| **100% (N) =** | **(100)** | **(100)** | **(100)** | **(100)** |\n\n[chart] Afraid to walk alone at night, by sex and area\nWomen, high-crime area | 80 | 80%\nMen, high-crime area | 50 | 50%\nWomen, low-crime area | 40 | 40%\nMen, low-crime area | 10 | 10%\n\n### Step 3: interpret\n• **Within each area, the gap between women and men is still 30 points** (80 − 50 and 40 − 10). The original relationship **does not disappear** when area is held constant: this is **replication**. Sex really is associated with fear; the colleague's explanation is rejected.\n• **Area also has its own effect**: in both sexes, fear is 40 points higher in high-crime areas. Both variables matter.\n\n[tip] The same five steps as a bivariate table, done once **inside each category of the control variable**. Percentage **down** each column, compare **across**, then compare the partial gaps with the original gap."
+    },
+    {
+     "marks": 3,
+     "q": "Explain the elaboration model. What can happen to the original relationship when a control variable is introduced?",
+     "points": [
+      "Lazarsfeld's elaboration model (Columbia University)",
+      "Replication, explanation (spurious), interpretation (intervening), specification (conditional)",
+      "Antecedent vs intervening control variable",
+      "Statistical techniques: multiple regression, logistic regression; needs large samples"
+     ],
+     "model": "The **elaboration model** (Paul Lazarsfeld and colleagues, Columbia University) is the logic of multivariate tables: introduce a control variable and see what happens to the original relationship in the **partial tables**.\n\n| Outcome | Partial relationships | Meaning | Example |\n|---|---|---|---|\n| **Replication** | Same as the original in every partial | The relationship is real | Sex and fear (part b) |\n| **Explanation** | Disappear; control variable comes **before** X and Y (antecedent) | The original relationship was **spurious** | Ice-cream sales and assaults both rise with **hot weather** |\n| **Interpretation** | Disappear; control variable comes **between** X and Y (intervening) | The control variable is **how** X affects Y | Parental divorce → weak supervision → delinquency |\n| **Specification** | Hold in some partials, vanish in others | The relationship is **conditional** | Unemployment raises theft among young men but not older men |\n\n[flow] Explanation: a spurious relationship\nHot weather (antecedent) → more ice-cream sales AND more outdoor assaults → no link between ice-cream and assault once temperature is held constant\n\n[flow] Interpretation: an intervening variable\nParental divorce (X) → Weak supervision (intervening) → Delinquency (Y)\n\n**Other multivariate techniques:** multiple regression (several IVs predicting one DV), logistic regression (a yes/no DV such as re-offending), and factor analysis. **Limit:** each control splits the sample, so cells shrink quickly; multivariate tables need **large samples**.\n\n[key] \"A bivariate table shows that two variables go together; a multivariate table shows whether that link is real, spurious, explained by an intervening step, or true only for some groups.\""
     }
    ]
   },
@@ -408,7 +419,7 @@ HUB.add('quizzes', {
       "Confidentiality vs anonymity",
       "Consent letter: purpose, role, risks/benefits, contact, voluntary, withdraw any time, data use, confidentiality, publication"
      ],
-     "model": "| Principle (slides) | Meaning | Broken here |\n|---|---|---|\n| **Respect for persons** | Recognise autonomy; protect those with diminished autonomy; right to withdraw at any time | Children in custody have diminished autonomy and were not asked |\n| **Beneficence and non-maleficence** | Maximise benefits, minimise physical, psychological or social harm | Naming them could bring gang retaliation |\n| **Justice** | Fair selection; benefits and burdens shared equitably | A captive group is used because it is convenient |\n| **Informed consent** | Know the purpose, risks and benefits before agreeing; **special care for vulnerable groups such as children** | No guardian consent, no assent from the boys |\n| **Confidentiality** | Protect identities and data; **anonymity** is stronger — no identifying information collected at all | Secret recording and real nicknames |\n\n### Informed consent letter (reading)\n• What the project is about and the participant's role\n• Any **risks** and how participation contributes to the study\n• Whom to **contact** with questions\n• Participation is **voluntary**; they may **opt out before, during or after**\n• **How the data will be used**, stored and kept confidential (e.g. ID numbers instead of names, only the principal investigator has access)\n• Where results may be **published or presented**\n• A signed agreement statement — for children, a guardian's consent plus the child's assent"
+     "model": "| Principle (slides) | Meaning | Broken here |\n|---|---|---|\n| **Respect for persons** | Recognise autonomy; protect those with diminished autonomy; right to withdraw at any time | Children in custody have diminished autonomy and were not asked |\n| **Beneficence and non-maleficence** | Maximise benefits, minimise physical, psychological or social harm | Naming them could bring gang retaliation |\n| **Justice** | Fair selection; benefits and burdens shared equitably | A captive group is used because it is convenient |\n| **Informed consent** | Know the purpose, risks and benefits before agreeing; **special care for vulnerable groups such as children** | No guardian consent, no assent from the boys |\n| **Confidentiality** | Protect identities and data; **anonymity** is stronger — no identifying information collected at all | Secret recording and real nicknames |\n\n### Informed consent letter (reading)\n• What the project is about and the participant's role\n• Any **risks** and how participation contributes to the study\n• Whom to **contact** with questions\n• Participation is **voluntary**; they may **opt out before, during or after**\n• **How the data will be used**, stored and kept confidential (e.g. ID numbers instead of names, only the principal investigator has access)\n• Where results may be **published or presented**\n• A signed agreement statement — for children, a guardian's consent plus the child's assent\n\n[trap] **Anonymity ≠ confidentiality.** Anonymous: no identifying information is collected at all. Confidential: the researcher knows who said what but promises never to reveal it."
     },
     {
      "marks": 3,
@@ -419,7 +430,7 @@ HUB.add('quizzes', {
       "Nuremberg Code (1949), Declaration of Helsinki (1964); National Research Act (1974) → Common Rule → IRBs",
       "Milgram (1963): deception, no right to quit"
      ],
-     "model": "### Accountability of the researcher (slides)\n• **Integrity** — be honest; no fabricating, falsifying or plagiarising data\n• **Conflict of interest** — manage or disclose it\n• **Scientific validity** — a design that fits the question and is feasible\n• **Independent review** — studies with human subjects reviewed by an **Institutional Review Board (IRB)**\n• **Transparency** — open about methods and data\n\n### Why IRBs exist (reading)\nIn the **Tuskegee syphilis study** (US Public Health Service, 1932–1972), about 400 African American men with syphilis were never asked for consent and were denied penicillin once it became available; many died. Together with Nazi experiments (which led to the **Nuremberg Code, 1949** — participation must be voluntary) and the **Declaration of Helsinki (1964)**, such abuses led to the US **National Research Act (1974)** and the **Common Rule**, which requires institutions to have **IRBs**. **Milgram's (1963)** obedience study also shows the danger of deception and of refusing participants the right to quit.\n\n**Conclusion:** the supervisor is right — an IRB would require guardian consent, the boys' assent, open recording with permission and anonymised names."
+     "model": "### Accountability of the researcher (slides)\n• **Integrity** — be honest; no fabricating, falsifying or plagiarising data\n• **Conflict of interest** — manage or disclose it\n• **Scientific validity** — a design that fits the question and is feasible\n• **Independent review** — studies with human subjects reviewed by an **Institutional Review Board (IRB)**\n• **Transparency** — open about methods and data\n\n### Why IRBs exist (reading)\nIn the **Tuskegee syphilis study** (US Public Health Service, 1932–1972), about 400 African American men with syphilis were never asked for consent and were denied penicillin once it became available; many died. Together with Nazi experiments (which led to the **Nuremberg Code, 1947** — participation must be voluntary) and the **Declaration of Helsinki (1964)**, such abuses led to the US **National Research Act (1974)** and the **Common Rule**, which requires institutions to have **IRBs**. **Milgram's (1963)** obedience study also shows the danger of deception and of refusing participants the right to quit.\n\n**Conclusion:** the supervisor is right — an IRB would require guardian consent, the boys' assent, open recording with permission and anonymised names.\n\n[timeline] The cases and codes that created research ethics\n1932 | Tuskegee syphilis study begins (runs 40 years without consent)\n!1947 | Nuremberg Code after Nazi experiments: participation must be voluntary\n1963 | Milgram's obedience study: deception and distress\n1964 | Declaration of Helsinki (World Medical Association)\n1970 | Humphreys' Tearoom Trade: covert observation, privacy\n1971 | Zimbardo's Stanford Prison Experiment: stop when harm appears\n!1974 | US National Research Act → IRBs and the Common Rule\n1979 | Belmont Report: respect for persons, beneficence, justice"
     }
    ]
   },
@@ -444,7 +455,7 @@ HUB.add('quizzes', {
       "Research design (replicable); data analysis and interpretation",
       "Summary and conclusion; recommendations; further research; references/bibliography"
      ],
-     "model": "The handout calls the report \"the last, and for many, the most difficult step of the research process\": it tells the world what you did, found and concluded, in a **formal, academic style**, not a journalistic one.\n\n| Section | What it contains |\n|---|---|\n| **Title page** | Title, researcher's name, purpose (\"submitted in partial fulfilment of…\"), date |\n| **Contents; lists of tables and figures; acknowledgements** | Chapters and headings with pages; titles of tables and charts; thanks to supervisors and participants |\n| **Introduction** | Research setting, aims, objectives and rationale |\n| **Theoretical framework and literature review** | Background research, with every source recorded to avoid plagiarism |\n| **Research design** | Enough practical detail for anyone to **replicate** the study: methods, how many took part, how they were chosen, the tool, how data were analysed |\n| **Data analysis and interpretation** | Tables and charts for quantitative work; descriptive prose and quotations for qualitative work |\n| **Summary and conclusion** | Findings summed up and related to other research |\n| **Recommendations** | Clear actions for the client — here, for police leaders |\n| **Suggestions for further research** | Inconclusive results and new questions |\n| **References / bibliography** | All sources, in one citation style |"
+     "model": "The handout calls the report \"the last, and for many, the most difficult step of the research process\": it tells the world what you did, found and concluded, in a **formal, academic style**, not a journalistic one.\n\n| Section | What it contains |\n|---|---|\n| **Title page** | Title, researcher's name, purpose (\"submitted in partial fulfilment of…\"), date |\n| **Contents; lists of tables and figures; acknowledgements** | Chapters and headings with pages; titles of tables and charts; thanks to supervisors and participants |\n| **Introduction** | Research setting, aims, objectives and rationale |\n| **Theoretical framework and literature review** | Background research, with every source recorded to avoid plagiarism |\n| **Research design** | Enough practical detail for anyone to **replicate** the study: methods, how many took part, how they were chosen, the tool, how data were analysed |\n| **Data analysis and interpretation** | Tables and charts for quantitative work; descriptive prose and quotations for qualitative work |\n| **Summary and conclusion** | Findings summed up and related to other research |\n| **Recommendations** | Clear actions for the client — here, for police leaders |\n| **Suggestions for further research** | Inconclusive results and new questions |\n| **References / bibliography** | All sources, in one citation style |\n\n[flow] The standard order of a research report\nTitle page → Contents, lists, acknowledgements → Introduction → Literature review → Research design → Analysis and interpretation → Conclusion → Recommendations → References"
     },
     {
      "marks": 3,
@@ -455,7 +466,7 @@ HUB.add('quizzes', {
       "Summary vs synthesis vs evaluation",
       "Chronological, thematic, methodological organisation; introduction–body–conclusion"
      ],
-     "model": "A **literature review** is a review and discussion of the current published material on a topic. It **synthesises and evaluates** that material according to your research question and themes, showing what is being said, how sources compare and **where the gaps are**.\n\n**It is not** an annotated bibliography (sources summarised one by one with no connection), an essay that argues a point, or a list of summaries.\n\n| Skill | Meaning |\n|---|---|\n| Summary | Recap the important information of one source |\n| **Synthesis** | Re-organise and connect several sources |\n| Evaluation | Judge the worth of the research |\n\n### Three ways to organise it\n| Type | Organised by | Use when |\n|---|---|---|\n| Chronological | Publication date or history of the topic | Sequence matters |\n| Thematic | Topics or issues, general → specific | Several themes (e.g. procedural justice, community policing, trust in Bangladesh) |\n| Methodological | The methods of the researchers | Methods matter most |\n\n**Structure:** a short introduction (topic, significance, research question, scope) → body (themes, analysis, gaps, flaws) → conclusion (main contributions, gaps, future research)."
+     "model": "A **literature review** is a review and discussion of the current published material on a topic. It **synthesises and evaluates** that material according to your research question and themes, showing what is being said, how sources compare and **where the gaps are**.\n\n**It is not** an annotated bibliography (sources summarised one by one with no connection), an essay that argues a point, or a list of summaries.\n\n| Skill | Meaning |\n|---|---|\n| Summary | Recap the important information of one source |\n| **Synthesis** | Re-organise and connect several sources |\n| Evaluation | Judge the worth of the research |\n\n### Three ways to organise it\n| Type | Organised by | Use when |\n|---|---|---|\n| Chronological | Publication date or history of the topic | Sequence matters |\n| Thematic | Topics or issues, general → specific | Several themes (e.g. procedural justice, community policing, trust in Bangladesh) |\n| Methodological | The methods of the researchers | Methods matter most |\n\n**Structure:** a short introduction (topic, significance, research question, scope) → body (themes, analysis, gaps, flaws) → conclusion (main contributions, gaps, future research).\n\n[triangle] Three skills in a literature review (handout)\nSummary | recap one source\nSynthesis | connect several sources by theme\nEvaluation | judge their worth and find the gaps\n= Review"
     },
     {
      "marks": 3,
@@ -471,8 +482,55 @@ HUB.add('quizzes', {
    ]
   },
   {
-   "id": "q-freq",
+   "id": "q5-survey",
    "rank": 5,
+   "t": "rm-quest",
+   "covers": [
+    "rm-survey",
+    "rm-quest",
+    "rm-selfreport"
+   ],
+   "marks": 10,
+   "q": "Survey research, questionnaires and self-reports",
+   "parts": [
+    {
+     "marks": 3,
+     "q": "What is survey research? Why is it useful in criminology?",
+     "points": [
+      "Applies a standard instrument systematically to take measures from many units",
+      "Qualitative & quantitative",
+      "Descriptive, explanatory, exploratory, applied",
+      "People as units — respondents/informants"
+     ],
+     "model": "**Survey research** is a data collection method that applies a **standard instrument** in a **systematic** way to take measures from a **large number of units** (slides).\n\n### Why it is useful\n• Flexible methodology — useful for both qualitative and quantitative research.\n• Many purposes — descriptive, explanatory, exploratory and applied research.\n• People as units — optimum where people are the units of analysis, called respondents or informants.\n• Measuring crime — it captures victimisation and offending that never reach the police (the \"dark figure\").\n\n**Crime-analysis examples (slides):** the **National Crime Victimization Survey** and the **Uniform Crime Reports** — used to measure the extent of victimisation and to assess data on offenders and victims.\n\n[flow] The survey research process\nDefine the problem → Choose the sample → Design the questionnaire → Pre-test (pilot) → Administer (face to face, phone, mail, online) → Code and analyse → Report\n\n[chart] Response rates: how good is good enough? (Babbie)\n70% or more | 70 | very good\n60% | 60 | good\n50% | 50 | adequate for analysis"
+    },
+    {
+     "marks": 4,
+     "q": "What are the suggested characteristics of good questionnaire items? Give an example of a poor item and its correction for each.",
+     "points": [
+      "Clarity",
+      "Short items",
+      "Avoid negative items",
+      "Avoid biased items/leading questions",
+      "Double-barrelled avoided"
+     ],
+     "model": "A **questionnaire** literally means a \"collection of questions\", used in both qualitative and quantitative research (slides).\n\n| Characteristic | Poor item | Better item |\n|---|---|---|\n| **Clarity** | \"Do you think the police are doing a good job?\" (which police, which job?) | \"How satisfied are you with how quickly Dhaka Metropolitan Police respond to emergency calls?\" |\n| **Short items** | \"Considering recent events and your experience of living in this area for the past several years, how would you…\" | \"How safe do you feel walking alone in your area after dark?\" |\n| **Avoid negative items** | \"The police should not be allowed to stop and search without a warrant.\" (respondents miss \"not\") | \"The police should need a warrant to stop and search.\" Agree / Disagree |\n| **Avoid biased items and leading terms** | \"Don't you agree that corrupt officers should be punished?\" | \"Should officers found guilty of taking bribes face criminal prosecution?\" |\n| **One question at a time** (no double-barrelled items) | \"Are the police honest and efficient?\" | Two separate items: honesty, then efficiency |\n\n(Maxfield & Babbie, pp. 237–240)"
+    },
+    {
+     "marks": 3,
+     "q": "What is a self-report survey? What does it emphasise?",
+     "points": [
+      "Respondents report crimes they committed (reported or not)",
+      "Widely used to analyse extent of crime",
+      "Emphasis on frequency and prevalence"
+     ],
+     "model": "A **self-report survey** is a tool where informants or respondents report the crimes **they themselves have committed** — whether or not those crimes were ever reported to formal law-enforcement agencies. It is widely used to analyse the extent of crime (slides).\n\n• Frequency — how often each person offends (e.g. 12 thefts a year).\n• Prevalence — what proportion of a group has offended at all (e.g. 30% of youth report shoplifting).\n\nSelf-reports are the main way to measure offending that never enters official records — Maxfield and Babbie also cite the National Survey on Drug Use and Health and Monitoring the Future (pp. 155–158).\n\n[tip] **Chaiken & Chaiken (1982)** surveyed about 2,200 inmates by self-report and found that a small group of \"violent predators\" committed many offences of many kinds: the classic proof that self-reports reveal crime that official records miss."
+    }
+   ]
+  },
+  {
+   "id": "q-freq",
+   "rank": 6,
    "t": "rm-freq",
    "covers": [
     "rm-freq",
@@ -514,21 +572,22 @@ HUB.add('quizzes', {
       "Mean = 32/20 = 1.6",
       "Positively skewed; most have 0–2"
      ],
-     "model": "| Measure | Working | Answer |\n|---|---|---|\n| **Mode** | Highest frequency is 7, for \"1 arrest\" | **1** |\n| **Median** | n = 20, so the average of the 10th and 11th values. Cumulative counts: 0 → 4; 1 → 11. Both the 10th and 11th values are 1 | **1** |\n| **Mean** | Σ(x·f) = 0×4 + 1×7 + 2×5 + 3×2 + 4×1 + 5×1 = 0+7+10+6+4+5 = 32; 32 ÷ 20 | **1.6** |\n\n**Interpretation:** a typical respondent has about one prior arrest, and 80% have two or fewer. The mean (1.6) is higher than the median and mode (1) because a few respondents with 4–5 arrests pull it up, so the distribution is **positively skewed**. This echoes Chaiken and Chaiken's finding that a small minority of offenders account for a large share of crime."
+     "model": "| Measure | Working | Answer |\n|---|---|---|\n| **Mode** | Highest frequency is 7, for \"1 arrest\" | **1** |\n| **Median** | n = 20, so the average of the 10th and 11th values. Cumulative counts: 0 → 4; 1 → 11. Both the 10th and 11th values are 1 | **1** |\n| **Mean** | Σ(x·f) = 0×4 + 1×7 + 2×5 + 3×2 + 4×1 + 5×1 = 0+7+10+6+4+5 = 32; 32 ÷ 20 | **1.6** |\n\n**Interpretation:** a typical respondent has about one prior arrest, and 80% have two or fewer. The mean (1.6) is higher than the median and mode (1) because a few respondents with 4–5 arrests pull it up, so the distribution is **positively skewed**. This echoes Chaiken and Chaiken's finding that a small minority of offenders account for a large share of crime.\n\n[trap] Never use the mean for categories (use the mode); sort before finding the median; with even n, average the two middle values; one outlier pulls the mean, not the median."
     }
    ]
   },
   {
    "id": "q4-methods",
-   "rank": 6,
+   "rank": 7,
    "t": "rm-nonprob",
    "covers": [
     "rm-sampbasic",
-    "rm-nonprob",
-    "rm-stratclus"
+    "rm-srssys",
+    "rm-stratclus",
+    "rm-nonprob"
    ],
    "marks": 10,
-   "q": "Probability and non-probability sampling methods",
+   "q": "Sampling: probability vs non-probability, the four probability methods with calculations, and non-probability methods",
    "parts": [
     {
      "marks": 3,
@@ -542,31 +601,33 @@ HUB.add('quizzes', {
     },
     {
      "marks": 4,
-     "q": "Explain convenience, purposive, snowball and quota sampling, with the main limitation of each.",
+     "q": "Explain the four probability sampling methods. Select 60 of the 600 inmates systematically, and allocate a proportional stratified sample of 200 from 2,000 students.",
+     "points": [
+      "Simple random: equal chance, lottery or random numbers",
+      "Systematic: k = N ÷ n; random start; periodicity risk",
+      "Stratified: strata, random within each; proportional allocation",
+      "Cluster: random groups; single- or two-stage",
+      "Show the calculations"
+     ],
+     "model": "| Method | How it works | Strength | Weakness |\n|---|---|---|---|\n| **Simple random** | Every member has an **equal** chance; names drawn by lottery or random numbers | Easy, low bias | Needs a full list; can be unlucky |\n| **Systematic** | Random start, then every **k-th** name (k = N ÷ n) | Quick; spread evenly | Biased if the list has a pattern matching k (periodicity) |\n| **Stratified** | Divide into groups (**strata**), then sample randomly within each | Every subgroup represented; more accurate | You must know the strata |\n| **Cluster** | Randomly select whole **groups** (wards, jails), then all or some members | Cheap for spread-out populations | Higher sampling error |\n\n### Systematic sampling: 60 of 600 inmates\n| Step | Working |\n|---|---|\n| Sampling interval | k = N ÷ n = 600 ÷ 60 = **10** |\n| Random start | a random number between 1 and 10, say **7** |\n| Sample | 7, 17, 27, 37 … 597 → **60 inmates** |\n| Risk | If every 10th name on the register is a ward leader, the sample is biased: shuffle or check the list first |\n\n### Proportional stratified sampling: 200 of 2,000 students (10%)\n| Stratum (department) | Population | 10% sample |\n|---|---|---|\n| Criminology | 600 | 60 |\n| Sociology | 500 | 50 |\n| Anthropology | 400 | 40 |\n| Others | 500 | 50 |\n| **Total** | **2,000** | **200** |\n\n[chart] Stratified allocation: sample size per department\nCriminology | 60 | 60\nSociology | 50 | 50\nOthers | 50 | 50\nAnthropology | 40 | 40\n\n[flow] Two-stage cluster sampling\nPopulation divided into clusters (Dhaka wards) → Stage 1: randomly select 10 wards → Stage 2: randomly select households within each chosen ward"
+    },
+    {
+     "marks": 3,
+     "q": "Briefly explain convenience, purposive, snowball and quota sampling, with the main limitation of each.",
      "points": [
       "Convenience: accessibility/availability; quick; weakest generalisability",
       "Purposive: researcher judgement; experts; researcher bias",
       "Snowball: referrals; hidden populations; biased by initial network",
       "Quota: preset subgroup proportions; non-random within quota"
      ],
-     "model": "| Method | How it works | Best used for | Key limitation |\n|---|---|---|---|\n| **Convenience (available subjects)** | People are selected because they are easy to reach and available | Pilot studies, exploratory work, tight budgets | Weakest generalisability; highly biased |\n| **Purposive (judgemental)** | The researcher selects people who fit the study goals, using prior knowledge of the population | Experts or people with unique traits — e.g. senior investigators of cyber cases | High risk of researcher bias; hard to generalise |\n| **Snowball (chain-referral)** | Start with one or a few subjects, then ask them to identify others | Hidden, rare or sensitive groups — drug users, sex workers; useful when the researcher is an outsider | The sample is shaped by the first contacts' network |\n| **Quota** | Fill preset numbers or proportions of subgroups (e.g. 50 men, 50 women; age bands) | Surveys needing basic demographic balance without a full list | Selection within each quota is non-random, so hidden bias remains |\n\n[chart] Generalisability (rough ranking, higher = better)\nQuota | 3 | Best of the four\nPurposive | 2 | Depends on judgement\nSnowball | 2 | Network-bound\nConvenience | 1 | Weakest"
-    },
-    {
-     "marks": 3,
-     "q": "What is cluster sampling? How is two-stage cluster sampling done?",
-     "points": [
-      "Groups (clusters) rather than individuals selected at random",
-      "Pre-existing groups: regions, academic sessions",
-      "Whole cluster, or two-stage: random clusters then random units",
-      "Pros: economical for dispersed populations; Cons: higher sampling error"
-     ],
-     "model": "In **cluster sampling**, **groups rather than individual units** are selected at random — usually pre-existing groups such as regions, wards, police-station areas or students of an academic session (slides).\n\n[flow] Two-stage cluster sampling\nPopulation divided into clusters (Dhaka wards) → Stage 1: randomly select clusters (10 wards) → Stage 2: randomly select households within each chosen ward\n\n• Single-stage — every unit in the chosen clusters is included.\n• Two-stage — clusters are chosen at random, then units are chosen at random within them.\n• Pros — economical and logistically easier for vast, geographically dispersed populations; no full national list of people is needed.\n• Cons — people within a cluster tend to be similar, so it can introduce **greater sampling error** than other methods.\n\nLarge crime surveys use **multistage cluster sampling with stratification** — the British Crime Survey and the NCVS (Maxfield & Babbie, pp. 217–222)."
+     "model": "| Method | How it works | Best used for | Key limitation |\n|---|---|---|---|\n| **Convenience (available subjects)** | People are selected because they are easy to reach and available | Pilot studies, exploratory work, tight budgets | Weakest generalisability; highly biased |\n| **Purposive (judgemental)** | The researcher selects people who fit the study goals, using prior knowledge of the population | Experts or people with unique traits — e.g. senior investigators of cyber cases | High risk of researcher bias; hard to generalise |\n| **Snowball (chain-referral)** | Start with one or a few subjects, then ask them to identify others | Hidden, rare or sensitive groups — drug users, sex workers; useful when the researcher is an outsider | The sample is shaped by the first contacts' network |\n| **Quota** | Fill preset numbers or proportions of subgroups (e.g. 50 men, 50 women; age bands) | Surveys needing basic demographic balance without a full list | Selection within each quota is non-random, so hidden bias remains |\n\n[chart] Generalisability (rough ranking, higher = better)\nQuota | 3 | Best of the four\nPurposive | 2 | Depends on judgement\nSnowball | 2 | Network-bound\nConvenience | 1 | Weakest\n\n[trap] **Quota** looks like stratified (both use groups), but quota is **non-random** inside each group: stratified = probability, quota = non-probability. In systematic sampling, **only the start** is random."
     }
-   ]
+   ],
+   "scenario": "A researcher wants to survey inmates of Kashimpur Central Jail (N = 600) about prison violence, and also to study 2,000 university students in four departments. For hidden groups such as drug users, she needs another approach."
   },
   {
    "id": "q2-coding",
-   "rank": 7,
+   "rank": 8,
    "t": "rm-coding",
    "covers": [
     "rm-coding",
@@ -584,7 +645,7 @@ HUB.add('quizzes', {
       "Axial: reconnects categories (Strauss & Corbin)",
       "Selective: systematic coding around core concept"
      ],
-     "model": "**Coding** is the process of both *categorising* qualitative data and *describing the implications and details* of those categories (slides). Charmaz calls it \"simply the process of categorizing and sorting data\"; codes \"summarize, synthesize, and sort many observations\" (Bryman & Burgess, 1994, p. 5). Coding is the link between raw data and concepts.\n\n| Stage | What the researcher does | Gang-recruitment example |\n|---|---|---|\n| **1. Open coding** | Reads the data in minute detail, line by line, and labels everything to develop initial categories — \"breaking down, examining, comparing, conceptualising and categorising data\" (Strauss & Corbin, 1990) | Labels such as \"older brother\", \"money for food\", \"phone gift\", \"protection from bullies\" |\n| **2. Axial coding** | Puts the data back together by making connections between categories — causes, conditions, strategies and consequences | Links \"family neglect\" (condition) → \"older peers offer belonging\" (strategy) → \"running errands for the gang\" (consequence) |\n| **3. Selective coding** | Codes systematically with respect to one **core concept** and looks for further evidence of it | Core category: \"recruitment as gradual belonging\" |\n\n[flow] From data to theory\nRaw transcripts → Open codes → Categories → Axial links → Core category → Grounded theory\n\n**Note:** the slides mention open and selective coding; adding axial coding (Strauss & Corbin, 1990) shows wider reading."
+     "model": "**Coding** is the process of both *categorising* qualitative data and *describing the implications and details* of those categories (slides). Charmaz calls it \"simply the process of categorizing and sorting data\"; codes \"summarize, synthesize, and sort many observations\" (Bryman & Burgess, 1994, p. 5). Coding is the link between raw data and concepts.\n\n| Stage | What the researcher does | Gang-recruitment example |\n|---|---|---|\n| **1. Open coding** | Reads the data in minute detail, line by line, and labels everything to develop initial categories — \"breaking down, examining, comparing, conceptualising and categorising data\" (Strauss & Corbin, 1990) | Labels such as \"older brother\", \"money for food\", \"phone gift\", \"protection from bullies\" |\n| **2. Axial coding** | Puts the data back together by making connections between categories — causes, conditions, strategies and consequences | Links \"family neglect\" (condition) → \"older peers offer belonging\" (strategy) → \"running errands for the gang\" (consequence) |\n| **3. Selective coding** | Codes systematically with respect to one **core concept** and looks for further evidence of it | Core category: \"recruitment as gradual belonging\" |\n\n[flow] From data to theory\nRaw transcripts → Open codes → Categories → Axial links → Core category → Grounded theory\n\n**Note:** the slides mention open and selective coding; adding axial coding (Strauss & Corbin, 1990) shows wider reading.\n\n[cycle] The grounded-theory cycle (Glaser & Strauss, 1967)\nCollect data → Code → Compare constantly → Write memos → Theoretical sampling\n= Repeat until saturation"
     },
     {
      "marks": 3,
@@ -612,7 +673,7 @@ HUB.add('quizzes', {
   },
   {
    "id": "q1-intro",
-   "rank": 8,
+   "rank": 9,
    "t": "rm-terms",
    "covers": [
     "rm-research",
@@ -643,7 +704,7 @@ HUB.add('quizzes', {
       "IV manipulated/categorised; DV affected/measured; control held constant",
       "Example: education (IV) → income (DV)"
      ],
-     "model": "### Concept\nA **concept** is an abstract idea or general notion that represents a phenomenon. It cannot be observed directly. Examples from the slides are \"justice\", \"gender equality\", \"poverty\" and \"freedom\". In criminology, \"fear of crime\", \"delinquency\" and \"police legitimacy\" are concepts.\n\n### Variable\nA **variable** is a measurable representation of a concept that can vary or change from one case to another. Research turns concepts into variables so they can be measured. For example, the concept \"poverty\" can become the variable \"monthly household income in taka\", and \"delinquency\" can become \"number of self-reported offences in the past 12 months\".\n\n### Types of variables\n| Type | Meaning | Example: does education affect income? |\n|---|---|---|\n| **Independent variable (IV)** | The variable manipulated or categorised to observe its effect — the presumed cause | Education level (SSC, HSC, graduate) |\n| **Dependent variable (DV)** | The variable affected or measured — the outcome | Monthly income |\n| **Control variable** | Held constant so that the IV–DV relationship is not distorted, which protects validity | Age, sex or type of job |\n\n[flow] How a concept becomes data\nConcept (poverty) → Variable (household income) → Indicator (taka per month) → Data from respondents\n\n**Criminology example:** in a study of whether school drop-out leads to juvenile offending in Dhaka, *drop-out status* is the IV, *number of offences* is the DV, and *age* and *family income* can be controlled."
+     "model": "### Concept\nA **concept** is an abstract idea or general notion that represents a phenomenon. It cannot be observed directly. Examples from the slides are \"justice\", \"gender equality\", \"poverty\" and \"freedom\". In criminology, \"fear of crime\", \"delinquency\" and \"police legitimacy\" are concepts.\n\n### Variable\nA **variable** is a measurable representation of a concept that can vary or change from one case to another. Research turns concepts into variables so they can be measured. For example, the concept \"poverty\" can become the variable \"monthly household income in taka\", and \"delinquency\" can become \"number of self-reported offences in the past 12 months\".\n\n### Types of variables\n| Type | Meaning | Example: does education affect income? |\n|---|---|---|\n| **Independent variable (IV)** | The variable manipulated or categorised to observe its effect — the presumed cause | Education level (SSC, HSC, graduate) |\n| **Dependent variable (DV)** | The variable affected or measured — the outcome | Monthly income |\n| **Control variable** | Held constant so that the IV–DV relationship is not distorted, which protects validity | Age, sex or type of job |\n\n[flow] How a concept becomes data\nConcept (poverty) → Variable (household income) → Indicator (taka per month) → Data from respondents\n\n**Criminology example:** in a study of whether school drop-out leads to juvenile offending in Dhaka, *drop-out status* is the IV, *number of offences* is the DV, and *age* and *family income* can be controlled.\n\n[flow] From an idea to evidence: the ladder of terms\nConcept (abstract idea) → Variable (measurable form) → Hypothesis (testable prediction) → Data → Theory (explanation tested many times)"
     },
     {
      "marks": 3,
@@ -660,7 +721,7 @@ HUB.add('quizzes', {
   },
   {
    "id": "q3-ethno",
-   "rank": 9,
+   "rank": 10,
    "t": "rm-ethno",
    "covers": [
     "rm-ethno",
@@ -691,7 +752,7 @@ HUB.add('quizzes', {
       "Doc's influence; rivalry with Chick",
       "Anonymity issues"
      ],
-     "model": "*Street Corner Society: The Social Structure of an Italian Slum* (Whyte, 1943) studied \"Cornerville\", an Italian-American slum in Boston, and is the critical case of ethnography on the slides.\n\n### Methodological features\n| Feature | What Whyte did | Why it mattered |\n|---|---|---|\n| **Overt participant observation** | His identity as a researcher was not hidden | More ethical; people knew why he was there |\n| **Key informant strategy** | Relied on a local leader, \"Doc\", for both access and rapport | Doc opened doors and vouched for him |\n| **Long-term immersion** | Lived in the community for roughly four years | Built trust and saw everyday patterns (corner boys vs college boys) |\n\n### Criticisms\n| Criticism | Problem |\n|---|---|\n| **Engaging in illegal activities** | To gain deeper insight he took part in vote fraud (repeat voting) and was drawn into racketeering — ethically and legally questionable |\n| **Doc's influence on the work** | Seeing the community through one informant risks bias; Doc's rivalry with **Chick**, his local opponent, may have coloured the account |\n| **Anonymity issues** | Pseudonyms did not fully hide people — the community and Doc could be identified |\n\n**Conclusion:** the study shows ethnography's strength (rich insider understanding) and its risks (over-involvement, informant bias and ethics)."
+     "model": "*Street Corner Society: The Social Structure of an Italian Slum* (Whyte, 1943) studied \"Cornerville\", an Italian-American slum in Boston, and is the critical case of ethnography on the slides.\n\n### Methodological features\n| Feature | What Whyte did | Why it mattered |\n|---|---|---|\n| **Overt participant observation** | His identity as a researcher was not hidden | More ethical; people knew why he was there |\n| **Key informant strategy** | Relied on a local leader, \"Doc\", for both access and rapport | Doc opened doors and vouched for him |\n| **Long-term immersion** | Lived in the community for roughly four years | Built trust and saw everyday patterns (corner boys vs college boys) |\n\n### Criticisms\n| Criticism | Problem |\n|---|---|\n| **Engaging in illegal activities** | To gain deeper insight he took part in vote fraud (repeat voting) and was drawn into racketeering — ethically and legally questionable |\n| **Doc's influence on the work** | Seeing the community through one informant risks bias; Doc's rivalry with **Chick**, his local opponent, may have coloured the account |\n| **Anonymity issues** | Pseudonyms did not fully hide people — the community and Doc could be identified |\n\n**Conclusion:** the study shows ethnography's strength (rich insider understanding) and its risks (over-involvement, informant bias and ethics).\n\n[flow] Gold's (1958) participant observation roles, from most involved to least\nComplete participant (covert) → Participant-as-observer (Whyte) → Observer-as-participant → Complete observer"
     },
     {
      "marks": 3,
@@ -702,13 +763,13 @@ HUB.add('quizzes', {
       "\"What it is like\"",
       "Methods: interviews, observations, personal narratives"
      ],
-     "model": "**Phenomenology** is a qualitative approach that explores how individuals **experience and make sense of phenomena**. It focuses on the **subjective meanings** people attach to their lived experiences, rather than objective explanations or cause-and-effect relationships. Researchers explore \"what it is like\" to experience something, capturing the richness and depth of individual perspectives (slides).\n\n**Methods:** interviews, observations and personal narratives.\n\n**Example:** \"What is it like to be a mother whose son has been forcibly disappeared?\" The answer is meaning, emotion and daily experience, not a cause."
+     "model": "**Phenomenology** is a qualitative approach that explores how individuals **experience and make sense of phenomena**. It focuses on the **subjective meanings** people attach to their lived experiences, rather than objective explanations or cause-and-effect relationships. Researchers explore \"what it is like\" to experience something, capturing the richness and depth of individual perspectives (slides).\n\n**Methods:** interviews, observations and personal narratives.\n\n**Example:** \"What is it like to be a mother whose son has been forcibly disappeared?\" The answer is meaning, emotion and daily experience, not a cause.\n\n| | Ethnography | Phenomenology | Case study |\n|---|---|---|---|\n| **Focus** | A group's culture in its natural setting | Lived experience: \"what it is like\" | One or a few cases in depth |\n| **Main method** | Participant observation, field notes, key informants | In-depth interviews, narratives | Many sources: documents, interviews, observation |\n| **Example** | Whyte's *Street Corner Society* | Mothers of forcibly disappeared sons | One juvenile court in Dhaka |"
     }
    ]
   }
  ],
  "syllabus": {
-  "intro": "She has not announced the final syllabus yet (checked in Google Classroom on 23 November 2026). Teaching now runs to Chapter 9. This prediction follows her Juvenile Justice final syllabus, which listed every chapter in teaching order with book pages, slides and the supporting materials she had posted.",
+  "intro": "Content analysis (Chapter 7) has been dropped from the final, and multivariate analysis was taught in the last class. This prediction follows her Juvenile Justice final syllabus, which listed every chapter in teaching order with book pages, slides and the supporting materials she had posted.",
   "rows": [
    {
     "ch": "Ch 1 · Research concepts & terminology",
@@ -775,6 +836,14 @@ HUB.add('quizzes', {
     "why": "Expect a percentage-table calculation — the slides end with one"
    },
    {
+    "ch": "Ch 6 · Multivariate analysis",
+    "when": "The last class",
+    "topics": "Univariate vs bivariate vs multivariate; control (test) variables; three-variable percentage tables; the elaboration model: replication, explanation (spurious), interpretation (intervening), specification",
+    "reading": "Class slides + the multivariate section of Maxfield & Babbie Ch 14, after bivariate analysis; Bachman & Schutt (5th ed.) elaboration analysis",
+    "likelihood": "Very likely",
+    "why": "The most recent class; it extends the bivariate calculation"
+   },
+   {
     "ch": "Ch 7 · Content analysis (dropped)",
     "when": "Class 11 · after the mid-term",
     "topics": "Definition; advantages and disadvantages; manifest vs latent ('Ring a ring o' roses'); reliability (stability, reproducibility, accuracy); validity (face, predictive, semantic); 8 steps",
@@ -809,11 +878,11 @@ HUB.add('quizzes', {
   ]
  },
  "planMethod": [
-  "<b>Check Classroom and predict the syllabus</b> from her past syllabi, the course outline, the slides, the readings and the matching book pages (table above).",
+  "<b>Drop what is out</b>: content analysis (Chapter 7) is no longer in the final.",
+  "<b>Add what is new</b>: multivariate analysis was the last class, so it gets its own question, right after the bivariate table it builds on.",
   "<b>Score every topic</b> (0–100) from syllabus certainty, definitions, class exercises and format fit — see the Probability analysis tab.",
-  "<b>Build exam-shaped questions</b> — 10 marks in 3 parts (4 + 3 + 3) — each mixing 2–3 topics of one chapter, as a real paper does.",
-  "<b>Keep 9</b>: one question from each of the 8 examinable chapters (content analysis is dropped), plus a second from Chapter 6, which has two sections and two calculation types. Post-mid-term chapters come first.",
-  "<b>Weight topics by score²</b> to measure how much of the syllabus the 9 questions cover."
+  "<b>Keep the 10 most likely</b>: the newest material first (bivariate, multivariate, ethics, report writing), then the chapters with calculations or class exercises (surveys, central tendency, sampling, coding), then Chapters 1 and 3.",
+  "<b>Build exam-shaped answers</b> — 10 marks in 3 parts — each with a table, a worked calculation or a diagram you can copy."
  ],
  "answerTips": [
   "<b>Match marks to length</b>: a 3-mark part = definition + 3–4 explained points; a 4-mark part = definition + a table or list + an example.",
@@ -830,6 +899,6 @@ HUB.add('quizzes', {
    8
   ],
   "each": 10,
-  "scope": "The plan assumes a cumulative final like this teacher's Juvenile Justice paper, which listed every chapter of the course. Content analysis (Ch 7) has been dropped, so 7–8 questions fall over 8 chapters: about one question per chapter, plus room for a second from Chapter 6. The 9 questions give you one strong question for each remaining chapter, plus a second for Chapter 6."
+  "scope": "The plan assumes a cumulative final like this teacher's Juvenile Justice paper. With content analysis dropped and multivariate analysis added, 7–8 questions fall over 8 chapters. The 10 questions cover every remaining chapter, with three on Chapter 6 (central tendency, bivariate and multivariate tables) because each comes with a calculation."
  }
 });

@@ -5,13 +5,6 @@ HUB.add(
   {
     course: 'research-methods',
     type: 'Notes',
-    title: 'Must-read: the 10 most likely final answers (both courses) — with diagrams',
-    desc: 'Start here. Four Research Methodology answers (content analysis is dropped from the final) and six Cyber Crime answers built on the teacher\'s question concepts, each written as a full 10-mark answer with the diagram, chart or table worth drawing in the exam.',
-    file: 'resources/final-must-reads.html',
-  },
-  {
-    course: 'research-methods',
-    type: 'Notes',
     title: 'End-term notes in plain language — Research Methodology (all chapters)',
     desc: 'The predicted final syllabus with verified page ranges (content analysis now dropped), every chapter explained simply (terms, grounded theory and coding, ethnography, sampling, surveys and questionnaires, central tendency and bivariate percentage tables with worked calculations, research ethics, drafting reports and literature reviews), a comparison sheet, names to remember and exam traps. Printable to PDF.',
     file: 'resources/research-methods/rm-final-notes.html',
@@ -208,10 +201,17 @@ HUB.add(
   'resources',
   {
     course: 'cyber-crime',
-    type: 'Notes',
-    title: 'Must-read: the 10 most likely final answers (both courses) — with diagrams',
-    desc: 'Start here. Six Cyber Crime answers built on the teacher\'s question concepts (insider leaks, forensic tools and deleted data, MAC/IMEI, criminological theory, prosecution under Bangladesh law, cross-border cases, AI-driven attacks) plus four Research Methodology answers, each written as a full 10-mark answer with the diagram, chart or table worth drawing in the exam.',
-    file: 'resources/final-must-reads.html',
+    type: 'Slides',
+    title: 'NEW deck — Cybercrime and Criminological Theory (129 slides, PDF)',
+    desc: 'Latest course material: theory families, trait theories, social learning and differential association, rational choice, labeling, situational crime prevention, technology-facilitated sexual violence, space transition theory and routine activity theory. Questions 4, 11, 12 and 13 in the exam bank follow it.',
+    file: 'resources/cyber-crime/slides/criminology-theory-and-cyber-crime.pdf',
+  },
+  {
+    course: 'cyber-crime',
+    type: 'Slides',
+    title: 'NEW deck — Cyber Laws and Strategies of Bangladesh (28 slides, PDF)',
+    desc: 'Latest course material: ICT Act 2006 to the Cyber Security Act 2026, Personal Data Protection Act 2026, Telecommunication (Amendment) Act 2026, Pornography Control Act 2012, Gambling Prevention Act 2026, national strategy, ICT Roadmap 2025–30, treaties, forums and Interpol. Questions 5, 6, 9 and 10 in the exam bank follow it.',
+    file: 'resources/cyber-crime/slides/cyber-laws-and-strategies-bd.pdf',
   },
   {
     course: 'cyber-crime',
@@ -258,8 +258,8 @@ HUB.add(
   {
     course: 'cyber-crime',
     type: 'Slides',
-    title: 'Mid-term deck — Cyber Crime and Security (optional for the final)',
-    desc: 'Mid-term deck: cybercrime typology, attacks, phishing, CIA, cyber defence, crime-as-a-service. Not expected in the final. Opens in Google Drive.',
+    title: 'Mid-term deck — Cyber Crime and Security (revise: concept 8)',
+    desc: 'Mid-term deck: cybercrime typology, attacks, phishing, CIA, cyber defence, crime-as-a-service. The teacher listed the mid-term questions as question concept 8, so revise it (exam bank question 8). Opens in Google Drive.',
     url: 'https://drive.google.com/file/d/10u2rqVk8PddsuJ0emCsB--fOrPKO0WUE/view?usp=sharing',
   },
   {

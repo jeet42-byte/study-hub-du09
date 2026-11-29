@@ -413,6 +413,12 @@
   //   "| a | b |" lines                  table, first row is the header
   //   "[chart] Title" + "Label | 12 | shown text" lines   horizontal bar chart (one series)
   //   "[flow] Caption" + "A → B → C"     step diagram
+  //   "[triangle] Caption" + 3 "Label | note" lines (+ "= centre")       three-corner diagram
+  //   "[cycle] Caption" + "A → B → C" (+ "= centre")                  repeating cycle
+  //   "[timeline] Caption" + "When | what" lines ("!" marks a key line) timeline
+  //   "[layers] Caption" + "Label | note" lines, outermost first        nested layers
+  //   "[hub] Caption" + "= centre" + "Label | note" lines               hub and partners
+  //   "[tip] text" / "[trap] text" / "[key] text"                       callout box
   // "**bold**" works inline, and a short label before " — " in a list item is bolded.
   function inline(text) {
     return U.esc(text).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
@@ -448,6 +454,79 @@
     </figure>`;
   }
 
+  // "Label | note" → [label, note]
+  const split2 = (l) => {
+    const i = l.indexOf('|');
+    return i < 0 ? [l.trim(), ''] : [l.slice(0, i).trim(), l.slice(i + 1).trim()];
+  };
+  const caption = (line, tag) => {
+    const c = line.replace(tag, '').trim();
+    return c ? `<figcaption>${inline(c)}</figcaption>` : '';
+  };
+  const labelBox = (cls, [label, note]) =>
+    `<div class="${cls}"><b>${inline(label)}</b>${note ? `<small>${inline(note)}</small>` : ''}</div>`;
+
+  // [triangle] Caption / three "Label | note" lines (top, bottom-left, bottom-right) / optional "= centre word"
+  function triangle(lines) {
+    const centre = (lines.find((l) => l.startsWith('=')) || '').replace(/^=\s*/, '');
+    const pts = lines.slice(1).filter((l) => !l.startsWith('=')).map(split2);
+    return `<figure class="viz tri">${caption(lines[0], '[triangle]')}
+      <div class="tri-grid">
+        ${labelBox('tri-top', pts[0] || ['', ''])}
+        <svg class="tri-svg" viewBox="0 0 200 120" aria-hidden="true"><polygon points="100,8 12,112 188,112" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="3" stroke-linejoin="round"/>
+          <circle cx="100" cy="8" r="6" fill="var(--accent)"/><circle cx="12" cy="112" r="6" fill="var(--accent)"/><circle cx="188" cy="112" r="6" fill="var(--accent)"/>
+          ${centre ? `<text x="100" y="86" text-anchor="middle" font-size="17" font-weight="800" fill="var(--accent)">${U.esc(centre)}</text>` : ''}</svg>
+        ${labelBox('tri-left', pts[1] || ['', ''])}
+        ${labelBox('tri-right', pts[2] || ['', ''])}
+      </div></figure>`;
+  }
+
+  // [cycle] Caption / "A → B → C" (or one step per line) / optional "= centre"
+  function cycle(lines) {
+    const centre = (lines.find((l) => l.startsWith('=')) || '').replace(/^=\s*/, '');
+    const steps = lines.slice(1).filter((l) => !l.startsWith('=')).join(' → ').split('→').map((x) => x.trim()).filter(Boolean);
+    return `<figure class="viz cycle">${caption(lines[0], '[cycle]')}
+      ${centre ? `<div class="cycle-centre">${inline(centre)}</div>` : ''}
+      <ol class="cycle-steps">${steps.map((s) => `<li>${inline(s)}</li>`).join('')}</ol>
+      <div class="cycle-back" aria-hidden="true">↺ back to step 1</div></figure>`;
+  }
+
+  // [timeline] Caption / "When | what happened" lines; prefix a line with "!" to highlight it
+  function timeline(lines) {
+    return `<figure class="viz tline">${caption(lines[0], '[timeline]')}<ol>${lines
+      .slice(1)
+      .map((l) => {
+        const hot = l.startsWith('!');
+        const [when, what] = split2(hot ? l.slice(1) : l);
+        return `<li class="${hot ? 'hot' : ''}"><span class="when">${inline(when)}</span><span>${inline(what)}</span></li>`;
+      })
+      .join('')}</ol></figure>`;
+  }
+
+  // [layers] Caption / "Label | note" lines from the outermost layer to the core
+  function layers(lines) {
+    const items = lines.slice(1).map(split2);
+    const nest = (i) => (i >= items.length ? '' : `<div class="layer${i === items.length - 1 ? ' core' : ''}">${labelBox('layer-label', items[i])}${nest(i + 1)}</div>`);
+    return `<figure class="viz layers">${caption(lines[0], '[layers]')}${nest(0)}</figure>`;
+  }
+
+  // [hub] Caption / "= centre" / "Label | note" lines for the partners around it
+  function hubFig(lines) {
+    const centre = (lines.find((l) => l.startsWith('=')) || '').replace(/^=\s*/, '');
+    const nodes = lines.slice(1).filter((l) => !l.startsWith('=')).map(split2);
+    return `<figure class="viz hub">${caption(lines[0], '[hub]')}
+      <div class="hub-centre">${inline(centre)}</div>
+      <div class="hub-nodes">${nodes.map((n) => labelBox('hub-node', n)).join('')}</div></figure>`;
+  }
+
+  // [tip] / [trap] / [key] one-paragraph callouts
+  function callout(lines) {
+    const m = lines[0].match(/^\[(tip|trap|key)\]\s*/);
+    const label = { tip: 'Exam tip', trap: 'Trap', key: 'Write this line' }[m[1]];
+    const body = [lines[0].slice(m[0].length), ...lines.slice(1)].filter(Boolean).map(inline).join('<br>');
+    return `<div class="callout ${m[1]}"><span class="callout-label">${label}</span>${body}</div>`;
+  }
+
   function table(lines) {
     const rows = lines
       .filter((l) => !/^\|[\s:|-]+\|$/.test(l))
@@ -481,6 +560,12 @@
         if (!lines.length) return head;
         if (lines[0].startsWith('[chart]')) return head + chart(lines);
         if (lines[0].startsWith('[flow]')) return head + flow(lines);
+        if (lines[0].startsWith('[triangle]')) return head + triangle(lines);
+        if (lines[0].startsWith('[cycle]')) return head + cycle(lines);
+        if (lines[0].startsWith('[timeline]')) return head + timeline(lines);
+        if (lines[0].startsWith('[layers]')) return head + layers(lines);
+        if (lines[0].startsWith('[hub]')) return head + hubFig(lines);
+        if (/^\[(tip|trap|key)\]/.test(lines[0])) return head + callout(lines);
         if (lines.every((l) => l.startsWith('|'))) return head + table(lines);
         const whole = asList(lines);
         if (whole) return head + whole;
