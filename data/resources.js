@@ -203,14 +203,14 @@ HUB.add(
     course: 'cyber-crime',
     type: 'Slides',
     title: 'NEW deck — Cybercrime and Criminological Theory (129 slides, PDF)',
-    desc: 'Latest course material: theory families, trait theories, social learning and differential association, rational choice, labeling, situational crime prevention, technology-facilitated sexual violence, space transition theory and routine activity theory. Questions 4, 11, 12 and 13 in the exam bank follow it.',
+    desc: 'Latest course material: theory families, trait theories, social learning and differential association, rational choice, labeling, situational crime prevention, technology-facilitated sexual violence, space transition theory and routine activity theory. Questions 4 and 10 in the exam bank follow it.',
     file: 'resources/cyber-crime/slides/criminology-theory-and-cyber-crime.pdf',
   },
   {
     course: 'cyber-crime',
     type: 'Slides',
     title: 'NEW deck — Cyber Laws and Strategies of Bangladesh (28 slides, PDF)',
-    desc: 'Latest course material: ICT Act 2006 to the Cyber Security Act 2026, Personal Data Protection Act 2026, Telecommunication (Amendment) Act 2026, Pornography Control Act 2012, Gambling Prevention Act 2026, national strategy, ICT Roadmap 2025–30, treaties, forums and Interpol. Questions 5, 6, 9 and 10 in the exam bank follow it.',
+    desc: 'Latest course material: ICT Act 2006 to the Cyber Security Act 2026, Personal Data Protection Act 2026, Telecommunication (Amendment) Act 2026, Pornography Control Act 2012, Gambling Prevention Act 2026, national strategy, ICT Roadmap 2025–30, treaties, forums and Interpol. Questions 5, 6 and 9 in the exam bank follow it.',
     file: 'resources/cyber-crime/slides/cyber-laws-and-strategies-bd.pdf',
   },
   {

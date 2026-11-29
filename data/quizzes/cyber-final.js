@@ -1,12 +1,11 @@
-// Cyber Crime and Security (MCCJ 525) — end-term scenario question bank.
-// Questions 1–8 answer the eight question concepts the teacher announced in class (4 technical +
-// 4 non-technical questions on the paper). Questions 9–13 come from the two newest decks
-// ("Cybercrime and Criminological Theory"; "Cyber Laws and Strategies of BD"); 14–21 are earlier deck questions.
+// Cyber Crime and Security (MCCJ 525) — end-term scenario question bank: 10 questions.
+// Questions 1–8 answer the eight question concepts the teacher announced in class; 9 (cyber laws of
+// Bangladesh) and 10 (technology-facilitated sexual violence) are the most likely extras from the newest decks.
 HUB.add('quizzes', {
  "id": "cyber-final",
  "course": "cyber-crime",
  "title": "End-term — Cyber Crime and Security",
- "scope": "Final: the three final-term decks (digital forensics, AI in criminal investigation, government data protection) plus the two newest decks (Cybercrime and Criminological Theory; Cyber Laws and Strategies of Bangladesh). Scenario-based: 8 questions, 4 technical and 4 non-technical, answer 5, 10 marks each. Questions 1–8 answer the teacher's eight question concepts.",
+ "scope": "Final: the three final-term decks plus the two newest decks (Cybercrime and Criminological Theory; Cyber Laws and Strategies of Bangladesh). Scenario-based: 8 questions, 4 technical and 4 non-technical, answer 5, 10 marks each. Questions 1–8 answer the teacher's eight question concepts; 9–10 are the two most likely extras.",
  "format": "Scenario-based questions with answers",
  "notes": "resources/cyber-crime/cyber-final-notes.html",
  "factors": {
@@ -15,13 +14,12 @@ HUB.add('quizzes', {
   "E": "1 = converts naturally into a real-world incident scenario (the exam format); 0.5 = needs a stretch.",
   "F": "How cleanly it splits into 2–3 scenario parts (define → apply → recommend)."
  },
- "probabilityNote": "Questions 1–8 come straight from the question concepts the teacher announced, so they score highest. Questions 9–13 cover the two newest decks (criminology theory, cyber law and strategy), which the concepts draw on. Questions 14–21 are the earlier deck questions, kept as a safety net.",
+ "probabilityNote": "Questions 1–8 come straight from the teacher's announced concepts. Questions 9 (cyber laws of Bangladesh) and 10 (technology-facilitated sexual violence) are the largest sections of the two newest decks that no concept names directly, so they are the most likely extra questions.",
  "planMethod": [
-  "<b>Start from the teacher's eight concepts</b>: questions 1–8 each answer one concept, in the teacher's order (insider leak; tools and deleted data; the whole investigation with MAC and IMEI; criminological theory and offender psychology; gambling/pornography law with the investigation; the cross-border IO; the AI-driven attack; the mid-term).",
-  "<b>Structure answers on the slides</b>: the theory answers follow the 'Cybercrime and Criminological Theory' deck (routine activity and VIVA, rational choice, social learning and differential association, space transition, labeling, SCP, trait theories); the law answers follow the 'Cyber Laws and Strategies of BD' deck (Cyber Security Act 2026, Gambling Prevention Act 2026, Pornography Control Act 2012, PDPA 2026, Telecom Amendment 2026, treaties, Interpol).",
-  "<b>Fill the gaps</b>: questions 9–13 cover new-deck sections no concept names directly (cyber laws and their criticism; national and international strategy; TFSV; space transition with routine activity; labeling with SCP).",
-  "<b>Keep a safety net</b>: questions 14–21 are earlier deck questions (chain of custody, mobile, imaging, raids, cloud, email, government data).",
-  "<b>Split by type</b>: technical = 1, 2, 3, 7; non-technical = 4, 5, 6, 9–13; question 8 mixes both."
+  "<b>Start from the teacher's eight concepts</b>: questions 1–8 answer them one by one, in the teacher's order.",
+  "<b>Structure answers on the slides</b>: the theory answers follow the 'Cybercrime and Criminological Theory' deck; the law answers follow the 'Cyber Laws and Strategies of BD' deck.",
+  "<b>Add the two most likely extras</b>: question 9 (the Cyber Security Act 2026, PDPA 2026, Telecom Amendment 2026 and their criticisms) and question 10 (technology-facilitated sexual violence), the biggest new-deck sections not covered by a concept. Space transition and labeling theory are folded into question 4; national strategy, treaties and Interpol into question 6.",
+  "<b>Ten questions only</b>: technical = 1, 2, 3, 7; non-technical = 4, 5, 6, 9, 10; question 8 (mid-term) mixes both."
  ],
  "answerTips": [
   "<b>Three parts, three blocks</b>: label (a), (b), (c); a 3-mark part ≈ one solid paragraph or a short table, a 4-mark part ≈ a numbered list with explanation and a diagram.",
@@ -598,9 +596,10 @@ HUB.add('quizzes', {
       "Rational choice: cost–benefit, bounded rationality, choice-structuring properties",
       "Social learning (Akers: 4 concepts) and differential association (Sutherland)",
       "Space transition theory (Jaishankar, 2008)",
-      "Strain (Merton, Agnew)"
+      "Strain (Merton, Agnew)",
+      "Labeling theory (Becker): primary → secondary deviance"
      ],
-     "model": "Theories of criminology explain **why people commit crimes**, **how societies define and respond to crime**, and **what shapes crime rates over time** (slides). Four families appear on the slides:\n\n| Family | Theories | Core idea |\n|---|---|---|\n| **Classical and choice** | Classical (Beccaria, Bentham), rational choice, routine activity | Free will; crime when rewards outweigh risks and opportunity exists |\n| **Biological and psychological (trait)** | Biosocial, personality, low self-control | Individual traits interact with environment |\n| **Sociological** | Strain/anomie, social learning, differential association, social control, social disorganisation | Society and peers shape offending |\n| **Critical, labeling, developmental** | Labeling (Becker), conflict, feminist, life-course | Labels, power and turning points |\n\n### 1. Routine activity theory (Cohen & Felson, 1979): the best fit\n[triangle] Crime happens when three elements converge in time and space\nMotivated offender | jobless youth wanting quick money\nSuitable target | new MFS users who trust a \"bKash officer\"\nNo capable guardian | no verification, weak awareness, little online policing\n= CRIME\n\nThe target's suitability is judged by **VIVA**: **Value** (money in an MFS account), **Inertia** (a digital transfer has no weight), **Visibility** (numbers and profiles are public online), **Access** (anyone can call or message). Guardians online are technical (OTP warnings, fraud monitoring) and personal (the user's own awareness).\n\n### 2. Rational choice (Cornish & Clarke, 1986)\nThe scammer weighs **extrinsic benefits** (money) and **intrinsic benefits** (thrill) against **formal risks** (arrest) and **informal risks** (loss of respect). Low effort, low risk, high reward → he chooses the crime. Decisions are made with **bounded rationality**: limited time and information. The slides separate **criminal involvement** (willingness to offend, shaped by learning and morals) from the **criminal event** (the specific call, shaped by the situation).\n\n### 3. Social learning and differential association\n| Akers' 4 concepts | In the village group |\n|---|---|\n| **Differential association** | He spends time with peers who run scams |\n| **Definitions** | He learns that scamming is \"smart business\" (neutralising definitions) |\n| **Differential reinforcement** | Rewards (money, status) outweigh punishment |\n| **Imitation / modelling** | He copies the scripts and tone of successful seniors |\n\nSutherland: criminal behaviour is **learned in intimate groups**: both the **techniques** (the script) and the **motives and rationalisations**; a person offends because of an **excess of definitions favourable** to law-breaking.\n\n### 4. Space transition theory (Jaishankar, 2008)\nPeople behave differently when they move from physical space to cyberspace: **identity flexibility, dissociative anonymity and lack of deterrence** let men who would never rob anyone face to face cheat strangers by phone (proposition 2), and the \"visit and exit\" nature of cyberspace helps them escape (proposition 4).\n\n### 5. Strain (Merton; Agnew)\nSociety stresses financial success but **legitimate means are blocked** (unemployment, debt), creating pressure that pushes young men towards illegal means."
+     "model": "Theories of criminology explain **why people commit crimes**, **how societies define and respond to crime**, and **what shapes crime rates over time** (slides). Four families appear on the slides:\n\n| Family | Theories | Core idea |\n|---|---|---|\n| **Classical and choice** | Classical (Beccaria, Bentham), rational choice, routine activity | Free will; crime when rewards outweigh risks and opportunity exists |\n| **Biological and psychological (trait)** | Biosocial, personality, low self-control | Individual traits interact with environment |\n| **Sociological** | Strain/anomie, social learning, differential association, social control, social disorganisation | Society and peers shape offending |\n| **Critical, labeling, developmental** | Labeling (Becker), conflict, feminist, life-course | Labels, power and turning points |\n\n### 1. Routine activity theory (Cohen & Felson, 1979): the best fit\n[triangle] Crime happens when three elements converge in time and space\nMotivated offender | jobless youth wanting quick money\nSuitable target | new MFS users who trust a \"bKash officer\"\nNo capable guardian | no verification, weak awareness, little online policing\n= CRIME\n\nThe target's suitability is judged by **VIVA**: **Value** (money in an MFS account), **Inertia** (a digital transfer has no weight), **Visibility** (numbers and profiles are public online), **Access** (anyone can call or message). Guardians online are technical (OTP warnings, fraud monitoring) and personal (the user's own awareness).\n\n### 2. Rational choice (Cornish & Clarke, 1986)\nThe scammer weighs **extrinsic benefits** (money) and **intrinsic benefits** (thrill) against **formal risks** (arrest) and **informal risks** (loss of respect). Low effort, low risk, high reward → he chooses the crime. Decisions are made with **bounded rationality**: limited time and information. The slides separate **criminal involvement** (willingness to offend, shaped by learning and morals) from the **criminal event** (the specific call, shaped by the situation).\n\n### 3. Social learning and differential association\n| Akers' 4 concepts | In the village group |\n|---|---|\n| **Differential association** | He spends time with peers who run scams |\n| **Definitions** | He learns that scamming is \"smart business\" (neutralising definitions) |\n| **Differential reinforcement** | Rewards (money, status) outweigh punishment |\n| **Imitation / modelling** | He copies the scripts and tone of successful seniors |\n\nSutherland: criminal behaviour is **learned in intimate groups**: both the **techniques** (the script) and the **motives and rationalisations**; a person offends because of an **excess of definitions favourable** to law-breaking.\n\n### 4. Space transition theory (Jaishankar, 2008)\nPeople behave differently when they move from physical space to cyberspace: **identity flexibility, dissociative anonymity and lack of deterrence** let men who would never rob anyone face to face cheat strangers by phone (proposition 2), and the \"visit and exit\" nature of cyberspace helps them escape (proposition 4).\n\n### 5. Strain (Merton; Agnew)\nSociety stresses financial success but **legitimate means are blocked** (unemployment, debt), creating pressure that pushes young men towards illegal means.\n\n### 6. Labeling theory (Becker, *Outsiders*, 1963)\nPublicly labeling someone deviant can push him into a criminal identity. If a boy caught on his first scam call is shamed as a \"fraudster\" and thrown out of school, he may accept the label and move from **primary deviance** (a minor first act) to **secondary deviance** (a criminal career). Turgeman-Goldschmidt found the same with young people labeled \"hackers\".\n\n[flow] From primary to secondary deviance (Lemert, Becker)\nPrimary deviance (first scam call) → Others label him \"fraudster\" → He internalises the label → Secondary deviance (full-time scammer)\n\n[tip] For full marks, name at least three theories, each with its author and year, and apply each one to the scenario in a sentence."
     },
     {
      "marks": 3,
@@ -720,9 +719,10 @@ HUB.add('quizzes', {
       "Jurisdiction, slow MLA, different laws",
       "Encryption, VPNs, crypto mixers",
       "Budapest Convention (2001) — Bangladesh not a party",
-      "UN Convention against Cybercrime (2024): 24/7 assistance, e-evidence sharing"
+      "UN Convention against Cybercrime (2024): 24/7 assistance, e-evidence sharing",
+      "Bangladesh's national, bilateral and multilateral cooperation"
      ],
-     "model": "| Challenge | Why it matters |\n|---|---|\n| **Jurisdiction** | Data and the suspect are outside Bangladesh's legal reach |\n| **Slow MLA, different laws** | Months per request; the act may not be a crime abroad |\n| **Technology** | Encryption, VPNs, disappearing messages, crypto mixers |\n\n**Frameworks from the slides:** the **Budapest Convention (2001)** harmonises laws and sets up real-time cooperation networks, but Bangladesh is not a party; the **UN Convention against Cybercrime (2024)** is the first comprehensive global treaty, with **24/7 law-enforcement assistance and cross-border e-evidence sharing**.\n\n[key] \"Preserve fast through providers and Interpol, prove formally through mutual legal assistance, and follow the money through financial intelligence units.\""
+     "model": "| Challenge | Why it matters |\n|---|---|\n| **Jurisdiction** | Data and the suspect are outside Bangladesh's legal reach |\n| **Slow MLA, different laws** | Months per request; the act may not be a crime abroad |\n| **Technology** | Encryption, VPNs, disappearing messages, crypto mixers |\n\n**Frameworks from the slides:** the **Budapest Convention (2001)** harmonises laws and sets up real-time cooperation networks, but Bangladesh is not a party; the **UN Convention against Cybercrime (2024)** is the first comprehensive global treaty, with **24/7 law-enforcement assistance and cross-border e-evidence sharing**.\n\n| Bangladesh's own cooperation (law and strategy deck) | Detail |\n|---|---|\n| **National** | Cyber Security Act 2026, Cybersecurity Framework 2026–2030, 37 critical information infrastructures, Bangladesh Bank's NIST/ISO 27001 framework; CERT/CSIRT, industry and academia working together |\n| **Bilateral** | KOICA (AI and cybersecurity), Estonia (CERT operations, cyber diplomacy), Lithuania (cybersecurity, fintech) |\n| **Multilateral** | UNDP, EU Digital Services Act alignment; Interpol operations such as HAECHI and Synergia; FIRST for incident-response teams |\n\n[key] \"Preserve fast through providers and Interpol, prove formally through mutual legal assistance, and follow the money through financial intelligence units.\""
     }
    ]
   },
@@ -870,55 +870,8 @@ HUB.add('quizzes', {
    ]
   },
   {
-   "id": "q-strategy",
-   "rank": 10,
-   "t": "n-strategy",
-   "covers": [
-    "n-strategy",
-    "f-crossborder"
-   ],
-   "marks": 10,
-   "q": "Anti-cybercrime strategies: national strategy, international treaties, Interpol and Bangladesh's collaboration",
-   "scenario": "After a wave of ransomware attacks on banks and a large leak of citizens' NID data, the government asks you to recommend a national and international strategy against cybercrime.",
-   "parts": [
-    {
-     "marks": 3,
-     "q": "Explain Bangladesh's national strategy against cybercrime.",
-     "points": [
-      "National Digital Strategy: DPI, connectivity, policy/tax, workforce/AI, cybersecurity and quantum readiness",
-      "Cybersecurity Framework 2026–2030; 37 CIIs; quantum-safe",
-      "ICT Roadmap 2025–30: nine pillars",
-      "Bangladesh Bank framework (NIST, ISO 27001); CERT/CSIRT, academia, industry"
-     ],
-     "model": "### National Digital Strategy (slides)\n| Pillar | What it means |\n|---|---|\n| **Digital public infrastructure and governance** | Interoperable payments, digital ID, data exchange, government workflows (ICT Division Reform Roadmap 2025–2030) |\n| **Connectivity and rural inclusion** | Affordable broadband, smartphones, rural ICT training |\n| **Policy and tax reform** | Five-year ICT tax framework; laws such as the PDPA |\n| **Workforce and AI readiness** | Upskilling for AI and digital roles |\n| **Cybersecurity and quantum readiness** | **Cybersecurity Framework 2026–2030**; protect **37 critical information infrastructures**; crypto-agility and quantum-safe architectures |\n\n[hub] ICT Roadmap for Bangladesh 2025–30: nine pillars\n= ICT Roadmap 2025–30\n1. Empowering citizens | digital access, service delivery\n2. Efficient government | digital governance, workflows\n3. Enabling businesses | digital economy, startups\n4. Interoperable DPI | scalable digital public infrastructure\n5. Connectivity | broadband, cloud, 5G\n6. Policy and governance | cybersecurity, AI and data governance\n7. AI-driven upskilling | workforce transformation\n8. Independent Data and AI Authority | constitutional, free from government control\n9. Ethical AI (UNESCO AI RAM) | transparency, accountability, inclusion\n\n**Financial sector:** Bangladesh Bank's **Cybersecurity Framework** for banks follows **NIST and ISO 27001**; cybersecurity was only about **7–8% of Tk 2,300 crore** banking IT investment in 2024, so spending must rise, with BIBM and universities doing practical research."
-    },
-    {
-     "marks": 4,
-     "q": "Which international treaties, forums and Interpol mechanisms support the fight against cybercrime?",
-     "points": [
-      "UN Convention against Cybercrime 2024; Budapest Convention 2001; Malabo Convention 2014",
-      "Forums: Global Cybersecurity Forum, WEF Centre for Cybersecurity, FIRST",
-      "Interpol: pure vs cyber-enabled crime; Knowledge Exchange; Collaborative Platform; IGCI Singapore; CyberEx",
-      "Operations: Serengeti, Synergia, Storm Makers II, HAECHI; crypto tracing"
-     ],
-     "model": "| Treaty | Key point |\n|---|---|\n| **UN Convention against Cybercrime (2024)** | First comprehensive global criminal-justice treaty on cybercrime: international cooperation, **24/7 law-enforcement assistance**, cross-border **e-evidence sharing** |\n| **Budapest Convention (2001)** | Council of Europe; the most influential foundation treaty: harmonises laws on fraud, hacking and child exploitation; real-time cooperation networks |\n| **Malabo Convention (2014)** | African Union: e-commerce, data privacy and cybersecurity laws across Africa |\n\n| Forum | Role |\n|---|---|\n| **Global Cybersecurity Forum (Riyadh)** | Policymakers, industry and NGOs on shared priorities, child protection, workforce |\n| **WEF Centre for Cybersecurity** | Public–private partnerships against systemic and AI-driven risks |\n| **FIRST** | Brings together CSIRTs to share vulnerabilities and coordinate incident response |\n\n[hub] Interpol against cybercrime\n= INTERPOL\nDual threat approach | pure cybercrime (attacks on systems) and cyber-enabled crime (fraud, extortion, trafficking)\nCybercrime Knowledge Exchange | open to police, governments and specialists (non-police information)\nCybercrime Collaborative Platform – Operation | restricted, for active investigations\nIGCI Singapore and CyberEx | innovation centre and expert groups studying AI misuse and defence\nOperations | Serengeti, Synergia, Storm Makers II, HAECHI: disrupt networks, seize assets\nCrypto tracing | blockchain analysis support and training for member countries"
-    },
-    {
-     "marks": 3,
-     "q": "How is Bangladesh collaborating nationally and internationally on cybersecurity and AI readiness?",
-     "points": [
-      "National: legal frameworks, CII protection, Bangladesh Bank, CERT/CSIRT + academia + industry",
-      "Bilateral: KOICA, Estonia, Lithuania",
-      "Multilateral: UNDP, EU DSA alignment, India's Q-safe committee",
-      "AI: AI RAM report, UNESCO/UNDP/EU, WAICO observer, Bangla models"
-     ],
-     "model": "| Level | Collaboration (slides) |\n|---|---|\n| **National** | Cyber Security Act 2026 and Cybersecurity Framework 2026–2030; 37 CIIs; Bangladesh Bank framework; coordination among agencies, **CERT/CSIRT** bodies, industry and academia on response, recovery and talent |\n| **Bilateral** | **KOICA** (Korea): AI talent, AI-based cybersecurity, DPI; **Estonia**: cyber resilience, CERT operations, cyber diplomacy; **Lithuania**: IT, cybersecurity, fintech |\n| **Multilateral and regional** | UNDP; alignment with the EU's **Digital Services Act**; learning from India's **Q-safe** expert committee |\n| **AI readiness** | ICT Division, MoFA and Ministry of Science and Technology with a2i; **AI Readiness Assessment Methodology (RAM) report**; partners UNESCO, UNDP and the EU; human-rights-centred AI resolutions at the UN; observer in the **World AI Cooperation Organization (WAICO)**; Bangla open-source models |\n\n[key] \"No country can fight cybercrime alone: strong national law and institutions must be linked to treaties, Interpol channels and CSIRT networks so that evidence, intelligence and expertise cross borders as fast as criminals do.\""
-    }
-   ]
-  },
-  {
    "id": "q-tfsv",
-   "rank": 11,
+   "rank": 10,
    "t": "n-tfsv",
    "covers": [
     "n-tfsv",
@@ -961,487 +914,6 @@ HUB.add('quizzes', {
      "model": "[triangle] Prevention through routine activity theory (slides)\nOffender-focused | reduce motivation: education on consent, deterrent punishment\nVictim-focused | reduce vulnerability: digital safety advice\nCommunity-focused | increase capable guardianship: platforms, police, peers\n= TFSV\n\n### Victim-focused safety steps (slides)\n• Screen calls; block abusers and deactivate accounts if needed.\n• Change passwords and mobile numbers; protect privacy settings.\n• Factory-reset phones to remove spyware; look for GPS trackers and hidden cameras.\n• Avoid sharing explicit images; be cautious with unknown dating contacts.\n\n[tip] Before deleting anything, **preserve the evidence** (screenshots with URL and time, the group link, the fake profile IDs): a factory reset or deletion can destroy what the police need.\n\n### Legal and institutional response\n| Response | Use it for |\n|---|---|\n| **Cyber Security Act 2026** | Online sexual harassment and **revenge pornography** |\n| **Pornography Control Act 2012** | Producing, storing or distributing the images (cognizable, non-bailable) |\n| **Police Cyber Support for Women (PCSW)**, CID, CTTC | Complaints, take-down, investigation |\n| **Platform reporting and hash-matching** | Rapid removal and blocking of re-uploads |\n\n[key] \"Criminal law matters, but the slides conclude that transformative social and cultural change for gender equality is needed to give women equal digital citizenship.\""
     }
    ]
-  },
-  {
-   "id": "q-stt",
-   "rank": 12,
-   "t": "n-stt",
-   "covers": [
-    "n-stt",
-    "t-theory"
-   ],
-   "marks": 10,
-   "q": "Space transition theory and routine activity theory in cyberspace",
-   "scenario": "A shy, well-respected office clerk who never breaks rules offline is found running an anonymous page that posts hate messages and revenge images, and that cheats buyers in online sales.",
-   "parts": [
-    {
-     "marks": 4,
-     "q": "Explain space transition theory and its seven propositions, applying them to this case.",
-     "points": [
-      "Jaishankar, 2008: people behave differently when moving between physical space and cyberspace",
-      "Seven propositions",
-      "Apply: repressed behaviour, anonymity, escape, closed society",
-      "Criticism: some propositions hard to test"
-     ],
-     "model": "**Space transition theory** (Jaishankar, 2008) explains \"the nature of the behaviour of persons who bring out their conforming and non-conforming behaviour in the physical space and cyberspace… people behave differently when they move from one space to another.\" It is among the most cited theories in cyber criminology.\n\n| # | Proposition | Applied to the clerk |\n|---|---|---|\n| 1 | People with **repressed criminal behaviour** offline offend online, which their **status and position** would stop offline | A respected clerk would never do this at the office |\n| 2 | **Identity flexibility, dissociative anonymity and lack of deterrence** give the choice to offend | Anonymous page, fake identity, little fear of arrest |\n| 3 | Criminal behaviour online may be **imported** to physical space, and vice versa | Online fraud may lead to offline meetings and theft |\n| 4 | **Intermittent ventures** and the dynamic spatio-temporal nature of cyberspace give a chance to **escape** | He logs in and out, uses proxies, deletes the page |\n| 5 | (a) **Strangers unite** online to commit crime offline; (b) **offline associates unite** to offend online | He may join a buyer-fraud group |\n| 6 | People from **closed societies** are more likely to offend online than those from open societies | No outlet for anger offline, so he vents it online |\n| 7 | **Conflict between offline and online norms** may lead to cybercrime | Online \"anything goes\" norms clash with offline values |\n\n[tip] Mention the criticism: some propositions are **difficult to test** and may fit only certain forms of cybercrime."
-    },
-    {
-     "marks": 3,
-     "q": "How does routine activity theory apply to cyberspace? Explain VIVA and capable guardianship.",
-     "points": [
-      "Three elements converge; online the 'place' is the network",
-      "VIVA: value, inertia, visibility, accessibility (Yar, 2005)",
-      "Guardians: social, technical, personal",
-      "Studies: Ngo & Paternoster (2011), Reyns et al. (2011)"
-     ],
-     "model": "[triangle] Routine activity theory (Cohen & Felson, 1979)\nMotivated offender | fraudsters, hackers, stalkers, pirates\nSuitable target | data, accounts, payment services, systems\nAbsence of capable guardian | no moderators, no security software, no awareness\n= CRIME\n\nGrabosky (2001): \"virtual criminality is basically the same as terrestrial crime.\" Yar (2005) tested each element online:\n\n| VIVA element | Offline | Online |\n|---|---|---|\n| **Value** | Cash, a smartphone | Financial characteristics, account balances |\n| **Inertia** | Weight and size | File size and technical specifications that resist theft |\n| **Visibility** | Goods on display | Online activity and public profiles |\n| **Accessibility** | Neighbourhood layout | Popular software with known holes; chatting with strangers |\n\n| Guardian type | Example |\n|---|---|\n| **Social** | Bystanders, moderators, peers |\n| **Technical** | Firewalls, antivirus, VPNs, authentication systems |\n| **Personal** | The user's own knowledge and awareness of risks |\n\nStudies: **Ngo and Paternoster (2011)** tested visibility, accessibility and guardianship for seven types of victimisation among 295 students; **Reyns, Henson and Fisher (2011)** found \"adding strangers\" significantly related to cyberstalking among 974 students."
-    },
-    {
-     "marks": 3,
-     "q": "Compare the two theories, and state their weaknesses.",
-     "points": [
-      "STT explains offender behaviour shift; RAT explains opportunity",
-      "RAT criticism: motivated offender undefined (Akers)",
-      "STT criticism: hard to test",
-      "Prevention follows: remove one element; reduce anonymity"
-     ],
-     "model": "| Basis | Space transition theory | Routine activity theory |\n|---|---|---|\n| **Focus** | Why the **person** behaves differently online | When the **situation** allows crime |\n| **Key idea** | Anonymity, identity flexibility, no deterrence | Offender + target + no guardian |\n| **Origin** | Built for cyberspace (Jaishankar, 2008) | Built for street crime (1979), extended online |\n| **Prevention** | Reduce anonymity; raise online deterrence | Remove one element: harden targets, add guardians |\n| **Weakness** | Some propositions hard to test | Does not explain **who** motivated offenders are or why (Akers, 1997) |\n\n[key] \"Space transition theory explains why the clerk offends online but not offline; routine activity theory explains when the opportunity arises; prevention must work on both the person and the situation.\""
-    }
-   ]
-  },
-  {
-   "id": "q-label",
-   "rank": 13,
-   "t": "n-label",
-   "covers": [
-    "n-label",
-    "t-theory"
-   ],
-   "marks": 10,
-   "q": "Labeling theory and situational crime prevention (SCP) applied to cybercrime",
-   "scenario": "A 17-year-old who defaced a school website for fun is publicly named a \"dangerous hacker\" by the media and expelled; within a year he joins an online group selling stolen accounts.",
-   "parts": [
-    {
-     "marks": 4,
-     "q": "Explain labeling theory and apply it to this case.",
-     "points": [
-      "Becker, Outsiders (1963): deviance is a social creation; moral entrepreneurs",
-      "Four categories: falsely accused, conforming, pure deviant, secret deviant",
-      "Primary → label → internalisation → secondary deviance (Lemert)",
-      "Turgeman-Goldschmidt: the 'hacker' label; cybercrime as white-collar crime"
-     ],
-     "model": "**Labeling theory**: publicly defining and treating someone as deviant may exclude him from conventional society, change his identity, and **increase later deviance**. Extralegal traits such as race and class influence who is labeled. **Howard Becker** (*Outsiders*, 1963): \"social groups create deviance by making the rules whose infraction constitutes deviance, and by applying those rules to particular people and labeling them as outsiders.\" **Moral entrepreneurs** push to criminalise behaviour on moral grounds.\n\n| Becker's category | Behaviour | Seen as deviant? |\n|---|---|---|\n| **Conforming** | Obeys rules | No |\n| **Falsely accused** | Obeys rules | Yes (wrongly labeled) |\n| **Pure deviant** | Breaks rules | Yes |\n| **Secret deviant** | Breaks rules | No |\n\n[flow] From primary to secondary deviance\nPrimary deviance (defacing the site for fun) → Others label him \"dangerous hacker\" → He internalises the label (expelled, excluded) → Secondary deviance (selling stolen accounts)\n\n**Applied to cybercrime:** Turgeman-Goldschmidt interviewed **50 self-defined hackers** and found that people labeled \"hacker\" may start to see themselves as different from mainstream users and act accordingly. Payne et al. (2018) used three labeling themes: how labels are assigned, their consequences, and how they spread. Some cybercrimes are **white-collar crimes** (Sutherland): committed at work, as part of the job (the \"Ghost Exodus\" security guard case)."
-    },
-    {
-     "marks": 4,
-     "q": "What is situational crime prevention, and how can its five strategies prevent cybercrime?",
-     "points": [
-      "Clarke: reduce opportunities by increasing risks and difficulty, reducing rewards",
-      "Event-focused; rational offenders",
-      "Theories aligned: RAT (macro), crime pattern (meso), rational choice (micro)",
-      "Five strategies (Cornish & Clarke, 2003) with cyber examples; 12 → 16 → 25 techniques"
-     ],
-     "model": "**Situational crime prevention (SCP)**, first formulated in the 1970s by the British Home Office Research Unit, \"seeks to reduce opportunities for specific categories of crime by **increasing the associated risks and difficulties and reducing the rewards**\" (Clarke, 1995). It is **event-focused**: it assumes rational offenders who act when situations are favourable.\n\n[layers] Three theories behind SCP (slides)\nRoutine activity theory | macro level: social change creates opportunities\nCrime pattern theory | meso level: neighbourhood and travel patterns (Brantingham & Brantingham)\nRational choice | micro level: the individual's decision\nSCP | block the opportunity\n\n| SCP strategy (Cornish & Clarke, 2003) | Cyber example |\n|---|---|\n| **Increase the effort** | Harden targets: patching, strong passwords, MFA; control access to systems |\n| **Increase the risks** | Logging and monitoring, SIEM, intrusion detection, user authentication |\n| **Reduce the rewards** | Encrypt data so stolen files are useless; freeze accounts fast |\n| **Reduce provocations** | Fair treatment of staff (fewer disgruntled insiders); remove hacking challenges |\n| **Remove excuses** | Clear acceptable-use rules and warnings at login |\n\nThe techniques grew from **12** (Clarke, 1992) to **16** (Clarke & Homel, 1997) and then 25. Many map onto security standards such as **ISO/IEC 27001 and 27002**; the slides argue that criminologists and security professionals must work together."
-    },
-    {
-     "marks": 2,
-     "q": "What policy lesson do these two perspectives give together?",
-     "points": [
-      "Avoid stigmatising labels; diversion and mentoring for young offenders",
-      "Block opportunities with SCP",
-      "Both together: prevent without pushing into secondary deviance"
-     ],
-     "model": "• **Labeling** warns that heavy public stigma can push a young first-time offender into a criminal career, so use **diversion, mentoring and ethical-hacking programmes** instead of public shaming.\n• **SCP** says the website should never have been so easy to deface: patch it, control access and monitor it.\n\n[key] \"SCP makes the crime harder, labeling theory makes sure our reaction does not create the next criminal.\""
-    }
-   ]
-  },
-  {
-   "id": "q-custody",
-   "rank": 14,
-   "t": "f-legal",
-   "covers": [
-    "f-legal",
-    "f-evidence"
-   ],
-   "marks": 10,
-   "q": "Digital evidence and chain of custody in court",
-   "scenario": "Police seized a laptop and two phones from a suspect in an online betting and fraud case in Mirpur, Dhaka. At trial, the defence lawyer argues that the WhatsApp chats and Excel ledgers presented by the prosecution \"could have been changed after seizure\" and asks the court to reject them.",
-   "parts": [
-    {
-     "marks": 3,
-     "q": "What is digital evidence? Explain its key characteristics and why they matter in this case.",
-     "points": [
-      "Information stored or transmitted in binary form that may be relied on in court",
-      "Characteristics: fragile, volatile, hidden, duplicable",
-      "Types/sources: files, chats, logs, cloud, mobile data, memory",
-      "Why the defence attack works: evidence is easy to alter without trace"
-     ],
-     "model": "**Digital evidence** is information stored or transmitted in binary form that may be relied on in court. It supports criminal, civil and administrative cases, can reconstruct timelines and reveal user behaviour, and usually needs forensic tools to extract and interpret.\n\n### Four key characteristics\n| Characteristic | Meaning | Why it matters here |\n|---|---|---|\n| Fragile | Easily altered or destroyed — even by opening a file | Simply browsing the laptop after seizure can change \"last accessed\" dates |\n| Volatile | Some data (RAM, live sessions) disappears when power is cut | If the phones were switched off, live chats in memory may be lost |\n| Hidden | Often not visible to ordinary users (deleted files, metadata, logs) | Deleted betting records may still exist in unallocated space |\n| Duplicable | Can be copied exactly | Investigators should work on a verified copy, never the original |\n\n**Types in this case:** computer files (Excel ledgers), messaging logs (WhatsApp), mobile device data, possibly cloud backups (Google Drive/iCloud).\n\n**Conclusion:** because digital evidence is fragile and easily duplicated, the court will only trust it if the prosecution proves it was not changed — which is exactly what the chain of custody and hashing do."
-    },
-    {
-     "marks": 4,
-     "q": "What is chain of custody? How should investigators maintain it so the evidence survives the defence challenge?",
-     "points": [
-      "Documented, unbroken record of who handled evidence, when, where, why",
-      "Label and log every device with unique IDs",
-      "Tamper-evident, anti-static bags; secure storage",
-      "Write blocker + forensic image + hash (MD5/SHA-256) before and after",
-      "Work on copies; record tool versions; every transfer signed"
-     ],
-     "model": "**Chain of custody** is the documented, unbroken record of who collected, handled, transferred, analysed and stored each item of evidence — from seizure to the courtroom. The lecture stresses it is \"very crucial to ensure that evidence is not tampered with\"; investigators must document every step.\n\n[flow] Chain of custody for the seized laptop and phones\nSeizure at the scene → Labelled & bagged → Evidence register → Forensic lab (imaging + hash) → Analysis on the copy → Report → Court\n\n### How to maintain it\n| Step | What investigators do |\n|---|---|\n| Seizure | Photograph devices in place; record date, time, place, people present |\n| Labelling | Give each device a unique ID (e.g. \"MIR-23-L01\"); note make, model, serial/IMEI |\n| Packaging | Tamper-evident, anti-static evidence bags; phones in Faraday bags |\n| Transfer | Every hand-over signed and timed in a custody form |\n| Imaging | Use a **write blocker**, create a bit-for-bit image, compute **MD5/SHA-256 hashes** before and after |\n| Analysis | Work only on the verified copy; document tool names and versions |\n| Storage | Originals locked in an evidence room with access log |\n\n**Answer to the defence:** the prosecution can show (1) the custody form with every signature, (2) the hash of the original taken at seizure/imaging, and (3) that the hash of the analysed copy matches — proving the chats and ledgers are unchanged. Bangladesh's Evidence Act was amended in 2022 to admit digital records, which makes this documentation decisive.\n\n**Conclusion:** a missing link in the chain lets the defence argue tampering; complete documentation plus matching hashes defeats that argument."
-    },
-    {
-     "marks": 3,
-     "q": "What legal and ethical principles must investigators follow while examining these devices?",
-     "points": [
-      "Legal authorization (warrant) — privacy laws (e.g. GDPR, HIPAA); no access without authority",
-      "Impartiality — don't manipulate evidence to fit a narrative",
-      "Proportionality — collect only what the case needs",
-      "Chain of custody and documentation"
-     ],
-     "model": "| Principle | Meaning | Application to the Mirpur case |\n|---|---|---|\n| **Legal authorization & privacy** | Investigators cannot access personal data without legal authority, even if useful; must comply with privacy laws (the lecture cites GDPR, HIPAA) | Obtain a court order/warrant to search the laptop and phones |\n| **Impartiality** | Remain neutral; never manipulate evidence to fit a narrative | Report chats that help the accused as well as those that harm him |\n| **Proportionality** | Collect and analyse only data necessary for the case | Examine betting and payment data — not unrelated family photos |\n| **Chain of custody** | Document every step to protect integrity | Custody forms, hashes, tool logs |\n\n**Conclusion:** following these principles protects the suspect's rights and also protects the case — evidence gathered unlawfully or selectively can be excluded or discredited."
-    }
-   ]
-  },
-  {
-   "id": "q-mobile",
-   "rank": 15,
-   "t": "f-mobile",
-   "covers": [
-    "f-mobile"
-   ],
-   "marks": 10,
-   "q": "Mobile forensics in a sextortion case",
-   "scenario": "A university student in Dhaka reports that a man she met on Facebook is threatening to publish her private photos unless she pays through bKash. Police arrest the suspect at Kamalapur railway station with a locked Android phone at 40% battery.",
-   "parts": [
-    {
-     "marks": 3,
-     "q": "How should the officers seize and isolate the suspect's phone?",
-     "points": [
-      "Network isolation: airplane mode or Faraday bag to stop remote wipe",
-      "Do not unlock, swipe or interact unless trained/authorized",
-      "Gloves (fingerprints/DNA); photograph device and surroundings",
-      "Record state: on, locked, battery; identifiers IMEI, ICCID",
-      "Battery: keep charged (>50% often needed); network isolation drains battery"
-     ],
-     "model": "### Seizure best practices\n| Step | Why |\n|---|---|\n| **Network isolation** — Faraday bag or airplane mode (other options: forensic SIM, shielded room, jammer device, asking the operator to disable the account) | Blocks Wi-Fi, cellular and Bluetooth, preventing remote wiping, tracking and syncing |\n| **No screen interaction** unless trained and authorized | Swiping or unlocking can change data or trigger wipe apps |\n| **Gloves** | Preserve fingerprints/DNA on the phone |\n| **Record device state** — on, locked, 40% battery | Guides the acquisition method |\n| **Identify the device** — make, model, **IMEI**, serial number, **ICCID** of the SIM | Links the phone to the suspect and to operator records |\n| **Photograph** the device, cables and SIM | Context and chain of custody |\n| **Battery care** — keep it charged; isolation drains battery and many acquisitions need more than 50% charge | A dead phone may lose volatile data or lock harder |\n\n**Conclusion:** isolate, don't touch, document — then hand over to the lab with a chain-of-custody form."
-    },
-    {
-     "marks": 4,
-     "q": "What types of mobile forensics and acquisition methods could the lab use? Which would you choose here?",
-     "points": [
-      "Physical: bit-by-bit image incl. deleted data (memory dump, chip-off)",
-      "Logical: user data via backups/APIs",
-      "File system: specific partitions (/data), app databases",
-      "Cloud: synced backups (Google Drive) via legal request",
-      "Manual: screenshots as last resort",
-      "Choice: logical + file system for WhatsApp/Messenger/bKash data; physical if deleted photos needed; cloud for backups"
-     ],
-     "model": "### Types and methods\n| Type / method | What it gets | Use in this case |\n|---|---|---|\n| **Manual acquisition** | Screenshots of what is visible on screen | Last resort, if tools fail |\n| **Logical** | User-accessible data — contacts, SMS, app data — via backups or APIs | Quick extraction of chats and call logs |\n| **File system** | Specific partitions (e.g. /data on Android) including app databases | Messenger, WhatsApp and bKash app databases |\n| **Physical** | Bit-by-bit image of memory, including **deleted data**; may need a memory dump or **chip-off** (removing the storage chip) | Recover deleted photos and threats |\n| **Cloud** | Synced backups and photos (e.g. Google Drive) | The photos may be in his Google account |\n\n**My choice:** start with **logical/file-system extraction** to get Facebook Messenger, WhatsApp and bKash data and the photos; use **physical extraction** if he deleted the threats or images; and send a **legal request** to Google/Meta for cloud backups and account logs.\n\n[flow] Mobile forensics process\nIdentification → Seizure → Acquisition → Analysis → Reporting\n\n**Conclusion:** combining methods gives the fullest picture — the chats prove the threat, the images prove possession, and bKash records prove the demand for money."
-    },
-    {
-     "marks": 3,
-     "q": "What challenges might investigators face, and which tools can help?",
-     "points": [
-      "Device diversity (Android fragmentation)",
-      "Encryption (Android FDE, iOS Secure Enclave), locked device",
-      "Rapid OS/app updates",
-      "Cloud integration — legal access needed",
-      "Tools: Cellebrite UFED, Oxygen Forensics, Magnet AXIOM, XRY"
-     ],
-     "model": "| Challenge | Explanation |\n|---|---|\n| Device diversity | Android varies across brands (Samsung, Xiaomi, etc.), complicating tool support |\n| Encryption | Modern phones use strong encryption (Android full-disk encryption, iOS Secure Enclave); a locked phone may block access |\n| Rapid updates | OS and app updates force tools to keep adapting |\n| Cloud integration | Data in Google Drive/iCloud needs credentials or legal access |\n\n| Tool | Strength |\n|---|---|\n| **Cellebrite UFED** | Industry standard for logical and physical extraction, thousands of models |\n| **Oxygen Forensics** | Cloud extraction; decrypting app data such as WhatsApp and Telegram |\n| **Magnet AXIOM** | Combines device and cloud data for analysis and visualization |\n| **XRY (MSAB)** | User-friendly logical/physical extraction and reporting |\n\n**Conclusion:** the locked, encrypted phone is the main obstacle; specialist tools plus legal requests to platforms are the way through."
-    }
-   ]
-  },
-  {
-   "id": "q-imaging",
-   "rank": 16,
-   "t": "f-imaging",
-   "covers": [
-    "f-imaging"
-   ],
-   "marks": 10,
-   "q": "Imaging, hashing and live vs static acquisition",
-   "scenario": "The CID Digital Forensic Lab receives a running desktop computer from a garments factory office. Staff suspect an employee installed malware that is sending payroll data to an outside server. The suspect hard drive must also be examined later in court.",
-   "parts": [
-    {
-     "marks": 3,
-     "q": "Should the investigator use live or static acquisition first? Justify.",
-     "points": [
-      "Live = system on; captures RAM, sessions, running malware",
-      "Static = after power-off; disk imaging without changes",
-      "Capture live first because RAM is lost at power-off (malware may be memory-only)",
-      "Then static imaging of the disk"
-     ],
-     "model": "| | Live acquisition | Static acquisition |\n|---|---|---|\n| When | System is **on** | After the system is **powered off** |\n| Captures | Volatile data — RAM, active sessions, running processes and malware, network connections | Full disk contents without any changes during imaging |\n| Tools | Belkasoft RAM Capture, Magnet RAM Capture, FTK Imager | FTK Imager, Guymager, EnCase |\n| Risk | Slight changes to the running system | Volatile data lost once power is cut |\n\n**Decision:** do **live acquisition first**. The computer is running and the malware may live only in memory (and its connection to the outside server is visible only while running). Capture RAM, running processes and network connections, document them, then shut down and perform **static acquisition** of the hard drive.\n\n**Conclusion:** the order is volatile first, stable later — choose the method by the situation and the priority of the evidence."
-    },
-    {
-     "marks": 4,
-     "q": "Explain the disk-imaging procedure the lab should follow.",
-     "points": [
-      "Bit-for-bit (exact) copy of the whole drive",
-      "Write blocker to prevent changes to the original",
-      "Hash before and after imaging; verify match",
-      "Store original and working copy separately; analyse the copy",
-      "Tools: FTK Imager, EnCase, Guymager, dd; document everything"
-     ],
-     "model": "**Disk imaging** is the cornerstone of forensics: creating an exact, **bit-for-bit copy** of digital media, including deleted files and unallocated space.\n\n[flow] Imaging procedure\nRemove drive → Connect through write blocker → Hash original → Create bit-for-bit image → Hash image → Compare hashes → Store original, analyse copy\n\n### Steps\n1. **Connect through a write blocker** — hardware or software that allows reading but blocks any writing to the original\n2. **Hash the original** (e.g. SHA-256) and record the value\n3. **Create the image** with a validated tool — FTK Imager, EnCase, Guymager or dd\n4. **Hash the image** and confirm it **matches** the original's hash\n5. **Store original and working copies separately**; seal the original in the evidence room\n6. **Analyse only the working copy**, so the original remains untouched for validation and re-examination\n7. **Document** tool names, versions, settings, hash values and times\n\n**Conclusion:** the write blocker protects the original; matching hashes prove the copy is identical — together they make the evidence admissible."
-    },
-    {
-     "marks": 3,
-     "q": "What is hashing, and how does it prove data integrity in court?",
-     "points": [
-      "Cryptographic fingerprint of data (MD5, SHA-1, SHA-256)",
-      "Any change, even one bit, gives a different hash",
-      "Hash at seizure/imaging and at every stage; values documented",
-      "Matching hash = identical copy → admissible; SHA-256 preferred"
-     ],
-     "model": "A **hash** is a cryptographic \"fingerprint\" of data, produced by algorithms such as **MD5, SHA-1 or SHA-256**. The same data always gives the same hash, but changing even one bit gives a completely different value.\n\n| Use | How it proves integrity |\n|---|---|\n| At imaging | Hash of original = hash of image → the copy is identical |\n| During analysis | Re-hashing the copy shows nothing was altered |\n| In court | The examiner presents documented hash values; if they match, the evidence is the same as at seizure |\n\n**Good practice:** document every hash value and store it securely; build a verification step with hashes into every stage. MD5 and SHA-1 are older algorithms with known weaknesses, so **SHA-256** is preferred (often recorded alongside MD5).\n\n**Conclusion:** hashing turns \"trust me\" into mathematical proof that the payroll evidence was not changed."
-    }
-   ]
-  },
-  {
-   "id": "q-raid",
-   "rank": 17,
-   "t": "f-scene",
-   "covers": [
-    "f-scene",
-    "f-isolation"
-   ],
-   "marks": 10,
-   "q": "First responder at a digital crime scene",
-   "scenario": "Acting on a tip, police raid a flat in Uttara used by a gang running fake job advertisements and mobile-money (MFS) fraud. Inside, two laptops are switched on with a VPN connected, three smartphones keep receiving calls, and a router and several USB drives are on the table. A junior officer starts scrolling through one of the phones.",
-   "parts": [
-    {
-     "marks": 4,
-     "q": "As the first responder, what immediate steps should you take to secure this digital crime scene?",
-     "points": [
-      "Secure the scene; stop anyone touching devices (stop the junior officer)",
-      "Disconnect from networks: unplug Ethernet, disable Wi-Fi; check VPN/remote sessions",
-      "Phones into Faraday bags/airplane mode to stop remote wipe",
-      "Preserve state: leave on devices on; capture RAM first",
-      "Label and isolate all equipment; log time, people, actions"
-     ],
-     "model": "The lecture calls the first responder \"the gatekeeper of digital truth\": what happens in the first minutes can preserve evidence or destroy it beyond recovery.\n\n### Immediate steps\n1. **Secure the scene** — move suspects away from devices; **stop the junior officer** scrolling the phone, because interacting changes data and can trigger wipe apps\n2. **Disconnect from networks** — unplug Ethernet, disable Wi-Fi on the router; check for active **VPN**, remote-desktop or sync sessions that could let accomplices wipe data remotely\n3. **Isolate the phones** — place them in **Faraday bags** (or airplane mode) to block cellular, Wi-Fi and Bluetooth signals and stop remote wipes and tracking\n4. **Preserve the digital state** — do not switch off running laptops; capture **RAM and active sessions first** (volatile data), using trusted tools such as FTK Imager or Belkasoft RAM Capture\n5. **Do not power on** devices that are off — powering on may alter data or run destructive scripts\n6. **Label and isolate** every device and USB drive with a unique ID; keep them separate\n7. **Record** the time, people present and every action taken\n\n[flow] Order of work at the scene\nSecure people → Cut network links → Faraday bags for phones → Capture RAM → Photograph & label → Seize & bag\n\n**Conclusion:** isolation and preservation come before examination — the scene is for securing evidence, the lab is for analysing it."
-    },
-    {
-     "marks": 3,
-     "q": "What should be documented at the scene?",
-     "points": [
-      "Make, model, serial numbers/IMEI of every device",
-      "Connected ports & peripherals (USB, cables, router)",
-      "System status: on/off, logged in/out, screen contents with timestamps",
-      "Signs of tampering",
-      "Photos/video; time, people present, actions"
-     ],
-     "model": "| What to document | Examples in the Uttara raid |\n|---|---|\n| Device identity | Make, model, serial number of each laptop; **IMEI** and **ICCID** (SIM) of each phone |\n| Connections and peripherals | Which USB drives and cables are plugged in, router connections, ports in use |\n| System status | On/off, logged in or out, VPN connected, what is on screen — photographed with timestamps |\n| Signs of tampering | Damaged ports, missing parts, broken seals, unknown devices |\n| Scene context | Photos/video of the room and device positions; time, people present and every action taken |\n\n**Why:** documentation proves the condition of evidence at seizure and starts the chain of custody; without it, the defence can claim devices were altered."
-    },
-    {
-     "marks": 3,
-     "q": "What common mistakes must be avoided? Use the lecture case study to explain.",
-     "points": [
-      "Failing to document actions",
-      "Powering on suspect devices",
-      "Not isolating devices from networks",
-      "Using unverified tools",
-      "Mishandling chain of custody",
-      "Case study: VPN auto-connected → remote wipe → data lost"
-     ],
-     "model": "### Common mistakes\n| Mistake | Consequence |\n|---|---|\n| Failing to document actions | Evidence challenged in court |\n| Powering on suspect devices | Data altered; destructive scripts triggered |\n| Not isolating devices from networks | Remote wipe or data exfiltration |\n| Using unverified tools | Unreliable or inadmissible results |\n| Mishandling chain of custody | Evidence excluded |\n\n**Lecture case study:** in an insider-theft investigation of a corporate laptop and phone, the responder **failed to isolate the devices**; the **VPN auto-connected**, a **remote wipe was triggered**, and critical data was lost. The lesson: immediate, proper scene handling is essential.\n\n**Application:** in the Uttara flat, the junior officer scrolling a phone and the connected VPN on the laptops are exactly these mistakes — an accomplice could wipe the MFS transaction records remotely."
-    }
-   ]
-  },
-  {
-   "id": "q-cloud",
-   "rank": 18,
-   "t": "f-cloud",
-   "covers": [
-    "f-cloud",
-    "f-crossborder"
-   ],
-   "marks": 10,
-   "q": "Cloud forensics",
-   "scenario": "A Dhaka software company discovers that client source code and contracts were copied from its cloud storage (hosted on a foreign cloud provider) by an unknown account at 2 a.m. Its servers run on virtual machines that scale up and down automatically.",
-   "parts": [
-    {
-     "marks": 3,
-     "q": "What is cloud computing? Explain its service and deployment models and why they matter for forensics.",
-     "points": [
-      "Delivery of computing services (servers, storage, databases, networking, software) over the internet",
-      "IaaS, PaaS, SaaS",
-      "Public, private, hybrid, community",
-      "Forensic relevance: data stored remotely, often across jurisdictions"
-     ],
-     "model": "**Cloud computing** is the delivery of computing services — servers, storage, databases, networking and software — over the internet.\n\n| Service model | What the customer controls | Example | Evidence the customer can access |\n|---|---|---|---|\n| **IaaS** (Infrastructure as a Service) | Virtual machines, OS, applications | Virtual servers | Most — VM snapshots, OS logs |\n| **PaaS** (Platform as a Service) | Applications and data | App hosting platforms | Application logs |\n| **SaaS** (Software as a Service) | Only data and settings | Gmail, Google Drive, Office 365 | Least — mostly what the provider exports |\n\n**Deployment models:** public, private, hybrid and community.\n\n**Why it matters:** data is stored remotely, often across jurisdictions, and the further the model moves toward SaaS, the more investigators depend on the provider for evidence."
-    },
-    {
-     "marks": 4,
-     "q": "What challenges will investigators face in this cloud case?",
-     "points": [
-      "Data location — cross-jurisdictional storage",
-      "Multi-tenancy — shared resources",
-      "Lack of control — dependence on CSP",
-      "Data volatility — auto-scaling VMs disappear",
-      "Encryption — no keys, no access",
-      "Legal: jurisdiction, privacy (GDPR), chain of custody"
-     ],
-     "model": "| Challenge | Explanation | In this case |\n|---|---|---|\n| **Data location** | Data stored across countries | The provider's data centres are abroad; Bangladeshi police cannot simply seize them |\n| **Multi-tenancy** | Many customers share the same hardware | Investigators cannot image a physical server without touching other customers' data |\n| **Lack of control** | Dependence on the cloud service provider (CSP) | Logs and records must come from the provider |\n| **Data volatility** | Dynamic data — auto-scaling creates and deletes virtual machines | The VM used at 2 a.m. may already be gone |\n| **Encryption** | Data inaccessible without keys | Encrypted storage needs keys from the company or provider |\n\n**Legal issues:** cross-border access, privacy rights (GDPR, CCPA), compliance, and keeping the chain of custody across systems the investigator does not control.\n\n**Conclusion:** cloud forensics depends on cooperation — with the provider, with foreign authorities and with the victim company."
-    },
-    {
-     "marks": 3,
-     "q": "How should the evidence be acquired lawfully? Outline the cloud forensics process and tools.",
-     "points": [
-      "Legal channels: warrants, subpoenas, MLATs",
-      "Work with provider for access logs (login data, IP history)",
-      "Extract files & metadata with timestamps; document access steps",
-      "Process: identification → preservation → analysis → presentation",
-      "Tools: AWS CloudTrail, Azure Monitor/Sentinel, Google Cloud Logging, Splunk"
-     ],
-     "model": "[flow] Cloud forensics process\nIdentification (locate services & data) → Preservation (snapshots, logs, metadata) → Analysis (correlate VMs, storage, logs) → Presentation (document legally)\n\n### Lawful acquisition\n1. **Legal channels** — warrants, subpoenas or **mutual legal assistance treaties (MLATs)**; Bangladesh's Mutual Assistance in Criminal Matters Act 2012 provides the domestic basis for such requests\n2. **Work with the provider** for access logs — login data, IP history, account activity at 2 a.m.\n3. **Preserve quickly** — take snapshots of running VMs before auto-scaling deletes them; export logs\n4. **Extract files and metadata** with creation, access and modification times, without altering content\n5. **Document** every request, response, extraction method and custody step\n\n| Tool | Use |\n|---|---|\n| **AWS CloudTrail** | Records API calls and user activity |\n| **Azure Monitor / Sentinel** | Monitoring, security analytics |\n| **Google Cloud Logging / Operations** | Log monitoring and analysis |\n| Splunk, EnCase, FTK Imager | Third-party analysis and imaging |\n\n**Best practice for companies:** enable logging and auditing in advance and agree data-access terms with the provider — you cannot investigate logs that were never kept."
-    }
-   ]
-  },
-  {
-   "id": "q-email",
-   "rank": 19,
-   "t": "f-email",
-   "covers": [
-    "f-email"
-   ],
-   "marks": 10,
-   "q": "Email and social media forensics",
-   "scenario": "A Chattogram businessman receives threatening emails from an anonymous Gmail address, and a fake Facebook page using his photo posts defamatory content and private chats. Some posts are deleted within hours. He files a complaint with police.",
-   "parts": [
-    {
-     "marks": 3,
-     "q": "Explain the email and social media forensics process for this case.",
-     "points": [
-      "Definition: collecting, preserving, analysing evidence from email/social media forensically",
-      "Identification of accounts/profiles",
-      "Acquisition from devices, cloud, providers",
-      "Preservation: hashing, provider backups, screenshots",
-      "Analysis of content and metadata; reporting"
-     ],
-     "model": "**Email and social media forensics** is the process of collecting, preserving and analysing digital evidence from email and social media platforms using forensically sound methods.\n\n[flow] Process\nIdentification → Acquisition → Preservation → Analysis → Reporting\n\n| Stage | In this case |\n|---|---|\n| Identification | Locate the Gmail account and the fake Facebook page; note URLs, profile IDs, dates |\n| Acquisition | Collect the received emails from the victim's account; request account and login data from Google and Meta through legal channels |\n| Preservation | Screenshot and save posts immediately (they are being deleted); hash saved files; ask providers to preserve data |\n| Analysis | Examine content and metadata — email headers, IP addresses, posting times, links between accounts |\n| Reporting | Clear, admissible report linking the accounts to a person |\n\n**Objectives:** evidence recovery, preservation for court, behaviour analysis (timelines, relationships), and support for the criminal case (threats, defamation)."
-    },
-    {
-     "marks": 4,
-     "q": "How can investigators acquire and analyse the threatening emails to trace the sender?",
-     "points": [
-      "Local acquisition (.pst/.ost from victim's Outlook) or webmail export",
-      "Full email headers: Received lines, originating IP, timestamps, Message-ID",
-      "Server logs: SMTP/IMAP logs from provider via legal request",
-      "Tools: Magnet AXIOM, MailXaminer for header analysis",
-      "Hash and document; correlate IP with ISP subscriber records"
-     ],
-     "model": "### Acquisition methods\n| Method | Description |\n|---|---|\n| Local acquisition | Extract email databases from devices (e.g. Outlook **.pst** files) |\n| Cloud acquisition | Access webmail (Gmail) with credentials or through legal requests |\n| Server logs | Obtain **SMTP/IMAP logs** from the provider to trace where messages came from |\n| Tools | **Magnet AXIOM** for extraction; **MailXaminer** for header analysis |\n\n### Tracing the sender\n1. Export the emails **with full headers** from the victim's account\n2. Read the **\"Received:\"** lines from bottom to top to follow the route; note **IP addresses**, timestamps and the **Message-ID**\n3. Request Google's account records (sign-up details, login IPs, recovery phone) through a legal request or MLAT, since Gmail is a US provider\n4. Match the IP and time with **ISP or mobile-operator subscriber records** in Bangladesh\n5. Hash all exported files and record every step\n\n**Limitation:** Gmail often hides the sender's own IP in headers, so provider records are usually essential.\n\n**Conclusion:** headers give the route; provider and ISP records give the person."
-    },
-    {
-     "marks": 3,
-     "q": "How can evidence from the fake Facebook page be acquired, and what challenges exist?",
-     "points": [
-      "Device-based: app data (e.g. SQLite databases) from seized phones",
-      "Cloud-based: platform APIs, user data download, legal requests to Meta",
-      "Web scraping/capture of public posts if legally permissible; screenshots for ephemeral content",
-      "Challenges: volume, end-to-end encryption, cloud storage needs legal access, ephemeral/deleted content"
-     ],
-     "model": "### Acquisition methods\n| Method | Use |\n|---|---|\n| Device-based | Extract app data (e.g. Messenger/WhatsApp **SQLite databases**) from the suspect's phone once identified |\n| Cloud-based | Data via platform APIs, the user's own data download, or **legal requests to Meta** for page admin details and login IPs |\n| Web capture / scraping | Capture public posts and profile pages, if legally permissible |\n| Screenshots | Capture content before it disappears, with URL and time visible |\n\n### Challenges\n• **Data volume** — thousands of posts, comments and images to filter\n• **End-to-end encryption** — WhatsApp/Signal content unreadable on servers\n• **Cloud storage** — data sits on Meta's servers abroad; needs legal access\n• **Ephemeral content** — deleted posts and disappearing messages\n\n**Bangladesh context:** victims can also report fake pages through police cyber units and to Meta directly; preserving evidence early is vital because posts are removed quickly.\n\n**Conclusion:** fast preservation plus legal requests to the platform are the keys to identifying the page owner."
-    }
-   ]
-  },
-  {
-   "id": "q-egov-ransom",
-   "rank": 20,
-   "t": "g-importance",
-   "covers": [
-    "g-importance",
-    "g-threats",
-    "g-nist",
-    "g-future"
-   ],
-   "marks": 10,
-   "q": "Ransomware on a government e-service",
-   "scenario": "On the last day for paying holding tax, a city corporation's online tax and trade-licence portal is locked by ransomware and a ransom note demands payment in cryptocurrency. The attack began when an employee opened a fake \"tax circular\" email and entered his password. Logs suggest citizens' NID numbers, addresses and payment records were copied before encryption. Services stay down for three days and people queue at the city office.",
-   "parts": [
-    {
-     "marks": 3,
-     "q": "Why is cybersecurity a priority for public-sector bodies? Explain the impacts of this attack.",
-     "points": [
-      "Essential services run digitally; citizens cannot opt out of sharing data",
-      "Attackers see high value, high leverage; trust is hard to rebuild",
-      "Six importance points: national security, citizen data, service continuity, public trust, compliance, economic stability",
-      "Impacts here: service disruption, financial loss, loss of citizen trust, legal consequences, reputational damage"
-     ],
-     "model": "The deck gives four reasons cybersecurity is a **public-sector priority**: essential services (health, tax, identity) now run digitally; citizen data is uniquely sensitive and people **cannot opt out** of sharing it; attackers see **high value, high leverage** because public services are critical and hard to replace; and **trust, once lost, is hard to rebuild**.\n\n### Impacts of this attack\n| Impact (from the deck) | In the city corporation case |\n|---|---|\n| Disruption of public services | Tax and trade-licence portal down for three days; queues at the office |\n| Financial and economic damage | Lost tax revenue on the deadline day; recovery, investigation and legal costs |\n| Loss of citizen trust | People fear their NID data is misused and return to paper |\n| Legal and regulatory consequences | Failure to protect personal data can bring penalties and lawsuits |\n| Long-term reputational damage | Credibility of the city's digital services harmed |\n| Identity theft and fraud risk | Copied NID numbers and addresses can be sold for fraud |\n\n**Conclusion:** the damage goes far beyond the IT system — the deck stresses that a breach erodes confidence \"well beyond the incident itself\"."
-    },
-    {
-     "marks": 3,
-     "q": "Identify the threats involved in this attack and explain the other common threats government agencies face.",
-     "points": [
-      "Phishing / social engineering was the entry point (credential theft)",
-      "Ransomware encrypted data; data copied first (double extortion)",
-      "Other threats: nation-state espionage (APTs), insider threats, DDoS, malware and zero-day exploits, supply-chain attacks"
-     ],
-     "model": "### Threats in this case\n1. **Phishing and social engineering** — the fake \"tax circular\" tricked an employee into giving his password. The deck notes phishing is \"often used as the initial attack vector for larger breaches\".\n2. **Ransomware** — malicious software that encrypts government data and demands ransom; the deck's own example is \"a city's entire online tax system being locked down\".\n3. **Data theft before encryption** — citizens' records were copied, so even paying would not undo the breach.\n\n### Other common threats to government\n| Threat | Meaning |\n|---|---|\n| Nation-state espionage (APTs) | Long, hidden attacks on classified and strategic data; can stay undetected for months |\n| Insider threats | Current or former staff, contractors or partners — intentional (sabotage) or accidental (mishandling data) |\n| DDoS attacks | Flooding services with traffic; common during elections or political events |\n| Malware and zero-day exploits | Hidden malicious software; flaws exploited before patches exist |\n| Supply-chain attacks | Compromise through a vendor or software supplier |\n\n**Conclusion:** this was a classic chain — phishing opened the door and ransomware did the damage."
-    },
-    {
-     "marks": 4,
-     "q": "Using the NIST Cybersecurity Framework cycle, explain how the city corporation should respond and prevent a repeat.",
-     "points": [
-      "Continuous cycle: Identify → Protect → Detect → Respond → Recover",
-      "Respond: isolate systems, tested incident-response plan, preserve evidence, inform BGD e-GOV CIRT, communicate honestly",
-      "Recover: restore from clean backups, feed lessons back",
-      "Prevention: training, MFA, audits and vulnerability assessments, encryption, patching, legacy modernisation, Zero Trust, collaboration with agencies"
-     ],
-     "model": "The deck says public bodies manage cyber risk best as a **continuous cycle, not a one-time project**, aligned to the **NIST Cybersecurity Framework**.\n\n[flow] NIST CSF cycle\nIdentify → Protect → Detect → Respond → Recover → (lessons back to Identify)\n\n| Stage | What the city corporation should do |\n|---|---|\n| **Identify** | Map critical assets (tax portal, NID-linked databases), data flows and suppliers |\n| **Protect** | Multi-factor authentication so a stolen password is not enough; role-based, least-privilege access; encrypt citizen data at rest and in transit; patch and retire unsupported legacy systems |\n| **Detect** | Continuous network monitoring to spot unusual logins and large data transfers early (AI-driven threat detection) |\n| **Respond** | Follow a tested incident-response plan: isolate infected servers, preserve logs and images as evidence, report to the national incident-response team (BGD e-GOV CIRT), tell citizens quickly and honestly |\n| **Recover** | Restore services from clean, offline backups; check integrity; feed lessons into the next cycle |\n\n### Preventing a repeat\n• **Employee training** — recognising phishing is the deck's first prevention measure; employees are \"often the weakest link\"\n• **Regular security audits and vulnerability assessments**\n• **Collaboration** with national and international cybersecurity agencies and cross-agency information sharing\n• **Future technology** — Zero Trust architecture (continuous verification of every user and device), next-generation firewalls\n\n**Conclusion:** the attack succeeded at Protect (no MFA, weak training) and Detect (data left unnoticed); the NIST cycle closes both gaps and makes recovery planned rather than improvised."
-    }
-   ]
-  },
-  {
-   "id": "q-egov-data",
-   "rank": 21,
-   "t": "g-privacy",
-   "covers": [
-    "g-privacy",
-    "g-nist",
-    "g-importance"
-   ],
-   "marks": 10,
-   "q": "Citizen data leak and public trust",
-   "scenario": "A researcher finds that a government service-registration website shows citizens' full names, NID numbers, phone numbers and addresses to anyone who uses a simple search query, because of a misconfigured database. Millions of records are exposed for weeks. After the news spreads, many people refuse to use online government services. (Bangladesh faced a similar case in July 2023, when a government website exposed the personal data of around 50 million citizens.)",
-   "parts": [
-    {
-     "marks": 3,
-     "q": "Explain the principles of safeguarding citizen data by design. Which were broken here?",
-     "points": [
-      "Data minimisation — collect and keep only what is needed, only as long as needed",
-      "Strong access control — role-based, least privilege",
-      "Encryption everywhere — at rest and in transit, including third parties",
-      "Privacy by design — built in at the design stage, not as an afterthought"
-     ],
-     "model": "| Principle (DP deck) | Meaning | Broken in this case? |\n|---|---|---|\n| **Data minimisation** | Collect and retain only what a service genuinely needs, only as long as needed | Yes — full NID numbers and addresses were kept searchable long after registration |\n| **Strong access control** | Role-based access and least privilege limit who can see citizen records | Yes — the public could query the database |\n| **Encryption everywhere** | Protect data at rest and in transit, across every system and third party | Yes — records were readable in plain text |\n| **Privacy by design** | Bake protection into new services at the design stage, not as an afterthought | Yes — a misconfiguration shows security was not part of the design |\n\n**Conclusion:** every one of the four principles failed, which is why a single configuration error exposed millions of people."
-    },
-    {
-     "marks": 4,
-     "q": "What governance measures and employee responsibilities could have prevented the leak or limited the damage?",
-     "points": [
-      "Governance: clear data ownership and accountability, independent audits, documented breach-notification procedures, staff training, vendor/third-party agreements",
-      "Employees: raise awareness, proper data handling, follow security protocols (strong passwords, MFA), report incidents promptly, continuous training",
-      "Regular security audits and vulnerability assessments; incident response planning"
-     ],
-     "model": "### Governance that makes it stick (DP deck)\n| Measure | How it would have helped |\n|---|---|\n| Clear data ownership and accountability per system | A named owner would have been responsible for checking the site's configuration |\n| Independent audits and compliance reviews | An audit or vulnerability assessment would have found the open search |\n| Documented breach-notification procedures | The leak would have been closed and citizens informed quickly, not after weeks |\n| Staff training on handling sensitive records | Staff would know NID data must never be publicly searchable |\n| Vendor and third-party data-sharing agreements | If a contractor built the site, the contract would bind them to security standards |\n\n### Role of employees\n1. **Raising awareness** of threats and best practice\n2. **Proper data handling** — no unauthorised sharing; secure channels\n3. **Following security protocols** — strong passwords, multi-factor authentication\n4. **Reporting incidents** promptly to supervisors or IT\n5. **Continuous training** on the latest threats\n\n**Conclusion:** technology failed, but governance and people are what should have caught it — the deck calls employees \"often the weakest link\"."
-    },
-    {
-     "marks": 3,
-     "q": "How can the government rebuild public trust after this leak?",
-     "points": [
-      "Trust is the real measure of success: safe, fair, accountable",
-      "Transparency, accountability, reliability, responsiveness",
-      "Report openly on performance; make data protection a service standard"
-     ],
-     "model": "The deck says **\"trust is the real measure of success\"**: citizens judge digital government less by technology and more by whether it feels safe, fair and accountable.\n\n| Trust pillar | Action after the leak |\n|---|---|\n| **Transparency** | Explain plainly what data was exposed, why, and how it is now protected |\n| **Accountability** | Name the responsible owners, with real consequences for the lapse |\n| **Reliability** | Keep the fixed services available and consistent so people return |\n| **Responsiveness** | Communicate quickly and honestly; help affected citizens guard against identity fraud |\n\nThe deck's priorities add: **report openly on performance** with regular plain-language updates, and **make data protection a service standard** built into every new service's design.\n\n**Conclusion:** trust returns through honest communication plus visible fixes, not through silence."
-    }
-   ]
   }
  ],
  "examPattern": {
@@ -1451,6 +923,6 @@ HUB.add('quizzes', {
    8
   ],
   "each": 10,
-  "scope": "Expected pattern: 8 scenario questions, 4 technical and 4 non-technical, answer any 5, each 10 marks in about 3 parts. Questions 1–8 follow the teacher's announced concepts one by one; 9–13 cover the newest decks; 14–21 are a safety net from the earlier decks."
+  "scope": "Expected pattern: 8 scenario questions, 4 technical and 4 non-technical, answer any 5, each 10 marks in about 3 parts. Questions 1–8 follow the teacher's concepts one by one; 9 and 10 are the most likely extras from the newest decks."
  }
 });

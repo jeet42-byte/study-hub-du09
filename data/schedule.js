@@ -118,7 +118,7 @@ HUB.add('notices', {
   course: 'research-methods',
   date: '2026-11-29',
   title: 'Final: content analysis dropped, multivariate analysis added',
-  body: 'Chapter 7 (content analysis) is no longer part of the Research Methodology final, and multivariate analysis was taught in the last class. The exam bank now has the 10 most likely questions, each with a full answer, worked tables and diagrams: bivariate and multivariate tables, ethics, report writing, surveys, central tendency, sampling, grounded-theory coding, research terms, and ethnography.',
+  body: 'Chapter 7 (content analysis) is no longer part of the Research Methodology final, and multivariate analysis was taught in the last class. The exam bank now has 10 questions in chapter order: one for each examinable chapter (1, 2, 3, 4, 5, 6, 8, 9) plus two more from Chapter 6 (the bivariate percentage table and multivariate analysis). Each has a detailed answer with worked tables, calculations and diagrams.',
   link: '#/exams/rm-final/essay',
 });
 
@@ -126,7 +126,7 @@ HUB.add('notices', {
   course: 'cyber-crime',
   date: '2026-11-29',
   title: 'Cyber Crime final: question concepts and two new decks',
-  body: 'The paper has 8 questions, 4 technical and 4 non-technical. The teacher\'s concepts: (1) an insider stealing or leaking data; (2) forensic tools, where to collect evidence, restoring deleted data and from which devices; (3) the whole forensic investigation, including MAC address and IMEI; (4) criminological theories and offender psychology for a case such as an online scam; (5) investigating and prosecuting online gambling or pornography under the law; (6) as IO in a case involving Bangladesh and abroad; (7) measures after an AI-driven attack; (8) the mid-term questions. Questions 1–8 in the exam bank answer them in that order, built on the two newest decks (Cybercrime and Criminological Theory; Cyber Laws and Strategies of Bangladesh), which are now under Resources. Questions 9–13 cover the rest of those decks.',
+  body: 'The paper has 8 questions, 4 technical and 4 non-technical. The teacher\'s concepts: (1) an insider stealing or leaking data; (2) forensic tools, where to collect evidence, restoring deleted data and from which devices; (3) the whole forensic investigation, including MAC address and IMEI; (4) criminological theories and offender psychology for a case such as an online scam; (5) investigating and prosecuting online gambling or pornography under the law; (6) as IO in a case involving Bangladesh and abroad; (7) measures after an AI-driven attack; (8) the mid-term questions. Questions 1–8 in the exam bank answer them in that order, built on the two newest decks (Cybercrime and Criminological Theory; Cyber Laws and Strategies of Bangladesh), which are now under Resources. Questions 9 (cyber laws of Bangladesh) and 10 (technology-facilitated sexual violence) are the two most likely extras; the bank has 10 questions in all.',
   link: '#/exams/cyber-final/essay',
 });
 
