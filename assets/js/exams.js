@@ -419,9 +419,11 @@
   //   "[layers] Caption" + "Label | note" lines, outermost first        nested layers
   //   "[hub] Caption" + "= centre" + "Label | note" lines               hub and partners
   //   "[tip] text" / "[trap] text" / "[key] text"                       callout box
-  // "**bold**" works inline, and a short label before " — " in a list item is bolded.
+  // "**bold**" and "*italic*" work inline, and a short label before " — " in a list item is bolded.
   function inline(text) {
-    return U.esc(text).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
+    return U.esc(text)
+      .replace(/\*\*(.+?)\*\*/g, '<b>$1</b>')
+      .replace(/(^|[\s(])\*([^*\s][^*]*?[^*\s]|[^*\s])\*(?=[\s.,;:)!?]|$)/g, '$1<i>$2</i>');
   }
 
   function chart(lines) {
