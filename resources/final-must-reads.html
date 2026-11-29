@@ -1,0 +1,752 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Final Exam Must-Reads</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday: a revision booklet for two finals
+   IDEA a medicine-box label: each question is a labelled compartment with dose (marks), method and warnings
+   PICTURE the question map on the first screen; inside each answer, its own diagram or chart
+   COLOUR white, emerald for Cyber Crime, pale pink for Research Methodology, black ink; night #04140d
+   TYPE Schibsted Grotesk 800 headings + Schibsted Grotesk text
+   LAYOUT title + exam facts across the top, 10-card map beneath; answers in one reading column with diagrams beside text where wide */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#04140d);--ink:light-dark(#0b0b0b,#e8f4ee);--mut:light-dark(#4f5a56,#9db5aa);--line:light-dark(#dfe5e2,#173528);--panel:light-dark(#f4f8f6,#0a2117);--em:light-dark(#00a86b,#2fd497);--emd:light-dark(#00704a,#7be8bd);--emsoft:light-dark(#e2f6ee,#0d3324);--pk:light-dark(#ffd6e0,#3d1b27);--pkd:light-dark(#a3123f,#ff9dbb);--pksoft:light-dark(#fff0f4,#2a121b);--warn:light-dark(#b3261e,#ff8a80);--warnsoft:light-dark(#fdecea,#341210)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16.5px/1.6 "Schibsted Grotesk",system-ui,sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:clamp(26px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+h1{font-weight:800;font-size:clamp(34px,5vw,52px);line-height:1.05;letter-spacing:-.02em;margin:0 0 14px}
+h2{font-weight:800;font-size:clamp(24px,3vw,32px);line-height:1.12;letter-spacing:-.015em;margin:6px 0 10px}
+h3{font-size:19px;margin:26px 0 8px;line-height:1.3}
+p{margin:0 0 12px}
+a{color:inherit}
+.lead{font-size:18px;color:var(--mut);max-width:62ch}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:12px;margin:22px 0 26px}
+.fact{border:1.5px solid var(--ink);border-radius:4px;padding:12px 14px}
+.fact b{display:block;font-size:17px}
+.fact span{color:var(--mut);font-size:14.5px}
+.fact.cy{background:var(--emsoft);border-color:var(--em)}
+.fact.rm{background:var(--pksoft);border-color:var(--pkd)}
+.map{display:grid;grid-template-columns:repeat(auto-fit,minmax(13.5em,1fr));gap:10px}
+.card{display:block;text-decoration:none;border-radius:4px;padding:14px 14px 12px;border:1.5px solid transparent;min-height:118px;transition:transform .15s}
+.card:hover{transform:translateY(-2px)}
+.card:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.card.cy{background:var(--em);color:#fff}
+.card.rm{background:var(--pk);color:light-dark(#3b0a1b,#ffd6e0)}
+.card .n{font-weight:800;font-size:26px;line-height:1}
+.card .t{display:block;font-weight:700;margin:6px 0 4px;line-height:1.25}
+.card .k{font-size:13.5px;opacity:.92}
+.legend{display:flex;flex-wrap:wrap;gap:14px;margin-top:12px;font-size:14px;color:var(--mut)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+section.q{border-top:1.5px solid var(--line)}
+.qhead{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;align-items:start;margin-bottom:12px}
+.badge{font-weight:800;font-size:30px;line-height:1;padding:10px 12px;border-radius:4px;text-align:center;min-width:64px}
+.cy .badge{background:var(--em);color:#fff}
+.rm .badge{background:var(--pk);color:light-dark(#3b0a1b,#ffd6e0)}
+.tag{display:inline-block;font-size:13.5px;font-weight:600;padding:2px 9px;border-radius:999px;margin:0 6px 6px 0;border:1px solid var(--line)}
+.cy .tag.s{background:var(--emsoft);color:var(--emd);border-color:transparent}
+.rm .tag.s{background:var(--pksoft);color:var(--pkd);border-color:transparent}
+.ask{background:var(--panel);border-left:4px solid var(--ink);padding:12px 16px;border-radius:0 4px 4px 0;margin:8px 0 16px}
+.cy .ask{border-left-color:var(--em)}.rm .ask{border-left-color:var(--pkd)}
+.ask p{margin:0 0 4px}.ask .m{color:var(--mut);font-size:14.5px}
+.plan{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 6px}
+.plan span{font-size:14px;border:1px dashed var(--mut);border-radius:4px;padding:3px 9px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22em),1fr));gap:22px;align-items:start}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:stretch;margin:12px 0 16px;counter-reset:st}
+.flow div{flex:1 1 9.5em;background:var(--panel);border:1.5px solid var(--line);border-radius:4px;padding:9px 11px;font-size:14.5px;line-height:1.35;position:relative;counter-increment:st}
+.flow div::before{content:counter(st);display:block;font-weight:800;font-size:18px}
+.cy .flow div::before{color:var(--em)}.rm .flow div::before{color:var(--pkd)}
+.flow b{display:block;font-size:15px}
+.scroll{overflow-x:auto;margin:10px 0 16px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line)}
+th{font-weight:700;background:var(--panel)}
+td b{white-space:nowrap}
+.key{border:2px solid var(--ink);border-radius:4px;padding:12px 16px;margin:16px 0;font-weight:600}
+.cy .key{border-color:var(--em)}.rm .key{border-color:var(--pkd)}
+.key small{display:block;font-weight:500;color:var(--mut);font-size:13.5px}
+.trap{background:var(--warnsoft);border-radius:4px;padding:10px 14px;margin:12px 0;font-size:15px}
+.trap b{color:var(--warn)}
+ul,ol{margin:0 0 12px;padding-left:22px}
+li{margin-bottom:5px}
+.tl{list-style:none;padding:0;margin:12px 0;border-left:3px solid var(--em)}
+.tl li{display:grid;grid-template-columns:4.6em 1fr;gap:10px;padding:5px 0 5px 12px;position:relative}
+.tl li::before{content:"";position:absolute;left:-7.5px;top:12px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:3px solid var(--em)}
+.tl li.hot::before{background:var(--warn);border-color:var(--warn)}
+.tl time{font-weight:700;font-variant-numeric:tabular-nums}
+.bars{display:grid;gap:7px;margin:10px 0 16px}
+.bar{display:grid;grid-template-columns:minmax(7em,13em) 1fr 4.5em;gap:10px;align-items:center;font-size:14.5px}
+.bar .tr{height:16px;background:var(--panel);border-radius:3px;overflow:hidden}
+.bar .tr i{display:block;height:100%;border-radius:3px}
+.cy .bar .tr i{background:var(--em)}.rm .bar .tr i{background:var(--pkd)}
+.bar .v{font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.fig{position:relative;min-height:300px;margin:12px 0 6px;border:1px solid var(--line);border-radius:4px;background:var(--panel)}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.cap{font-size:13.5px;color:var(--mut);margin:4px 0 16px}
+svg text{font-family:"Schibsted Grotesk",system-ui,sans-serif;paint-order:stroke;stroke:var(--panel);stroke-width:4px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15em),1fr));gap:10px;margin:10px 0 16px}
+.tile{border:1.5px solid var(--line);border-radius:4px;padding:11px 13px;font-size:15px}
+.tile b{display:block;margin-bottom:3px}
+.cy .tile b{color:var(--emd)}.rm .tile b{color:var(--pkd)}
+pre.calc{background:var(--panel);border-radius:4px;padding:12px 14px;font:14.5px/1.55 ui-monospace,Menlo,Consolas,monospace;overflow-x:auto;margin:10px 0 14px}
+.verify{font-size:14px;color:var(--mut);border-top:1px dashed var(--line);padding-top:8px;margin-top:10px}
+.quick{background:var(--ink);color:var(--bg)}
+.quick .tile{border-color:color-mix(in srgb,var(--bg) 25%,transparent)}
+.quick .tile b{color:var(--bg)}
+.quick a{color:inherit}
+footer{color:var(--mut);font-size:14px}
+@media(max-width:600px){table{font-size:13.5px}th,td{padding:6px 5px}.bar{grid-template-columns:7.5em 1fr 4.2em}.bar .v{white-space:normal;line-height:1.2;font-size:13px}.qhead{grid-template-columns:1fr}.badge{justify-self:start}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:grid;grid-template-columns:7.5em 1fr;gap:10px;border:0;padding:3px 4px}.stack td::before{content:attr(data-l);font-weight:700;color:var(--mut)}}
+@media(max-width:560px){#ethFig{min-height:300px!important}}
+@media(prefers-reduced-motion:reduce){.card{transition:none}}
+
+.backlink{display:inline-block;margin:0 0 14px;font-weight:700;color:var(--emd);text-decoration:none}
+.backlink:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+
+
+<header class="band">
+ <div class="wrap">
+  <a class="backlink" href="../#/resources">← Study Hub</a>
+  <h1>10 questions to master before the finals</h1>
+  <p class="lead">Six for Cyber Crime and Security, four for Research Methodology (content analysis is dropped). Each one is written as a full 10-mark answer, with the diagram or table worth drawing in the exam.</p>
+  <div class="facts">
+   <div class="fact cy"><b>MCCJ 525 · Cyber Crime and Security</b><span>Sat 5 Dec, 3:00–6:00 pm, Room 704 · 8 scenario questions (4 technical, 4 non-technical), answer 5 × 10 marks</span></div>
+   <div class="fact rm"><b>MCCJ 521 · Research Methodology</b><span>Answer 5 of 7–8 × 10 marks · each question in 3 parts: define, explain or compare, apply or calculate</span></div>
+   <div class="fact"><b>Answer recipe for every part</b><span>Name the issue → define it → list the steps → apply to the case → close with the legal or ethical point</span></div>
+  </div>
+  <nav class="map" aria-label="Questions">
+   <a class="card cy" href="#q1"><span class="n">1</span><span class="t">Insider stealing data: detect, investigate, prevent</span><span class="k">Cyber · technical</span></a>
+   <a class="card cy" href="#q2"><span class="n">2</span><span class="t">Forensic investigation: evidence, tools, deleted data, IMEI and MAC</span><span class="k">Cyber · technical</span></a>
+   <a class="card cy" href="#q3"><span class="n">3</span><span class="t">An AI-powered attack: what to do after it, and AI in investigation</span><span class="k">Cyber · technical</span></a>
+   <a class="card cy" href="#q4"><span class="n">4</span><span class="t">Online scam: which criminological theory, and the offender's mind</span><span class="k">Cyber · non-technical</span></a>
+   <a class="card cy" href="#q5"><span class="n">5</span><span class="t">Online gambling and pornography: investigating under Bangladesh law</span><span class="k">Cyber · non-technical</span></a>
+   <a class="card cy" href="#q6"><span class="n">6</span><span class="t">A case that crosses borders: who to contact, how to investigate</span><span class="k">Cyber · non-technical</span></a>
+   <a class="card rm" href="#q7"><span class="n">7</span><span class="t">Sampling: probability vs non-probability, with calculations</span><span class="k">Research · Ch 4</span></a>
+   <a class="card rm" href="#q8"><span class="n">8</span><span class="t">Analysing quantitative data: averages, outliers, percentage tables</span><span class="k">Research · Ch 6 · calculation</span></a>
+   <a class="card rm" href="#q9"><span class="n">9</span><span class="t">Research ethics: principles, consent and the famous cases</span><span class="k">Research · Ch 8</span></a>
+   <a class="card rm" href="#q10"><span class="n">10</span><span class="t">Grounded theory and coding, with the gang-recruitment example</span><span class="k">Research · Ch 2–3</span></a>
+  </nav>
+  <div class="legend"><span><i style="background:var(--em)"></i>Cyber Crime and Security</span><span><i style="background:var(--pk)"></i>Research Methodology</span><span>Built from your course notes and slides; a few law points are flagged to check.</span></div>
+ </div>
+</header>
+
+<!-- ================= Q1 ================= -->
+<section class="q cy band" id="q1"><div class="wrap">
+ <div class="qhead"><div class="badge">Q1</div><div><span class="tag s">Cyber · technical</span><span class="tag">Insider threat</span><span class="tag">Mid-term topic</span>
+ <h2>An insider is leaking confidential data to outsiders. How do you investigate?</h2></div></div>
+ <div class="ask"><p><b>Likely exam form:</b> An IT officer at a private bank is suspected of copying customer data and passing it to an outside fraud gang. (a) How would you detect and confirm the leak? [3] (b) How would you collect and analyse the evidence? [4] (c) What would you recommend to stop it happening again? [3]</p><p class="m">Answer in this order: confirm quietly → preserve before he notices → build a timeline → link him to the outsider → prevent.</p></div>
+
+ <h3>(a) Detect and confirm: what an insider threat is</h3>
+ <p>An <b>insider threat</b> is the misuse of <i>legitimate</i> access by an employee, contractor or partner to harm the organisation: stealing data, leaking secrets or sabotage. It is hard to spot because the person is allowed to be on the system. Your slides note that insiders cause far more incidents than outside penetration (71% vs 25%).</p>
+ <div class="two">
+  <div>
+   <p><b>Technical warning signs</b></p>
+   <ul><li>DLP alert: customer files attached to personal email or uploaded to Google Drive or WeTransfer</li><li>SIEM or UEBA anomaly: logins at night, bulk database exports, access outside his role</li><li>A USB storage device connected to a workstation</li><li>Deleting logs, running wiping tools, or using a VPN or Tor</li></ul>
+  </div>
+  <div>
+   <p><b>Human warning signs</b></p>
+   <ul><li>Sudden money problems or unexplained wealth</li><li>Resentment after being passed over or disciplined</li><li>Unusual contact with a competitor or an outsider</li><li>Resignation pending, or refusing to take leave (someone else would see his work)</li></ul>
+  </div>
+ </div>
+ <p><b>First move:</b> get legal authority and management or HR approval, and keep the inquiry <b>covert</b>. If the suspect is tipped off, he can wipe his phone and delete files. Bring in the legal team early, because the evidence may go to court.</p>
+
+ <h3>(b) Collect and analyse: where the evidence is</h3>
+ <div class="scroll"><table class="stack">
+  <thead><tr><th>Source</th><th>What it proves</th><th>How</th></tr></thead>
+  <tbody>
+   <tr><td data-l="Source"><b>His workstation</b></td><td data-l="Proves">Files opened (LNK files, jump lists), <b>USB devices connected</b> with make, serial and time (registry USBSTOR), webmail uploads in browser history</td><td data-l="How">Image with a write blocker (FTK Imager), hash, analyse the copy in Autopsy or Magnet AXIOM</td></tr>
+   <tr><td data-l="Source"><b>Server and database logs</b></td><td data-l="Proves">Who ran bulk queries or exports, and when</td><td data-l="How">Export the audit logs before they rotate; hash them</td></tr>
+   <tr><td data-l="Source"><b>Email, proxy, DLP, firewall</b></td><td data-l="Proves">Data leaving: attachments, uploads, destination IPs and sites</td><td data-l="How">Mail gateway records, proxy logs, DLP incidents</td></tr>
+   <tr><td data-l="Source"><b>Login, VPN, door access, CCTV</b></td><td data-l="Proves">He was physically or remotely present at those times</td><td data-l="How">Active Directory, VPN and badge logs; CCTV footage</td></tr>
+   <tr><td data-l="Source"><b>His phone (lawful seizure)</b></td><td data-l="Proves">Chats with the outsider, photos of screens, payment messages</td><td data-l="How">Faraday bag, then Cellebrite UFED or Oxygen extraction</td></tr>
+   <tr><td data-l="Source"><b>Money trail</b></td><td data-l="Proves">Payment from the gang: the motive</td><td data-l="How">Bank or bKash/Nagad records through a legal request</td></tr>
+  </tbody></table></div>
+ <p><b>Analyse by building one timeline</b> (log2timeline/Plaso) that merges every source. The case is proved when <b>two independent sources agree</b>, for example a door-access entry at 18:40 and a database export from his account at 18:52.</p>
+ <p><b>A timeline you can draw in the exam:</b></p>
+ <ol class="tl">
+  <li><time>18:40</time><span>Badge entry, 2nd floor, after office hours (door log)</span></li>
+  <li><time>18:52</time><span>Bulk export of 12,000 customer records from his account (database audit log)</span></li>
+  <li class="hot"><time>19:05</time><span>USB drive, serial 0A13…, connected (registry USBSTOR)</span></li>
+  <li class="hot"><time>19:14</time><span>customers.xlsx uploaded to a personal Gmail account (proxy and browser history)</span></li>
+  <li><time>19:20</time><span>WhatsApp to an unknown number: "sent" (phone extraction)</span></li>
+  <li><time>21:30</time><span>Tk 2 lakh received in his bKash account (financial records)</span></li>
+ </ol>
+ <p><b>Chain of custody throughout:</b> label, bag, hash and log every item. Interview the suspect <b>last</b>, when you can confront him with the timeline.</p>
+
+ <h3>(c) Prevent: controls to recommend</h3>
+ <div class="grid3">
+  <div class="tile"><b>Least privilege (IAM)</b>Staff see only the data their role needs.</div>
+  <div class="tile"><b>PAM</b>Admin accounts are checked out, recorded and time-limited.</div>
+  <div class="tile"><b>DLP</b>Blocks customer data leaving by email, USB or cloud.</div>
+  <div class="tile"><b>Logging + SIEM/UEBA</b>Alerts on night logins and bulk exports.</div>
+  <div class="tile"><b>USB and cloud control</b>Block storage devices and personal cloud uploads.</div>
+  <div class="tile"><b>People</b>Background checks, separation of duties, awareness, quick offboarding.</div>
+ </div>
+ <div class="key">Write this line: "An insider investigation must prove who did what, when, how, and to whom, using a timeline built from independent sources, while keeping the chain of custody unbroken."</div>
+ <div class="trap"><b>Trap:</b> Don't seize his computer on day one without preserving the server logs and his cloud accounts. Logs rotate and accounts can be deleted remotely. Your slides' case study lost its data exactly this way: a VPN auto-connected and triggered a remote wipe.</div>
+</div></section>
+
+<!-- ================= Q2 ================= -->
+<section class="q cy band" id="q2"><div class="wrap">
+ <div class="qhead"><div class="badge">Q2</div><div><span class="tag s">Cyber · technical</span><span class="tag">Digital forensics</span><span class="tag">Asked in two forms</span>
+ <h2>How do you conduct a forensic investigation? Where is the evidence, and how do you recover deleted data?</h2></div></div>
+ <div class="ask"><p><b>Likely exam form:</b> Police seize a fraud suspect's laptop, phone and SIM. (a) Describe how you would conduct the forensic investigation [4]. (b) Where would you collect evidence, and which tools would you use? [3] (c) How can deleted data be recovered, and from which devices? Where would you find the MAC address and IMEI? [3]</p></div>
+
+ <h3>(a) The process: six stages, plus what the first responder does</h3>
+ <p><b>Digital forensics</b> is investigating digital devices to identify, recover and document evidence in a way that holds up in court.</p>
+ <div class="flow">
+  <div><b>Identification</b>Which devices, accounts and clouds may hold evidence</div>
+  <div><b>Collection</b>Seize lawfully, with a warrant or authority</div>
+  <div><b>Preservation</b>Write blocker, image, hash, Faraday bag, custody form</div>
+  <div><b>Analysis</b>Examine only the copy with validated tools</div>
+  <div><b>Documentation</b>Every step, tool and version, every hash</div>
+  <div><b>Presentation</b>A report that survives cross-examination</div>
+ </div>
+ <div class="two">
+  <div>
+   <p><b>At the scene (first responder):</b></p>
+   <ul><li>Secure the scene; nobody touches the devices</li><li>Photograph the screens, cables and serial numbers</li><li><b>On stays on, off stays off</b>: don't switch on a powered-off device</li><li>Phone into a Faraday bag or airplane mode, to stop a remote wipe</li><li>If the laptop is on: capture <b>RAM first</b> (live acquisition), then image the disk (static)</li></ul>
+  </div>
+  <div>
+   <p><b>In the lab:</b></p>
+   <ul><li>Bit-for-bit image through a <b>write blocker</b></li><li><b>Hash</b> (SHA-256) the original and the copy: if they match, the copy is identical</li><li>Store the original; analyse only the copy</li><li>Keep the <b>chain of custody</b>: who held it, when, and why</li></ul>
+  </div>
+ </div>
+
+ <h3>(b) Where to collect evidence, and with which tools</h3>
+ <div class="scroll"><table class="stack">
+  <thead><tr><th>Device or place</th><th>Evidence</th><th>Identifiers found here</th><th>Tools</th></tr></thead>
+  <tbody>
+   <tr><td data-l="Device"><b>Laptop or PC</b></td><td data-l="Evidence">Documents, browser history, emails, USB history, deleted files, RAM</td><td data-l="IDs">MAC address (network adapter; Windows registry network profiles), serial number</td><td data-l="Tools">FTK Imager, EnCase, Autopsy, X-Ways, Volatility</td></tr>
+   <tr><td data-l="Device"><b>Mobile phone</b></td><td data-l="Evidence">Calls, SMS, WhatsApp and Telegram databases, photos with GPS, app logs</td><td data-l="IDs"><b>IMEI</b> (dial *#06#, the SIM tray or box, Settings), Wi-Fi and Bluetooth MAC</td><td data-l="Tools">Cellebrite UFED, Oxygen, Magnet AXIOM, XRY</td></tr>
+   <tr><td data-l="Device"><b>SIM card</b></td><td data-l="Evidence">Contacts and SMS stored on the SIM</td><td data-l="IDs"><b>ICCID</b> (SIM serial), <b>IMSI</b> (subscriber)</td><td data-l="Tools">SIM reader in UFED or XRY</td></tr>
+   <tr><td data-l="Device"><b>Mobile operator</b></td><td data-l="Evidence">Call detail records, cell-tower locations, IMEI–SIM pairings</td><td data-l="IDs">IMEI, IMSI, phone number</td><td data-l="Tools">Legal request through BTRC or the operator</td></tr>
+   <tr><td data-l="Device"><b>Router or Wi-Fi</b></td><td data-l="Evidence">Which devices connected, when, and to which sites</td><td data-l="IDs">Device <b>MAC</b> in DHCP logs, IP addresses</td><td data-l="Tools">Log export, Wireshark</td></tr>
+   <tr><td data-l="Device"><b>Cloud and email</b></td><td data-l="Evidence">Backups, synced photos, mail, login IP history</td><td data-l="IDs">Account ID, login IPs</td><td data-l="Tools">Legal request, Google Takeout, MailXaminer</td></tr>
+   <tr><td data-l="Device"><b>CCTV and IoT</b></td><td data-l="Evidence">Footage, motion events, smart-lock logs</td><td data-l="IDs">Device MAC, serial</td><td data-l="Tools">DVR export, Magnet AXIOM</td></tr>
+  </tbody></table></div>
+ <p class="cap"><b>IMEI</b> identifies the handset, <b>ICCID</b> the SIM card, <b>IMSI</b> the subscriber on that SIM, and <b>MAC</b> the network chip. Changing the SIM does not change the IMEI, which is how a phone is traced across SIM swaps.</p>
+
+ <h3>(c) Recovering deleted data</h3>
+ <p><b>Why recovery works:</b> deleting a file usually removes only its entry in the file table (its "address label"). The content stays on the disk until new data overwrites it.</p>
+ <div class="fig" id="delFig" style="min-height:210px" role="img" aria-label="Diagram: deleting removes the file table entry while data blocks remain until overwritten"></div>
+ <p class="cap">After deletion the label is gone, but the blocks remain until they are reused. Carving finds them by their file signature, such as the start of a JPG or PDF.</p>
+ <div class="scroll"><table class="stack">
+  <thead><tr><th>Technique</th><th>What it recovers</th><th>Tools</th></tr></thead>
+  <tbody>
+   <tr><td data-l="Technique"><b>File system analysis</b></td><td data-l="Recovers">Recycle bin, deleted table entries (e.g. NTFS MFT records), metadata</td><td data-l="Tools">Autopsy, Sleuth Kit, X-Ways</td></tr>
+   <tr><td data-l="Technique"><b>Data carving</b></td><td data-l="Recovers">Files in unallocated space, even after formatting</td><td data-l="Tools">PhotoRec, Scalpel, Foremost</td></tr>
+   <tr><td data-l="Technique"><b>Memory forensics</b></td><td data-l="Recovers">Open chats, passwords and keys that were never saved</td><td data-l="Tools">Volatility</td></tr>
+   <tr><td data-l="Technique"><b>Physical mobile extraction</b></td><td data-l="Recovers">Deleted SMS and WhatsApp rows still in the database; chip-off for damaged phones</td><td data-l="Tools">Cellebrite UFED, Oxygen</td></tr>
+   <tr><td data-l="Technique"><b>Backups and cloud</b></td><td data-l="Recovers">Data deleted from the device but kept in iCloud, Google or WhatsApp backups</td><td data-l="Tools">Legal request, provider export</td></tr>
+  </tbody></table></div>
+ <p><b>Devices that can yield deleted data, from most to least likely:</b></p>
+ <div class="bars" aria-label="How likely deleted data is to survive, by device">
+  <div class="bar"><span>Cloud backups</span><span class="tr"><i style="width:90%"></i></span><span class="v">high</span></div>
+  <div class="bar"><span>Hard disk (HDD)</span><span class="tr"><i style="width:82%"></i></span><span class="v">high</span></div>
+  <div class="bar"><span>USB stick, SD card</span><span class="tr"><i style="width:70%"></i></span><span class="v">good</span></div>
+  <div class="bar"><span>Phone, physical extraction</span><span class="tr"><i style="width:55%"></i></span><span class="v">medium</span></div>
+  <div class="bar"><span>CCTV DVR</span><span class="tr"><i style="width:35%"></i></span><span class="v">days only</span></div>
+  <div class="bar"><span>SSD with TRIM</span><span class="tr"><i style="width:18%"></i></span><span class="v">low</span></div>
+ </div>
+ <p class="cap">A rule of thumb, not measured data. SSDs erase deleted blocks automatically (TRIM), encrypted phones protect data after a factory reset, and DVRs overwrite their footage in a loop.</p>
+ <div class="key">Write this line: "Image first, hash both copies, analyse only the copy. Deleted data survives until it is overwritten, so act fast and never use the suspect device."</div>
+ <div class="trap"><b>Trap:</b> Don't confuse a <b>write blocker</b> (stops writing to a disk) with a <b>Faraday bag</b> (blocks radio signals to a phone), or <b>hashing</b> (proves nothing changed) with <b>encryption</b> (hides data).</div>
+</div></section>
+
+<!-- ================= Q3 ================= -->
+<section class="q cy band" id="q3"><div class="wrap">
+ <div class="qhead"><div class="badge">Q3</div><div><span class="tag s">Cyber · technical</span><span class="tag">AI deck</span><span class="tag">Incident response</span>
+ <h2>A cyber attack was carried out using AI. What do you do after it, and how does AI help the investigation?</h2></div></div>
+ <div class="ask"><p><b>Likely exam form:</b> A finance officer transferred Tk 2 crore after a video call with a deepfake of the CEO. AI-written phishing emails spread malware across the company at the same time. (a) How does AI change cybercrime? [3] (b) What measures would you take after the attack? [4] (c) How can AI help the investigation, and what are its limits? [3]</p></div>
+
+ <h3>(a) How criminals use AI</h3>
+ <div class="grid3">
+  <div class="tile"><b>Deepfake voice and video</b>A fake "boss" orders an urgent payment. In 2024 a Hong Kong employee of the firm Arup paid about US$25 million after a deepfake video meeting.</div>
+  <div class="tile"><b>AI phishing</b>Fluent, personalised emails in Bangla or English, written at scale, with no spelling mistakes to give them away.</div>
+  <div class="tile"><b>Smarter malware</b>Code that changes its shape to avoid antivirus signatures, and finds weaknesses automatically.</div>
+  <div class="tile"><b>Sextortion and fake content</b>Fabricated intimate images used to blackmail victims.</div>
+ </div>
+ <p>AI makes attacks <b>faster, cheaper, more convincing and more numerous</b>, so defenders need speed and automation too.</p>
+
+ <h3>(b) Measures after the attack: the incident-response cycle</h3>
+ <div class="flow">
+  <div><b>Contain</b>Isolate infected PCs, disable compromised accounts, block malicious domains and IPs</div>
+  <div><b>Stop the money</b>Call the bank or MFS at once to recall or freeze the transfer; alert BFIU</div>
+  <div><b>Preserve evidence</b>Meeting recording and logs, email headers, malware samples, RAM images; hash everything</div>
+  <div><b>Verify the deepfake</b>Look for visual and audio artefacts, check metadata, confirm through a known channel</div>
+  <div><b>Eradicate and recover</b>Remove the malware, patch, reset passwords, restore from clean backups</div>
+  <div><b>Report and learn</b>Report to BGD e-GOV CIRT and the police cyber unit; add a payment call-back rule, MFA and training</div>
+ </div>
+ <p>This follows the <b>NIST</b> response logic in your government deck: Identify → Protect → Detect → <b>Respond → Recover</b>, and the lessons go back into Identify.</p>
+
+ <h3>(c) AI as the investigator's assistant</h3>
+ <div class="flow">
+  <div><b>Incident</b></div><div><b>Collect evidence</b></div><div><b>Process data</b></div><div><b>AI analysis</b>Pattern finding</div><div><b>Human investigation</b></div><div><b>Verify</b></div><div><b>Legal assessment</b></div>
+ </div>
+ <div class="two">
+  <div><p><b>What AI does well</b></p><ul><li><b>Triage</b> terabytes of data down to what matters</li><li><b>Anomaly detection</b> in logs and network traffic</li><li><b>Malware analysis</b> by behaviour, not signature</li><li><b>Attribution</b>: linking IPs, domains, accounts and devices</li><li><b>NLP</b> on chats and posts; image and face analysis; CCTV enhancement</li><li><b>Deepfake detection</b> and timeline reconstruction</li></ul></div>
+  <div><p><b>Its limits</b></p><ul><li>False positives and negatives</li><li>Bias from skewed training data</li><li><b>Black box</b>: needs explainable AI (XAI) to stand up in court</li><li>Privacy: needs legal authority</li><li>It must not break the chain of custody</li><li>Courts still accept AI output only when it is corroborated</li></ul></div>
+ </div>
+ <div class="key">Write this line, word for word from the slides: "AI finds patterns and assists analysis; investigators establish facts and make accountable decisions."</div>
+</div></section>
+
+<!-- ================= Q4 ================= -->
+<section class="q cy band" id="q4"><div class="wrap">
+ <div class="qhead"><div class="badge">Q4</div><div><span class="tag s">Cyber · non-technical</span><span class="tag">Criminology</span><span class="tag">Case study</span>
+ <h2>An online scam: which criminological theories apply, and what drives the offender?</h2></div></div>
+ <div class="ask"><p><b>Likely exam form:</b> A group of young men runs fake "bKash prize" calls and Facebook job scams from a village, cheating hundreds of people. (a) Which theories explain the crime? [4] (b) Explain the psychology of the offenders [3] (c) Suggest prevention based on theory [3]</p></div>
+
+ <h3>(a) Five theories, each applied to the scam</h3>
+ <div class="two">
+  <div class="fig" id="ratFig" style="min-height:290px" role="img" aria-label="Routine activity theory triangle applied to an online scam"></div>
+  <div>
+   <p><b>Routine Activity Theory</b> (Cohen &amp; Felson, 1979) is the strongest fit. A crime happens when three things meet in time and space:</p>
+   <ul><li><b>A motivated offender</b>: unemployed youths wanting quick money</li><li><b>A suitable target</b>: new MFS users who trust a "bKash officer" and don't know how OTPs work</li><li><b>No capable guardian</b>: no verification, weak awareness, little policing online</li></ul>
+   <p>Online, "time and space" is the network itself: the scammer and victim meet in a phone call or on Facebook.</p>
+  </div>
+ </div>
+ <div class="scroll"><table class="stack">
+  <thead><tr><th>Theory</th><th>Core idea</th><th>Applied to the scam</th></tr></thead>
+  <tbody>
+   <tr><td data-l="Theory"><b>Rational Choice</b><br><small>Cornish &amp; Clarke</small></td><td data-l="Idea">Offenders weigh effort, risk and reward</td><td data-l="Applied">Low effort (a phone and a script), low risk (rarely caught), high reward</td></tr>
+   <tr><td data-l="Theory"><b>Space Transition</b><br><small>Jaishankar, 2008</small></td><td data-l="Idea">People behave differently in cyberspace; anonymity and weak deterrence free them to offend</td><td data-l="Applied">Men who would never rob face to face will cheat a stranger on the phone</td></tr>
+   <tr><td data-l="Theory"><b>Social Learning / Differential Association</b><br><small>Akers; Sutherland</small></td><td data-l="Idea">Crime is learned from peers: techniques, motives, attitudes</td><td data-l="Applied">Scripts and "training" passed around the village group; success is admired</td></tr>
+   <tr><td data-l="Theory"><b>Neutralisation</b><br><small>Sykes &amp; Matza, 1957</small></td><td data-l="Idea">Excuses switch off guilt</td><td data-l="Applied">"They were greedy" (denial of victim); "they won't miss Tk 5,000" (denial of injury)</td></tr>
+   <tr><td data-l="Theory"><b>General Strain</b><br><small>Agnew</small></td><td data-l="Idea">Stress and blocked goals push people to crime</td><td data-l="Applied">Unemployment and family pressure, with no legitimate route to income</td></tr>
+  </tbody></table></div>
+
+ <h3>(b) The offender's psychology</h3>
+ <p><b>The online disinhibition effect</b> (Suler, 2004) explains why people do online what they would not do face to face:</p>
+ <div class="grid3">
+  <div class="tile"><b>Dissociative anonymity</b>"Nobody knows it's me."</div>
+  <div class="tile"><b>Invisibility</b>He never sees the victim's face or distress.</div>
+  <div class="tile"><b>Asynchronicity</b>No immediate reaction or consequence.</div>
+  <div class="tile"><b>Dissociative imagination</b>"It's just a game, not real life."</div>
+  <div class="tile"><b>Minimised authority</b>No police or elders visible online.</div>
+  <div class="tile"><b>Moral disengagement</b><small>(Bandura)</small> Blaming victims, using soft words like "business".</div>
+ </div>
+ <p>Add <b>low self-control</b> (Gottfredson &amp; Hirschi: impulsive, wants quick reward), <b>emotional distance</b> from the victim, and the <b>thrill and status</b> of success within the group.</p>
+
+ <h3>(c) Prevention that follows from the theories</h3>
+ <p><b>Situational crime prevention</b> (Clarke) removes one side of the triangle:</p>
+ <ul><li><b>Harden the target</b>: awareness campaigns such as "bKash never asks for your PIN or OTP", and MFA</li><li><b>Add guardians</b>: MFS fraud monitoring, platform reporting, police cyber patrols</li><li><b>Reduce rewards</b>: fast account freezing and SIM blocking</li><li><b>Remove excuses</b>: publicise arrests to break the "nobody gets caught" belief</li><li>Address <b>strain</b>: digital-skills jobs for village youth</li></ul>
+ <div class="key">Write this line: "Routine activity theory explains when the scam happens, rational choice explains why it pays, and the online disinhibition effect explains why ordinary people commit it."</div>
+</div></section>
+
+<!-- ================= Q5 ================= -->
+<section class="q cy band" id="q5"><div class="wrap">
+ <div class="qhead"><div class="badge">Q5</div><div><span class="tag s">Cyber · non-technical</span><span class="tag">Law and investigation</span>
+ <h2>Online gambling and pornography: how do you investigate and build the case under Bangladesh law?</h2></div></div>
+ <div class="ask"><p><b>Likely exam form:</b> Police receive complaints about a betting app advertised on Facebook, and a Telegram channel selling intimate videos of local women. As the investigating officer (IO), (a) which laws apply? [3] (b) How would you investigate? [4] (c) What evidence will the court need? [3]</p><p class="m">Your teacher said to focus on the investigation part, so give (b) the most space.</p></div>
+
+ <h3>(a) The laws to cite</h3>
+ <div class="scroll"><table class="stack">
+  <thead><tr><th>Law</th><th>Use it for</th></tr></thead>
+  <tbody>
+   <tr><td data-l="Law"><b>Cyber Security Ordinance 2025</b><br><small>replaced the Cyber Security Act 2023; re-enacted as the Cyber Security Act 2026</small></td><td data-l="Use">Online gambling: running, promoting or taking part (s. 20 of the 2025 Ordinance: up to 2 years' jail, a fine of up to Tk 1 crore, or both); hacking, online fraud and identity offences</td></tr>
+   <tr><td data-l="Law"><b>Pornography Control Act 2012</b></td><td data-l="Use">Producing, distributing or selling pornography; using someone's image to harm or blackmail them; harsher treatment where children are involved</td></tr>
+   <tr><td data-l="Law"><b>Money Laundering Prevention Act 2012</b></td><td data-l="Use">Gambling and sales money moved through MFS, hundi or crypto</td></tr>
+   <tr><td data-l="Law"><b>Penal Code 1860</b> (cheating, s. 420)</td><td data-l="Use">Where the app cheats its users</td></tr>
+   <tr><td data-l="Law"><b>Telecommunication Act 2001</b></td><td data-l="Use">BTRC blocking of sites, apps and links</td></tr>
+   <tr><td data-l="Law"><b>Evidence Act 1872</b> (amended 2022) and <b>CrPC 1898</b></td><td data-l="Use">Admitting digital evidence; FIR, search and seizure, the charge sheet</td></tr>
+  </tbody></table></div>
+ <div class="verify">Check before the exam: one source says the online-gambling section was dropped when the 2025 Ordinance became the Cyber Security Act 2026; others say it was kept. Use the version in your slides (<a href="https://www.tbsnews.net/bangladesh/law-order/cyber-law-2025-online-gamblers-face-2-years-jail-or-tk1cr-fine-1240291">TBS</a>, <a href="https://www.dhakatribune.com/bangladesh/government-affairs/391881/cyber-law-2025-online-gamblers-to-face-2-years">Dhaka Tribune</a>, <a href="https://igaming-times.com/countries/bangladesh">iGaming Times</a>).</div>
+
+ <h3>(b) The investigation, step by step</h3>
+ <div class="flow">
+  <div><b>Complaint and case</b>GD or FIR at the police station, CID Cyber Police Centre or CTTC; Police Cyber Support for Women for the victims</div>
+  <div><b>Preserve first</b>Full-page captures with URL and time, hashed; download the app and posts before they vanish</div>
+  <div><b>Requests</b>Meta and Telegram for account data; BTRC to block only <i>after</i> preserving</div>
+  <div><b>Follow the money</b>bKash, Nagad and bank numbers used in the app; KYC records through BFIU or a court order</div>
+  <div><b>Identify and seize</b>Admins' phone numbers, IP logs, devices; search warrant, arrest, Faraday bags</div>
+  <div><b>Forensics</b>CID lab extracts chats, uploads and payment records; hashes; chain of custody</div>
+  <div><b>Charge sheet</b>Forensic report, money trail, victim and witness statements, to the Cyber Tribunal</div>
+ </div>
+ <p><b>Protect the victims in the pornography case:</b> keep their identity confidential, take the videos down fast through platform reports, record statements sensitively (by a female officer where possible), and refer them for counselling.</p>
+
+ <h3>(c) What the court will need</h3>
+ <div class="grid3">
+  <div class="tile"><b>Authentic digital evidence</b>Hash values, tool names and versions, so the defence can't claim tampering.</div>
+  <div class="tile"><b>Unbroken chain of custody</b>Who held each device, from seizure to court.</div>
+  <div class="tile"><b>Attribution</b>The accused linked to the account by device, SIM, IP and payment records.</div>
+  <div class="tile"><b>Lawful collection</b>Warrants and authorisations, with no unauthorised logins.</div>
+ </div>
+ <div class="key">Write this line: "Preserve before you block, follow the money to the people, and present evidence that is authentic, lawfully obtained and linked to the accused."</div>
+</div></section>
+
+<!-- ================= Q6 ================= -->
+<section class="q cy band" id="q6"><div class="wrap">
+ <div class="qhead"><div class="badge">Q6</div><div><span class="tag s">Cyber · non-technical</span><span class="tag">Cross-border</span><span class="tag">Cloud evidence</span>
+ <h2>A case involves Bangladesh and abroad. Which organisations do you contact, and how do you investigate?</h2></div></div>
+ <div class="ask"><p><b>Likely exam form:</b> A Dhaka student is being sextorted by someone abroad using a fake Instagram account, and the money goes to a foreign crypto wallet. As IO, (a) which organisations would you contact? [4] (b) How would you conduct the investigation and forensic analysis? [4] (c) What are the challenges? [2]</p></div>
+
+ <h3>(a) The organisations</h3>
+ <div class="fig" id="netFig" style="min-height:360px" role="img" aria-label="Network of organisations an investigating officer contacts in a cross-border case"></div>
+ <div class="scroll"><table class="stack">
+  <thead><tr><th>Organisation</th><th>Why you contact it</th></tr></thead>
+  <tbody>
+   <tr><td data-l="Who"><b>CID Cyber Police Centre / CTTC</b></td><td data-l="Why">Lead investigation and the forensic lab</td></tr>
+   <tr><td data-l="Who"><b>Interpol, through NCB Dhaka</b> (Police HQ)</td><td data-l="Why">Police-to-police contact with the suspect's country over Interpol's I-24/7 network; notices to locate a person</td></tr>
+   <tr><td data-l="Who"><b>Meta's law-enforcement portal</b> (also Google, Microsoft, TikTok)</td><td data-l="Why">A <b>preservation request</b> at once, then disclosure of subscriber data and login IPs; emergency requests where life is at risk</td></tr>
+   <tr><td data-l="Who"><b>Mutual legal assistance</b> (MLA in Criminal Matters Act 2012)</td><td data-l="Why">The formal government-to-government request when you need evidence the court will admit</td></tr>
+   <tr><td data-l="Who"><b>BFIU → Egmont Group</b></td><td data-l="Why">Financial intelligence swapped with the other country's FIU; crypto exchanges' compliance teams</td></tr>
+   <tr><td data-l="Who"><b>BGD e-GOV CIRT, NCSA, BTRC</b></td><td data-l="Why">Technical incident support, national coordination, blocking and telecom records</td></tr>
+   <tr><td data-l="Who"><b>Ministry of Foreign Affairs, embassies</b></td><td data-l="Why">Diplomatic channel; foreign police liaison officers (e.g. the FBI legal attaché)</td></tr>
+  </tbody></table></div>
+
+ <h3>(b) How to investigate: fast channels first, formal ones in parallel</h3>
+ <div class="bars" aria-label="Typical speed of each channel">
+  <div class="bar"><span>Preservation request</span><span class="tr"><i style="width:8%"></i></span><span class="v">hours</span></div>
+  <div class="bar"><span>Emergency disclosure</span><span class="tr"><i style="width:10%"></i></span><span class="v">hours</span></div>
+  <div class="bar"><span>Police-to-police (Interpol)</span><span class="tr"><i style="width:32%"></i></span><span class="v">days–weeks</span></div>
+  <div class="bar"><span>Platform data request</span><span class="tr"><i style="width:40%"></i></span><span class="v">weeks</span></div>
+  <div class="bar"><span>MLA request</span><span class="tr"><i style="width:92%"></i></span><span class="v">months</span></div>
+ </div>
+ <p class="cap">Typical order of magnitude, not fixed deadlines. This is why you <b>preserve on day one</b>, before the suspect deletes the account.</p>
+ <ol>
+  <li><b>Secure the victim's evidence:</b> with consent, extract her phone (chats, profile link, payment proof). Hash it and record the chain of custody.</li>
+  <li><b>Preserve abroad:</b> send a Meta preservation request for the fake account at once.</li>
+  <li><b>Identify:</b> login IPs and timestamps reveal the country and ISP, and reused emails or phone numbers link other accounts.</li>
+  <li><b>Coordinate:</b> NCB Dhaka passes the information to the other country's police.</li>
+  <li><b>Formal evidence:</b> an MLA request for records the court can admit, certified by the provider.</li>
+  <li><b>Money:</b> trace the wallet on the blockchain, then ask the exchange to freeze it through BFIU or Egmont. The CID recovered laundered crypto from abroad in 2026.</li>
+  <li><b>Outcome:</b> extradition, prosecution in the other country, or a joint operation, plus takedown and support for the victim.</li>
+ </ol>
+ <p>The 2016 <b>Bangladesh Bank heist</b> (about US$81 million lost through SWIFT to the Philippines) needed this kind of cooperation: the FBI, Philippine authorities, SWIFT and the New York Federal Reserve.</p>
+
+ <h3>(c) Challenges</h3>
+ <p><b>Jurisdiction</b> (data and suspects outside Bangladesh) · <b>slow MLA</b> · different laws in each country · Bangladesh is <b>not a party to the Budapest Convention</b> · encryption, ephemeral content and anonymity · language barriers and limited capacity. The UN Convention against Cybercrime (2024) may open new channels.</p>
+ <div class="key">Write this line: "Preserve fast through providers and Interpol, prove formally through mutual legal assistance, and follow the money through financial intelligence units."</div>
+</div></section>
+
+<!-- ================= Q7 ================= -->
+<section class="q rm band" id="q7"><div class="wrap">
+ <div class="qhead"><div class="badge">Q7</div><div><span class="tag s">Research · Ch 4</span><span class="tag">Very likely</span><span class="tag">Calculation</span>
+ <h2>Sampling: probability vs non-probability, with worked calculations</h2></div></div>
+ <div class="ask"><p><b>Likely exam form:</b> (a) Define population, sample and sampling, and distinguish probability from non-probability sampling [3]. (b) Explain the four probability sampling methods [4]. (c) Select 60 of 600 inmates systematically, and allocate a stratified sample [3].</p></div>
+
+ <h3>(a) Definitions and the main divide</h3>
+ <p><b>Population</b> = everyone you want to study (all 3,000 inmates of a prison). <b>Sample</b> = the smaller group that represents them (300 inmates). <b>Sampling</b> = how you choose that group.</p>
+ <div class="scroll"><table>
+  <thead><tr><th></th><th>Probability (random)</th><th>Non-probability</th></tr></thead>
+  <tbody>
+   <tr><td><b>Selection</b></td><td>Random: everyone has a known, non-zero chance</td><td>Deliberate: judgement, convenience, cost</td></tr>
+   <tr><td><b>Generalise?</b></td><td>Yes, statistically</td><td>No</td></tr>
+   <tr><td><b>Methods</b></td><td>Simple random, systematic, stratified, cluster</td><td>Convenience, purposive, snowball, quota</td></tr>
+  </tbody></table></div>
+
+ <h3>(b) The four probability methods, drawn</h3>
+ <div class="fig" id="sampFig" style="min-height:330px" role="img" aria-label="Four panels showing simple random, systematic, stratified and cluster sampling on a population of 60"></div>
+ <p class="cap">Each panel is a population of 60, with the sample of 6 filled in. Draw this in the exam: it shows the difference at a glance.</p>
+ <div class="scroll"><table class="stack">
+  <thead><tr><th>Method</th><th>How</th><th>Strength</th><th>Weakness</th></tr></thead>
+  <tbody>
+   <tr><td data-l="Method"><b>Simple random</b></td><td data-l="How">Everyone has an equal chance; names drawn by lottery or random numbers</td><td data-l="Strength">Easy, low bias</td><td data-l="Weakness">Can be unlucky; needs a full list</td></tr>
+   <tr><td data-l="Method"><b>Systematic</b></td><td data-l="How">Random start, then every k-th name (k = N ÷ n)</td><td data-l="Strength">Quick, spread evenly</td><td data-l="Weakness">Biased if the list has a pattern that matches k</td></tr>
+   <tr><td data-l="Method"><b>Stratified</b></td><td data-l="How">Divide into groups (strata), then sample randomly inside each</td><td data-l="Strength">Every subgroup represented; accurate</td><td data-l="Weakness">You must know the strata; more complex</td></tr>
+   <tr><td data-l="Method"><b>Cluster</b></td><td data-l="How">Randomly pick whole groups (wards, districts), then take all of them or sample inside</td><td data-l="Strength">Cheap for spread-out populations</td><td data-l="Weakness">Higher sampling error</td></tr>
+  </tbody></table></div>
+
+ <h3>(c) The calculations</h3>
+<pre class="calc">Systematic: N = 600 inmates, n = 60
+  k = N ÷ n = 600 ÷ 60 = 10
+  Random start between 1 and 10, say 7
+  Sample = 7, 17, 27, 37 … 597  → 60 inmates
+  Risk: if every 10th name is a ward leader, the sample is biased. Shuffle the list first.
+
+Stratified (proportional): 2,000 students, sample 200 (10%)</pre>
+ <div class="bars">
+  <div class="bar"><span>Criminology 600</span><span class="tr"><i style="width:100%"></i></span><span class="v">60</span></div>
+  <div class="bar"><span>Sociology 500</span><span class="tr"><i style="width:83.3%"></i></span><span class="v">50</span></div>
+  <div class="bar"><span>Others 500</span><span class="tr"><i style="width:83.3%"></i></span><span class="v">50</span></div>
+  <div class="bar"><span>Anthropology 400</span><span class="tr"><i style="width:66.7%"></i></span><span class="v">40</span></div>
+ </div>
+ <p class="cap">Each stratum gives 10% of its size: 60 + 50 + 50 + 40 = 200.</p>
+ <h3>Non-probability methods (her comparison sheet)</h3>
+ <div class="grid3">
+  <div class="tile"><b>Purposive</b>The researcher picks people who fit, such as senior police officers as experts. Risk: the researcher's bias.</div>
+  <div class="tile"><b>Snowball</b>Each respondent refers the next one, for hidden groups such as drug users. Risk: everyone comes from one network.</div>
+  <div class="tile"><b>Quota</b>Fill preset proportions (e.g. 50 men, 50 women), but not randomly.</div>
+  <div class="tile"><b>Convenience</b>Whoever is easy to reach. The weakest for generalising; fine for a pilot.</div>
+ </div>
+ <div class="trap"><b>Trap:</b> Quota looks like stratified (both use groups), but quota is <b>non-random</b> inside each group. Stratified = probability; quota = non-probability. In systematic sampling, <b>only the start</b> is random.</div>
+</div></section>
+
+<!-- ================= Q8 ================= -->
+<section class="q rm band" id="q8"><div class="wrap">
+ <div class="qhead"><div class="badge">Q8</div><div><span class="tag s">Research · Ch 6</span><span class="tag">Calculation guaranteed</span>
+ <h2>Analysing quantitative data: averages, outliers and percentage tables</h2></div></div>
+ <div class="ask"><p><b>Likely exam form:</b> (a) Distinguish descriptive from inferential, and univariate from bivariate analysis [3]. (b) Snatching complaints over 11 days were 4, 6, 3, 5, 4, 7, 4, 5, 6, 3, 31. Find the mean, median and mode, and say which to report [4]. (c) Build and interpret a percentage table [3].</p></div>
+
+ <h3>(a) The two divides</h3>
+ <div class="two">
+  <div class="tile"><b>Descriptive vs inferential</b>Descriptive statistics summarise the data you have (mean, SD, tables, charts). Inferential statistics generalise from the sample to the population (hypothesis tests, confidence intervals).</div>
+  <div class="tile"><b>Univariate vs bivariate</b>Univariate describes one variable (average age). Bivariate examines the relationship between two variables (gender × victimisation), usually through a percentage table.</div>
+ </div>
+
+ <h3>(b) The calculation, and why the median wins</h3>
+<pre class="calc">Sorted:  3  3  4  4  4  5  5  6  6  7  31     (n = 11)
+Mean   = 78 ÷ 11 = 7.09        without 31: 47 ÷ 10 = 4.70
+Median = 6th value = 5         without 31: (4 + 5) ÷ 2 = 4.5
+Mode   = 4 (appears 3 times)   unchanged
+→ The single outlier (31) pulls the mean up by about 51%. Report the MEDIAN.</pre>
+ <div class="fig" id="avgFig" style="min-height:250px" role="img" aria-label="Dot chart of eleven daily complaint counts with the outlier 31 pulling the mean above the median"></div>
+ <p class="cap">The mean is a see-saw: one heavy outlier tips it. The median is the person in the middle of the queue, unaffected by how tall the last person is.</p>
+ <div class="scroll"><table>
+  <thead><tr><th>Measure</th><th>How</th><th>Outliers?</th><th>Use with</th></tr></thead>
+  <tbody><tr><td><b>Mean</b></td><td>Sum ÷ count</td><td>Strongly affected</td><td>Numbers only</td></tr><tr><td><b>Median</b></td><td>Middle value of sorted data</td><td>Barely affected</td><td>Ranks and numbers</td></tr><tr><td><b>Mode</b></td><td>Most frequent value</td><td>Not affected</td><td>Any, including categories</td></tr></tbody></table></div>
+ <p><b>Spread (if asked):</b> response times 5, 5, 5, 7, 8, 9, 10, 11, 12, 13, 14, 45 → range 40; Q1 = 6, Q3 = 12.5, IQR = 6.5; upper fence 12.5 + 1.5 × 6.5 = 22.25, so 45 is an outlier → report the median and IQR.</p>
+
+ <h3>(c) The percentage table (her practice question)</h3>
+ <p>100 men: 80 assault victims. 100 women: 92 victims. <b>Steps:</b> IV (gender) in the columns → DV (victimised?) in the rows → raw counts → percentage <b>down</b> each column → compare <b>across</b>.</p>
+ <div class="two">
+  <div class="scroll"><table>
+   <thead><tr><th>Victim?</th><th>Men</th><th>Women</th></tr></thead>
+   <tbody><tr><td>Yes</td><td>80%</td><td>92%</td></tr><tr><td>No</td><td>20%</td><td>8%</td></tr><tr><th>100% (N)</th><th>(100)</th><th>(100)</th></tr></tbody></table></div>
+  <div class="bars" aria-label="Victimisation by gender">
+   <div class="bar"><span>Women, victims</span><span class="tr"><i style="width:92%"></i></span><span class="v">92%</span></div>
+   <div class="bar"><span>Men, victims</span><span class="tr"><i style="width:80%;opacity:.55"></i></span><span class="v">80%</span></div>
+   <p class="cap" style="margin:4px 0 0">A 12-point gap: women were more often victims in this sample. A bigger gap means a stronger association.</p>
+  </div>
+ </div>
+ <p><b>From the book (her slides):</b> gun ownership 42% of men vs 25% of women; editorials favouring legal marijuana 11% in towns under 100,000 vs 32% above.</p>
+ <div class="trap"><b>Traps:</b> never use the mean for categories (use the mode) · sort before finding the median · with even n, average the two middle values · put the IV in the columns and show 100% (N) under each · association is not causation.</div>
+</div></section>
+
+<!-- ================= Q9 ================= -->
+<section class="q rm band" id="q9"><div class="wrap">
+ <div class="qhead"><div class="badge">Q9</div><div><span class="tag s">Research · Ch 8</span><span class="tag">Very likely</span>
+ <h2>Research ethics: principles, informed consent and the famous cases</h2></div></div>
+ <div class="ask"><p><b>Likely exam form:</b> (a) What is research ethics, and why does it matter? [3] (b) Explain the core ethical principles [4]. (c) Using a historical case, show why informed consent matters, and distinguish anonymity from confidentiality [3].</p></div>
+
+ <h3>(a) Meaning</h3>
+ <p>Ethics comes from the Greek <i>ethos</i>, "character". Research ethics is the set of moral principles that protect participants and keep research honest. The researcher's integrity is what makes the findings <b>trustworthy and valid</b>.</p>
+
+ <h3>(b) The principles</h3>
+ <div class="grid3">
+  <div class="tile"><b>Respect for persons</b>Autonomy; informed consent; the right to withdraw at any time; extra protection for vulnerable people.</div>
+  <div class="tile"><b>Beneficence</b>Maximise benefits to participants and society.</div>
+  <div class="tile"><b>Non-maleficence</b>Do no harm: physical, psychological or social.</div>
+  <div class="tile"><b>Justice</b>Fair selection of participants; benefits and burdens shared equitably.</div>
+  <div class="tile"><b>Informed consent</b>Know the purpose, risks and benefits before agreeing, with no pressure (Faden &amp; Beauchamp, 1986).</div>
+  <div class="tile"><b>Confidentiality</b>Protect identities and data; report only in a form that identifies no one.</div>
+ </div>
+ <p><b>Researcher accountability:</b> integrity (no fabrication, falsification or plagiarism) · disclosed conflicts of interest · scientific validity · review by an ethics committee (IRB) · transparency.</p>
+
+ <h3>(c) The cases that created the rules</h3>
+ <div class="fig" id="ethFig" style="min-height:230px" role="img" aria-label="Timeline of research ethics cases and codes from 1932 to 1974"></div>
+ <div class="scroll"><table class="stack">
+  <thead><tr><th>Case or code</th><th>What happened</th><th>Lesson</th></tr></thead>
+  <tbody>
+   <tr><td data-l="Case"><b>Tuskegee</b> (1932–72)</td><td data-l="What">About 400 African American men with syphilis were left untreated, even after penicillin, without consent</td><td data-l="Lesson">The birth of informed consent</td></tr>
+   <tr><td data-l="Case"><b>Nuremberg Code</b> (1947)</td><td data-l="What">Written after Nazi experiments on prisoners</td><td data-l="Lesson">Participation must be voluntary</td></tr>
+   <tr><td data-l="Case"><b>Milgram</b> (1963)</td><td data-l="What">Obedience study: deception and severe distress</td><td data-l="Lesson">Debriefing and the right to quit (Burger replicated it ethically in 2009)</td></tr>
+   <tr><td data-l="Case"><b>Declaration of Helsinki</b> (1964)</td><td data-l="What">World Medical Association code</td><td data-l="Lesson">Weigh risks against benefits; respect privacy</td></tr>
+   <tr><td data-l="Case"><b>Tearoom Trade</b> (Humphreys, 1970)</td><td data-l="What">Covert observation, then tracing men to their homes</td><td data-l="Lesson">Covert research and privacy</td></tr>
+   <tr><td data-l="Case"><b>Stanford Prison</b> (Zimbardo, 1971)</td><td data-l="What">Role-play "guards" abused "prisoners"</td><td data-l="Lesson">Stop when harm appears</td></tr>
+   <tr><td data-l="Case"><b>National Research Act</b> (1974)</td><td data-l="What">US law that led to the Common Rule</td><td data-l="Lesson">Institutions must have ethics boards (IRBs)</td></tr>
+  </tbody></table></div>
+ <div class="two">
+  <div class="tile"><b>Anonymity</b>No identifying information is collected at all, so even the researcher can't link answers to people. Example: an unsigned questionnaire in a drop box.</div>
+  <div class="tile"><b>Confidentiality</b>The researcher knows who said what but promises never to reveal it. Example: an interview with a former gang member whose name is replaced by a code.</div>
+ </div>
+ <p><b>An informed-consent letter contains:</b> the purpose and the participant's role · risks and benefits · a contact person · a statement that participation is voluntary and can stop any time · how data are kept confidential · publication plans · signature.</p>
+ <div class="trap"><b>Trap:</b> anonymity ≠ confidentiality. In criminology, add <b>divided loyalties</b> (Bell &amp; Nutt, 2002): a practitioner-researcher may have to break confidentiality if a child is at risk. Say this in the consent letter in advance.</div>
+</div></section>
+
+<!-- ================= Q10 ================= -->
+<section class="q rm band" id="q10"><div class="wrap">
+ <div class="qhead"><div class="badge">Q10</div><div><span class="tag s">Research · Ch 2–3</span><span class="tag">Very likely</span>
+ <h2>Grounded theory and coding, with the gang-recruitment example</h2></div></div>
+ <div class="ask"><p><b>Likely exam form:</b> (a) What is grounded theory, and why was it developed? [3] (b) Explain its process and the three analytical strategies [4]. (c) Show how you would code interviews about how juveniles are recruited into gangs [3].</p></div>
+
+ <h3>(a) What it is</h3>
+ <p><b>Grounded theory</b> (Glaser &amp; Strauss, <i>The Discovery of Grounded Theory</i>, 1967) builds theory <b>from the data</b>, so the theory is "grounded" in what was observed. It is <b>inductive</b>: look first, then explain. It was developed to free qualitative research from testing existing theories, to make it more rigorous, and to <b>generate</b> theory rather than only test hypotheses.</p>
+ <div class="two">
+  <div class="tile"><b>Ordinary (deductive) research</b>Theory → hypothesis → data → confirm or reject.</div>
+  <div class="tile"><b>Grounded theory (inductive)</b>Data → codes → categories → theory, repeated until nothing new appears.</div>
+ </div>
+
+ <h3>(b) The process and the three strategies</h3>
+ <div class="fig" id="gtFig" style="min-height:300px" role="img" aria-label="The grounded theory cycle: collect, code, compare, memo, sample, repeated until saturation"></div>
+ <p class="cap">An iterative cycle. <b>Theoretical sampling</b> means the emerging theory decides whom to interview next; <b>saturation</b> means you stop when new data add nothing (Bryman &amp; Burgess).</p>
+ <div class="grid3">
+  <div class="tile"><b>1. Coding</b>Categorising the data and describing what each category means. Open coding (fine detail) → axial coding (linking categories, Strauss &amp; Corbin) → selective coding (around one core concept).</div>
+  <div class="tile"><b>2. Memoing</b>Writing down your thoughts as they develop: open at first, focused on the core concept later.</div>
+  <div class="tile"><b>3. Integrative diagrams and sessions</b>Drawings that link the concepts; team sessions to share ideas.</div>
+ </div>
+
+ <h3>(c) Coding the gang-recruitment interviews (the class exercise)</h3>
+ <p>Collect quotations from the in-depth interviews, colour-code them by category, put each colour together, then find the themes:</p>
+ <div class="scroll"><table class="stack">
+  <thead><tr><th>Primary theme</th><th>Sub-themes</th><th>Supporting quotation (example)</th></tr></thead>
+  <tbody>
+   <tr><td data-l="Theme"><b>Push factors</b></td><td data-l="Sub-themes">Family neglect, school drop-out, poverty</td><td data-l="Quote">"Nobody at home asked where I was."</td></tr>
+   <tr><td data-l="Theme"><b>Pull factors</b></td><td data-l="Sub-themes">Money, protection, status, belonging</td><td data-l="Quote">"Bhai gave me money and respect."</td></tr>
+   <tr><td data-l="Theme"><b>Entry pathway</b></td><td data-l="Sub-themes">An older brother or friend; small errands first</td><td data-l="Quote">"First I only carried packets."</td></tr>
+   <tr><td data-l="Theme"><b>Binding</b></td><td data-l="Sub-themes">Debt, threats, gang identity</td><td data-l="Quote">"If you leave, they come for you."</td></tr>
+  </tbody></table></div>
+ <p class="cap">The quotations are illustrative. In the exam, always back each theme with one quotation.</p>
+ <h3>Compare with the other qualitative approaches (Ch 3)</h3>
+ <div class="scroll"><table class="stack">
+  <thead><tr><th>Approach</th><th>Focus</th><th>Classic example or point</th></tr></thead>
+  <tbody>
+   <tr><td data-l="Approach"><b>Ethnography</b></td><td data-l="Focus">Immersion in a group's natural setting</td><td data-l="Example"><i>Street Corner Society</i> (Whyte, 1943): overt, key informant "Doc", about 4 years</td></tr>
+   <tr><td data-l="Approach"><b>Phenomenology</b></td><td data-l="Focus">Lived experience: "what it is like"</td><td data-l="Example">What it is like to be a cyber-harassment victim</td></tr>
+   <tr><td data-l="Approach"><b>Case study</b></td><td data-l="Focus">One or a few cases in depth, from many sources</td><td data-l="Example">Limits: generalisation, bias, time</td></tr>
+   <tr><td data-l="Approach"><b>FGD</b></td><td data-l="Focus">A guided group discussion</td><td data-l="Example">Synergy and speed, but dominant voices can silence shy members</td></tr>
+  </tbody></table></div>
+ <div class="trap"><b>Trap:</b> grounded theory <b>does not</b> start from a hypothesis. Never write "grounded theory tests hypotheses". It is open → (axial) → selective coding, not the other way round.</div>
+</div></section>
+
+<section class="band quick"><div class="wrap">
+ <h2>If you have 15 minutes more</h2>
+ <p>Three Research Methodology chapters not covered above that could still come up:</p>
+ <div class="grid3">
+  <div class="tile"><b>Ch 1: the six terms</b>Concept (idea) → variable (measurable) → hypothesis (testable bet) → theory (a bet that has won many times); plus fact and proposition. IV = cause, DV = outcome; H₀ = no relationship.</div>
+  <div class="tile"><b>Ch 5: questionnaire errors</b>Double-barrelled ("honest and efficient?"), negative ("should not"), leading ("Don't you agree…?"). Response rate: 50% adequate, 60% good, 70% very good. Chaiken &amp; Chaiken (1982): self-reports from about 2,200 inmates; "violent predators".</div>
+  <div class="tile"><b>Ch 9: report structure</b>Title → contents → introduction → literature review → research design → analysis → conclusion → recommendations → references (APA). A literature review <b>synthesises</b>; it is not an annotated bibliography.</div>
+ </div>
+</div></section>
+
+<footer class="band"><div class="wrap">
+ <p>Built from your MCCJ 525 and MCCJ 521 final notes and slides, plus a check of current Bangladesh cyber law. Scenario details, the timeline times and the interview quotations are illustrative. Confirm law section numbers against your teacher's slides.</p>
+</div></footer>
+
+<script>
+{
+const light = document.documentElement.dataset.theme === 'light' || (document.documentElement.dataset.theme !== 'dark' && !matchMedia('(prefers-color-scheme: dark)').matches);
+const draw = (id, fn) => { const el = document.getElementById(id); if (!el) return; const r = () => { const W = el.clientWidth, H = el.clientHeight; if (W < 10) return; el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" aria-hidden="true">${fn(W, H)}</svg>`; }; const ro = new ResizeObserver(r); ro.observe(el); };
+const T = (x, y, s, o = {}) => `<text x="${x}" y="${y}" font-size="${o.size || 14}" font-weight="${o.w || 500}" fill="${o.fill || 'var(--ink)'}" text-anchor="${o.a || 'start'}"${o.plain ? ' style="stroke:none"' : ''}>${s}</text>`;
+
+// Q2: deletion diagram
+draw('delFig', (W, H) => {
+  const pad = 16, half = (W - pad * 3) / 2, rows = [['Before deletion', false], ['After deletion', true]];
+  let s = '';
+  rows.forEach(([label, del], i) => {
+    const x0 = pad + i * (half + pad), bw = Math.min(42, (half - 20) / 6);
+    s += T(x0, 26, label, { w: 700, size: 15 });
+    s += `<rect x="${x0}" y="40" width="${Math.min(half, 150)}" height="40" rx="3" fill="${del ? 'none' : 'var(--em)'}" stroke="var(--em)" stroke-width="2" stroke-dasharray="${del ? '6 4' : '0'}"/>`;
+    s += T(x0 + 8, 65, del ? 'entry removed' : 'report.pdf: blocks 3–6', { size: 13, fill: del ? 'var(--mut)' : '#fff', w: 600, plain: !del });
+    for (let b = 0; b < 6; b++) {
+      const used = b >= 2 && b <= 5;
+      s += `<rect x="${x0 + b * (bw + 4)}" y="${H - 80}" width="${bw}" height="${bw}" rx="3" fill="${used ? 'var(--emd)' : 'var(--line)'}" opacity="${used && del ? .55 : 1}"/>`;
+    }
+    if (del && half < 250) s += T(x0, H - 32, 'data still on disk', { size: 13, fill: 'var(--mut)' }) + T(x0, H - 14, 'until overwritten', { size: 13, fill: 'var(--mut)' });
+    else s += T(x0, H - 18, del ? 'data still on disk until overwritten' : 'data blocks on disk', { size: 13, fill: 'var(--mut)' });
+  });
+  return s;
+});
+
+// Q4: routine activity triangle
+draw('ratFig', (W, H) => {
+  const cx = W / 2, top = 46, base = H - 56, side = Math.min(W - 120, (base - top) * 1.15);
+  const A = [cx, top], B = [cx - side / 2, base], C = [cx + side / 2, base];
+  const lbl = (p, t1, t2, anchor, dy) => T(p[0], p[1] + dy, t1, { w: 700, a: anchor, size: 14.5 }) + T(p[0], p[1] + dy + 18, t2, { a: anchor, size: 13, fill: 'var(--mut)' });
+  return `<polygon points="${A} ${B} ${C}" fill="var(--emsoft)" stroke="var(--em)" stroke-width="3"/>` +
+    [A, B, C].map(p => `<circle cx="${p[0]}" cy="${p[1]}" r="9" fill="var(--em)"/>`).join('') +
+    T(cx, (top + base) / 2 + 22, 'CRIME', { a: 'middle', w: 800, size: 18, fill: 'var(--emd)' }) +
+    lbl(A, 'Motivated offender', 'jobless youth, quick money', 'middle', -24) +
+    lbl(B, 'Suitable target', 'new MFS users', 'start', 24) +
+    lbl(C, 'No capable guardian', 'no checks, no awareness', 'end', 24);
+});
+
+// Q6: organisation network
+draw('netFig', (W, H) => {
+  const narrow = W < 560, fs = narrow ? 12 : 13, cx = W / 2, cy = H / 2, rx = Math.min(W / 2 - (narrow ? 78 : 90), 330), ry = H / 2 - 44;
+  const nodes = ['Interpol (NCB Dhaka)', 'Meta / Google portals', 'MLA request', 'BFIU → Egmont', 'BGD e-GOV CIRT, BTRC', 'MoFA and embassies'];
+  let s = '';
+  nodes.forEach((n, i) => {
+    const a = -Math.PI / 2 + i * 2 * Math.PI / nodes.length, x = cx + rx * Math.cos(a), y = cy + ry * Math.sin(a);
+    s += `<line x1="${cx}" y1="${cy}" x2="${x}" y2="${y}" stroke="var(--em)" stroke-width="2"/>`;
+    const w = Math.min(n.length * fs * .58 + 16, W / 2 - 8), bx = Math.max(4, Math.min(W - w - 4, x - w / 2));
+    s += `<rect x="${bx}" y="${y - 16}" width="${w}" height="32" rx="4" fill="var(--bg)" stroke="var(--em)" stroke-width="1.5"/>` + T(bx + w / 2, y + 5, n, { a: 'middle', size: fs, w: 600, plain: true });
+  });
+  s += `<circle cx="${cx}" cy="${cy}" r="46" fill="var(--em)"/>` + T(cx, cy - 4, 'IO', { a: 'middle', w: 800, size: 18, fill: '#fff', plain: true }) + T(cx, cy + 15, 'CID / CTTC', { a: 'middle', size: 12, fill: '#fff', plain: true });
+  return s;
+});
+
+// Q7: sampling panels
+draw('sampFig', (W, H) => {
+  const cols = W >= 640 ? 4 : 2, rowsN = 4 / cols, pw = (W - 16 * (cols + 1)) / cols, ph = (H - 16 * (rowsN + 1)) / rowsN;
+  const names = ['Simple random', 'Systematic (k = 10)', 'Stratified', 'Cluster'];
+  const pick = [[3, 17, 22, 38, 45, 56], [6, 16, 26, 36, 46, 56], null, null];
+  let s = '';
+  names.forEach((nm, p) => {
+    const ox = 16 + (p % cols) * (pw + 16), oy = 16 + Math.floor(p / cols) * (ph + 16);
+    s += `<rect x="${ox}" y="${oy}" width="${pw}" height="${ph}" rx="4" fill="var(--bg)" stroke="var(--line)"/>` + T(ox + 10, oy + 22, nm, { w: 700, size: 14 });
+    const gx = 10, gy = 6, cw = (pw - 20) / gx, ch = (ph - 44) / gy, r = Math.max(3, Math.min(cw, ch) / 2 - 3);
+    for (let i = 0; i < 60; i++) {
+      const c = i % gx, rr = Math.floor(i / gx), x = ox + 10 + cw * (c + .5), y = oy + 36 + ch * (rr + .5);
+      let on = pick[p] ? pick[p].includes(i) : false, band = false;
+      if (p === 2) { band = true; on = [2, 17, 24, 33, 48, 55].includes(i); }
+      if (p === 3) { const blk = Math.floor(c / 5) + 2 * Math.floor(rr / 2); on = blk === 1 && i % 2 === 0 || blk === 4 && i % 2 === 1; }
+      const stratum = p === 2 ? ['var(--pk)', 'var(--pksoft)'][Math.floor(rr / 2) % 2] : null;
+      if (p === 2 && c === 0) s += `<rect x="${ox + 6}" y="${y - ch / 2}" width="${pw - 12}" height="${ch}" fill="${stratum}" opacity=".6"/>`;
+      if (p === 3 && rr % 2 === 0 && c % 5 === 0) s += `<rect x="${x - cw / 2}" y="${y - ch / 2}" width="${cw * 5}" height="${ch * 2}" fill="none" stroke="var(--mut)" stroke-dasharray="3 3"/>`;
+      s += `<circle cx="${x}" cy="${y}" r="${r}" fill="${on ? 'var(--pkd)' : 'none'}" stroke="${on ? 'var(--pkd)' : 'var(--mut)'}" stroke-width="1.3"/>`;
+    }
+  });
+  return s;
+});
+
+// Q8: dot chart with mean and median
+draw('avgFig', (W, H) => {
+  const v = [4, 6, 3, 5, 4, 7, 4, 5, 6, 3, 31], L = 40, R = W < 480 ? 70 : 96, top = 22, bot = H - 40, max = 32;
+  const x = i => L + (W - L - R) * (i + .5) / v.length, y = n => bot - (bot - top) * n / max;
+  const mean = v.reduce((a, b) => a + b) / v.length, median = 5;
+  let s = '';
+  [0, 10, 20, 30].forEach(t => { s += `<line x1="${L}" x2="${W - R}" y1="${y(t)}" y2="${y(t)}" stroke="var(--line)"/>` + T(L - 8, y(t) + 5, t, { a: 'end', size: 12, fill: 'var(--mut)' }); });
+  s += `<line x1="${L}" x2="${W - R + 4}" y1="${y(mean)}" y2="${y(mean)}" stroke="var(--pkd)" stroke-width="2" stroke-dasharray="6 4"/>` + T(W - R + 8, y(mean) + 1, 'mean 7.09', { w: 700, fill: 'var(--pkd)', size: 13 });
+  s += `<line x1="${L}" x2="${W - R}" y1="${y(median)}" y2="${y(median)}" stroke="var(--ink)" stroke-width="2"/>` + T(W - R + 8, y(median) + 15, 'median 5', { w: 700, size: 13 });
+  v.forEach((n, i) => { s += `<line x1="${x(i)}" x2="${x(i)}" y1="${y(0)}" y2="${y(n)}" stroke="var(--pk)" stroke-width="3"/><circle cx="${x(i)}" cy="${y(n)}" r="6" fill="${n > 20 ? 'var(--warn)' : 'var(--pkd)'}"/>`; if (W > 480 || i % 2 === 0) s += T(x(i), bot + 18, 'D' + (i + 1), { a: 'middle', size: 12, fill: 'var(--mut)' }); });
+  s += T(x(10) - 12, y(31) + 5, 'outlier 31', { a: 'end', w: 700, size: 13, fill: 'var(--warn)' });
+  return s;
+});
+
+// Q9: ethics timeline
+draw('ethFig', (W, H) => {
+  const ev = [[1932, 'Tuskegee begins'], [1947, 'Nuremberg Code'], [1963, 'Milgram'], [1964, 'Helsinki'], [1970, 'Tearoom Trade'], [1971, 'Stanford Prison'], [1972, 'Tuskegee exposed'], [1974, 'National Research Act']];
+  if (W < 560) {
+    const top = 18, step = (H - 30) / ev.length;
+    let v = `<line x1="70" x2="70" y1="${top}" y2="${H - 12}" stroke="var(--pk)" stroke-width="6" stroke-linecap="round"/>`;
+    ev.forEach(([yr, t], i) => { const y = top + step * (i + .5); v += `<circle cx="70" cy="${y}" r="5" fill="var(--pkd)"/>` + T(56, y + 5, yr, { a: 'end', w: 700, size: 13 }) + T(84, y + 5, t, { size: 13 }); });
+    return v;
+  }
+  const L = 24, R = 24, y0 = H / 2, x = yr => L + (W - L - R) * (yr - 1930) / 46;
+  let s = `<rect x="${x(1932)}" y="${y0 - 6}" width="${x(1972) - x(1932)}" height="12" rx="6" fill="var(--pk)"/><line x1="${L}" x2="${W - R}" y1="${y0}" y2="${y0}" stroke="var(--mut)"/>`;
+  const narrow = false;
+  ev.forEach(([yr, t], i) => {
+    const up = i % 2 === 0, yy = up ? y0 - 34 - (i % 4 === 0 ? 0 : 26) : y0 + 44 + (i % 4 === 1 ? 0 : 26);
+    s += `<line x1="${x(yr)}" x2="${x(yr)}" y1="${y0}" y2="${up ? yy + 6 : yy - 16}" stroke="var(--pkd)"/><circle cx="${x(yr)}" cy="${y0}" r="5" fill="var(--pkd)"/>`;
+    const a = x(yr) < W * .2 ? 'start' : x(yr) > W * .8 ? 'end' : 'middle';
+    s += T(x(yr), yy, (narrow ? '' : yr + ' ') + t, { a, size: narrow ? 11.5 : 13, w: 600 });
+  });
+  s += T(x(1952), y0 + 22, 'Tuskegee study runs 40 years', { a: 'middle', size: 12, fill: 'var(--mut)' });
+  return s;
+});
+
+// Q10: grounded theory cycle
+draw('gtFig', (W, H) => {
+  const st = ['Collect data', 'Code', 'Compare', 'Write memos', 'Sample next'], cx = W / 2, cy = H / 2, rx = Math.min(W / 2 - 64, 260), ry = H / 2 - 36;
+  let s = `<ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" fill="none" stroke="var(--pk)" stroke-width="10"/>`;
+  st.forEach((t, i) => {
+    const a = -Math.PI / 2 + i * 2 * Math.PI / st.length, x = cx + rx * Math.cos(a), y = cy + ry * Math.sin(a), w = t.length * 8 + 24;
+    s += `<rect x="${x - w / 2}" y="${y - 17}" width="${w}" height="34" rx="17" fill="var(--pkd)"/>` + T(x, y + 5, t, { a: 'middle', size: 14, w: 700, fill: light ? '#fff' : '#2a121b', plain: true });
+  });
+  s += T(cx, cy - 6, 'repeat until', { a: 'middle', size: 13, fill: 'var(--mut)' }) + T(cx, cy + 16, 'saturation', { a: 'middle', size: 17, w: 800, fill: 'var(--pkd)' });
+  return s;
+});
+
+}
+</script>
+
+</body>
+</html>

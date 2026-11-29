@@ -622,7 +622,7 @@
   ];
 
   // Optional "predicted final syllabus" — chapters with reading, likelihood and evidence.
-  const LIKELIHOOD = { 'Very likely': 'p-vh', Likely: 'p-h', Possible: 'p-m', 'Only if taught': 'p-l' };
+  const LIKELIHOOD = { 'Very likely': 'p-vh', Likely: 'p-h', Possible: 'p-m', 'Only if taught': 'p-l', Dropped: 'p-l' };
   function syllabusCard(quiz) {
     const sy = quiz.syllabus;
     if (!sy) return '';

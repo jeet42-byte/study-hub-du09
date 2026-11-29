@@ -1,21 +1,22 @@
 // Research Methodology (MCCJ 521) — end-term question bank with model answers.
 // Built from the predicted final syllabus (quiz.syllabus), checked against Google Classroom on 23 Nov 2026:
 // Chapters 1–9 are taught (Ch 6 Section 2 = bivariate analysis; Ch 8 = research ethics; Ch 9 = drafting
-// research reports). Trimmed to the 10 must-read questions, one per chapter plus a second for Chapter 6.
+// research reports). Content analysis (Ch 7) was dropped from the final in class, so the bank is trimmed to
+// 9 must-read questions: one per remaining chapter plus a second for Chapter 6.
 HUB.add('quizzes', {
  "id": "rm-final",
  "course": "research-methods",
  "title": "End-term — Research Methodology",
- "scope": "Predicted cumulative final: Chapters 1–9 — research concepts, qualitative research and grounded theory, qualitative approaches, sampling, survey instruments, quantitative analysis (central tendency and bivariate tables), content analysis, research ethics, and drafting reports and literature reviews. 10-mark questions in 3 parts.",
+ "scope": "Predicted cumulative final: Chapters 1–9 except Chapter 7 (content analysis, dropped from the final) — research concepts, qualitative research and grounded theory, qualitative approaches, sampling, survey instruments, quantitative analysis (central tendency and bivariate tables), research ethics, and drafting reports and literature reviews. 10-mark questions in 3 parts.",
  "format": "Broad questions (3 parts) with model answers",
  "notes": "resources/research-methods/rm-final-notes.html",
  "factors": {
   "S": "1 = taught after the mid-term with slides or readings in Classroom (certain); 0.75 = examined in the mid-term or Chapter 3 quiz (her finals are cumulative); 0.5 = book-only material.",
   "D": "1 = formal definition or numbered list on a slide; 0.5 = described only.",
-  "E": "1 = tied to a class exercise, worked example or named study (Whyte, Chaiken & Chaiken, BCS, \"Ring a ring o' roses\"); 0.5 = generic example.",
+  "E": "1 = tied to a class exercise, worked example or named study (Whyte, Chaiken & Chaiken, BCS); 0.5 = generic example.",
   "F": "How cleanly it splits into 3–4-mark parts (define → explain/compare → apply or calculate)."
  },
- "probabilityNote": "Scores reflect the predicted final syllabus on the Exam plan tab. Chapters taught after the mid-term (5 Section 1, 6 Sections 1–2, 7, 8, 9) carry the most weight. Mid-term and quiz chapters stay in, at slightly lower weight, because this teacher's Juvenile Justice final re-examined every chapter of that course.",
+ "probabilityNote": "Scores reflect the predicted final syllabus on the Exam plan tab. Chapters taught after the mid-term (5 Section 1, 6 Sections 1–2, 8, 9) carry the most weight. Chapter 7, content analysis, has been dropped from the final and is left out. Mid-term and quiz chapters stay in, at slightly lower weight, because this teacher's Juvenile Justice final re-examined every chapter of that course.",
  "topics": [
   {
    "id": "rm-research",
@@ -246,36 +247,6 @@ HUB.add('quizzes', {
    "E": 1,
    "F": 1,
    "why": "Defined with components and a full worked example (20 students' marks)."
-  },
-  {
-   "id": "rm-ca",
-   "group": "Ch 7 · Content analysis",
-   "name": "Content analysis: definition, advantages, disadvantages",
-   "S": 1,
-   "D": 1,
-   "E": 1,
-   "F": 1,
-   "why": "Class 11 slides with advantage/disadvantage lists and the \"Ring a ring o' roses\" case."
-  },
-  {
-   "id": "rm-carelval",
-   "group": "Ch 7 · Content analysis",
-   "name": "Reliability & validity in content analysis (Krippendorff)",
-   "S": 1,
-   "D": 1,
-   "E": 0.5,
-   "F": 1,
-   "why": "Three reliability and three validity types, each defined — a natural 3–4 mark part."
-  },
-  {
-   "id": "rm-casteps",
-   "group": "Ch 7 · Content analysis",
-   "name": "Steps of content analysis",
-   "S": 1,
-   "D": 1,
-   "E": 0.5,
-   "F": 1,
-   "why": "An eight-step numbered list on the slides."
   },
   {
    "id": "rm-ethics",
@@ -594,58 +565,8 @@ HUB.add('quizzes', {
    ]
   },
   {
-   "id": "q7-ca",
-   "rank": 7,
-   "t": "rm-ca",
-   "covers": [
-    "rm-ca",
-    "rm-carelval",
-    "rm-casteps"
-   ],
-   "marks": 10,
-   "q": "Content analysis: the method, its reliability and its steps",
-   "parts": [
-    {
-     "marks": 4,
-     "q": "Define content analysis. Discuss its advantages and disadvantages.",
-     "points": [
-      "Procedures to make valid inferences from text",
-      "Adv: works with transcripts of communication; qual & quant; different time periods; less data bias",
-      "Disadv: time-consuming; subjectivity/bias; loss of context; surface-level; causality difficult"
-     ],
-     "model": "**Content analysis** is a research method that uses a set of procedures to make **valid inferences from text** (slides; Weber, 1990). Maxfield and Babbie call it the study of recorded human communications — newspapers, court records, speeches, social-media posts (pp. 348–351).\n\n| Advantages | Disadvantages |\n|---|---|\n| Works **directly with transcripts** of human communication | **Time-consuming and labour-intensive** — coding large volumes by hand takes much time, effort and planning |\n| Allows **both qualitative and quantitative** operations on text | **Subjectivity and researcher bias** in interpreting codes, which threatens reliability and validity |\n| Can document data **from various periods of time** (e.g. 30 years of newspapers) | **Loss of context and nuance** — words analysed in isolation lose meaning |\n| **Relatively less data bias** — unobtrusive, so authors were not reacting to a researcher | **Surface-level focus** — mainly manifest content, so latent meanings may be missed |\n| Cheap — documents already exist | **Causality is hard to establish** — it is mainly descriptive |"
-    },
-    {
-     "marks": 3,
-     "q": "Explain the three types of reliability in content analysis (Krippendorff, 1980).",
-     "points": [
-      "Stability — invariance; same coder over time (intra-coder)",
-      "Reproducibility — intercoder reliability",
-      "Accuracy — classification corresponds to a standard/norm",
-      "Accuracy strongest, stability weakest"
-     ],
-     "model": "| Type (Krippendorff, 1980) | Question it answers | How it is checked |\n|---|---|---|\n| **Stability** | Does the **same coder** code the same text the same way at different times? (invariance — \"who is coding?\") | Recode a sample after two weeks and compare |\n| **Reproducibility** | Do **different coders** code the same text the same way? (**intercoder reliability**, when there is more than one coder) | Two coders code the same 50 articles; calculate % agreement or Cohen's kappa |\n| **Accuracy** | Does the classification **correspond to a standard or norm**? | Compare with an expert's \"gold standard\" coding |\n\n[chart] Strength of each reliability test\nAccuracy | 3 | Strongest\nReproducibility | 2 | Middle\nStability | 1 | Weakest\n\nStability is the weakest test because one coder can be consistently wrong. Accuracy is the strongest, but needs an agreed standard."
-    },
-    {
-     "marks": 3,
-     "q": "State the eight steps of content analysis.",
-     "points": [
-      "1 Define recording units",
-      "2 Define categories",
-      "3 Test coding on sample",
-      "4 Assess accuracy/reliability",
-      "5 Revise coding rules",
-      "6 Return to step 3",
-      "7 Code all text",
-      "8 Assess achieved reliability/accuracy"
-     ],
-     "model": "1. Define the recording units — words, word senses, sentences, paragraphs, whole texts or themes.\n2. Define the categories — mutually exclusive and exhaustive.\n3. Test the coding on a sample of the text.\n4. Assess accuracy or reliability.\n5. Revise the coding rules.\n6. Return to step 3 and check again — repeat until reliability is acceptable.\n7. Code all of the text.\n8. Assess the achieved reliability or accuracy.\n\n[flow] The loop in the middle is what makes it reliable\nUnits → Categories → Test sample → Check reliability → Revise rules → (back to test) → Code everything → Final reliability"
-    }
-   ]
-  },
-  {
    "id": "q2-coding",
-   "rank": 8,
+   "rank": 7,
    "t": "rm-coding",
    "covers": [
     "rm-coding",
@@ -691,7 +612,7 @@ HUB.add('quizzes', {
   },
   {
    "id": "q1-intro",
-   "rank": 9,
+   "rank": 8,
    "t": "rm-terms",
    "covers": [
     "rm-research",
@@ -739,7 +660,7 @@ HUB.add('quizzes', {
   },
   {
    "id": "q3-ethno",
-   "rank": 10,
+   "rank": 9,
    "t": "rm-ethno",
    "covers": [
     "rm-ethno",
@@ -854,12 +775,12 @@ HUB.add('quizzes', {
     "why": "Expect a percentage-table calculation — the slides end with one"
    },
    {
-    "ch": "Ch 7 · Content analysis",
+    "ch": "Ch 7 · Content analysis (dropped)",
     "when": "Class 11 · after the mid-term",
     "topics": "Definition; advantages and disadvantages; manifest vs latent ('Ring a ring o' roses'); reliability (stability, reproducibility, accuracy); validity (face, predictive, semantic); 8 steps",
     "reading": "Slides + Maxfield & Babbie pp. 348–351 or Bachman & Schutt (5th ed.) pp. 293–298",
-    "likelihood": "Very likely",
-    "why": "A whole lecture, all lists"
+    "likelihood": "Dropped",
+    "why": "Dropped from the final syllabus (announced in class) — skip it"
    },
    {
     "ch": "Ch 8 · Research ethics",
@@ -884,22 +805,22 @@ HUB.add('quizzes', {
    "Her mid-term page ranges stopped exactly where teaching stopped (Maxfield & Babbie pp. 200–215 ends at systematic sampling), so her final page ranges should track the slides.",
    "Book pages were checked in the Classroom copies: Maxfield & Babbie (7th ed.) Ch 3 Ethics pp. 54–80 and bivariate analysis pp. 407–411 (Tables 14.4–14.5 are the photos on her slides); Bachman & Schutt (5th ed.) Ch 3 pp. 48–64, cross-tabulation pp. 394–399 and Ch 14 Reporting Research Results pp. 410–425.",
    "Class practice materials show the applied parts she wants: the coding-paradigm exercise, the two sampling comparison sheets, Chaiken & Chaiken's self-report study, the central-tendency exercise and the new percentage-table practice question.",
-   "Nine taught chapters and 7–8 questions mean about one question per chapter, so the 10 must-read questions take one from each chapter and a second from Chapter 6, which now has two sections and two calculations."
+   "Nine taught chapters minus content analysis (dropped in class) leaves eight; with 7–8 questions that is about one per chapter, so the 9 must-read questions take one from each remaining chapter and a second from Chapter 6, which has two sections and two calculations."
   ]
  },
  "planMethod": [
   "<b>Check Classroom and predict the syllabus</b> from her past syllabi, the course outline, the slides, the readings and the matching book pages (table above).",
   "<b>Score every topic</b> (0–100) from syllabus certainty, definitions, class exercises and format fit — see the Probability analysis tab.",
   "<b>Build exam-shaped questions</b> — 10 marks in 3 parts (4 + 3 + 3) — each mixing 2–3 topics of one chapter, as a real paper does.",
-  "<b>Keep 10</b>: one question from each of the 9 taught chapters, plus a second from Chapter 6, which has two sections and two calculation types. Post-mid-term chapters come first.",
-  "<b>Weight topics by score²</b> to measure how much of the syllabus the 10 questions cover."
+  "<b>Keep 9</b>: one question from each of the 8 examinable chapters (content analysis is dropped), plus a second from Chapter 6, which has two sections and two calculation types. Post-mid-term chapters come first.",
+  "<b>Weight topics by score²</b> to measure how much of the syllabus the 9 questions cover."
  ],
  "answerTips": [
   "<b>Match marks to length</b>: a 3-mark part = definition + 3–4 explained points; a 4-mark part = definition + a table or list + an example.",
-  "<b>Define first, in slide wording</b>, then name the source: (Maxfield &amp; Babbie, 2014), (Glaser &amp; Strauss, 1967), (Chaiken &amp; Chaiken, 1982), (Krippendorff, 1980).",
+  "<b>Define first, in slide wording</b>, then name the source: (Maxfield &amp; Babbie, 2014), (Glaser &amp; Strauss, 1967), (Chaiken &amp; Chaiken, 1982).",
   "<b>Use comparison tables</b> — she hands out comparison sheets (simple random vs systematic; the non-probability methods), so \"compare\" answers in a table read as exactly what she taught.",
   "<b>Show every step in calculations</b>: sort the data, write the formula, give the answer with units, then comment on outliers and the best measure.",
-  "<b>Add one criminology example per part</b>, ideally from Bangladesh (a Dhaka victim survey, snowball sampling of drug users, content analysis of newspaper crime reports)."
+  "<b>Add one criminology example per part</b>, ideally from Bangladesh (a Dhaka victim survey, snowball sampling of drug users, a cluster sample of Dhaka wards)."
  ],
  "examPattern": {
   "total": 50,
@@ -909,6 +830,6 @@ HUB.add('quizzes', {
    8
   ],
   "each": 10,
-  "scope": "The plan assumes a cumulative final like this teacher's Juvenile Justice paper, which listed every chapter of the course. With 7–8 questions over 9 chapters, expect about one question per chapter — so the 10 questions give you one strong question for each chapter, plus a second for Chapter 6."
+  "scope": "The plan assumes a cumulative final like this teacher's Juvenile Justice paper, which listed every chapter of the course. Content analysis (Ch 7) has been dropped, so 7–8 questions fall over 8 chapters: about one question per chapter, plus room for a second from Chapter 6. The 9 questions give you one strong question for each remaining chapter, plus a second for Chapter 6."
  }
 });

@@ -115,6 +115,22 @@ HUB.add(
 );
 
 HUB.add('notices', {
+  course: 'research-methods',
+  date: '2026-11-29',
+  title: 'Content analysis dropped from the final',
+  body: 'Chapter 7 (content analysis) is no longer part of the Research Methodology final. The exam bank now has 9 must-read questions, one for each remaining chapter plus a second for Chapter 6, and the notes mark Chapter 7 as dropped. For four fully written answers with diagrams (sampling, quantitative analysis, research ethics, grounded theory), open the must-reads page under Resources.',
+  link: '#/exams/rm-final',
+});
+
+HUB.add('notices', {
+  course: 'cyber-crime',
+  date: '2026-11-29',
+  title: 'Cyber Crime final: question concepts announced',
+  body: 'The paper has 8 questions, 4 technical and 4 non-technical. The concepts are: (1) an insider stealing or leaking data; (2) forensic tools, where to collect evidence, and restoring deleted data and from which devices; (3) the whole forensic investigation, including MAC address and IMEI; (4) criminological theories and offender psychology applied to a case such as an online scam; (5) investigating and prosecuting online gambling or pornography under the relevant law, focusing on the investigation; (6) as IO in a case involving Bangladesh and abroad, which organisations to contact and how to investigate; (7) measures after an AI-driven attack; (8) the mid-term questions. Questions 1–6 in the exam bank now follow these concepts, and the must-reads page under Resources has full answers with diagrams.',
+  link: '#/exams/cyber-final',
+});
+
+HUB.add('notices', {
   course: 'comprehensive',
   date: '2026-10-18',
   title: '2nd semester final exam routine published',

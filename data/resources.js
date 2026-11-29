@@ -5,8 +5,15 @@ HUB.add(
   {
     course: 'research-methods',
     type: 'Notes',
+    title: 'Must-read: the 10 most likely final answers (both courses) — with diagrams',
+    desc: 'Start here. Four Research Methodology answers (content analysis is dropped from the final) and six Cyber Crime answers built on the teacher\'s question concepts, each written as a full 10-mark answer with the diagram, chart or table worth drawing in the exam.',
+    file: 'resources/final-must-reads.html',
+  },
+  {
+    course: 'research-methods',
+    type: 'Notes',
     title: 'End-term notes in plain language — Research Methodology (all chapters)',
-    desc: 'The predicted final syllabus with verified page ranges, every chapter explained simply (terms, grounded theory and coding, ethnography, sampling, surveys and questionnaires, central tendency and bivariate percentage tables with worked calculations, content analysis, research ethics, drafting reports and literature reviews), a comparison sheet, names to remember and exam traps. Printable to PDF.',
+    desc: 'The predicted final syllabus with verified page ranges (content analysis now dropped), every chapter explained simply (terms, grounded theory and coding, ethnography, sampling, surveys and questionnaires, central tendency and bivariate percentage tables with worked calculations, research ethics, drafting reports and literature reviews), a comparison sheet, names to remember and exam traps. Printable to PDF.',
     file: 'resources/research-methods/rm-final-notes.html',
   },
   {
@@ -199,6 +206,13 @@ HUB.add(
 
 HUB.add(
   'resources',
+  {
+    course: 'cyber-crime',
+    type: 'Notes',
+    title: 'Must-read: the 10 most likely final answers (both courses) — with diagrams',
+    desc: 'Start here. Six Cyber Crime answers built on the teacher\'s question concepts (insider leaks, forensic tools and deleted data, MAC/IMEI, criminological theory, prosecution under Bangladesh law, cross-border cases, AI-driven attacks) plus four Research Methodology answers, each written as a full 10-mark answer with the diagram, chart or table worth drawing in the exam.',
+    file: 'resources/final-must-reads.html',
+  },
   {
     course: 'cyber-crime',
     type: 'Notes',
