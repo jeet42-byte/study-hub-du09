@@ -201,16 +201,23 @@ HUB.add(
   'resources',
   {
     course: 'cyber-crime',
+    type: 'Notes',
+    title: 'FINAL NOTE — 8 questions from the professor\'s final suggestions (PDF, English + Bangla)',
+    desc: 'Start here. The professor\'s 10 final points as 8 exam questions (10 marks, 3 parts each): forensic process and exhibit handling; artifacts, FTK/EnCase and insider leaks; AI; locked devices; attack and insider prevention; criminological theories; local and international collaboration; online gambling laws. Each question maps to slide numbers, with diagrams and English–Bangla note boxes on every page. 26 pages.',
+    file: 'resources/cyber-crime/cyber-final-note-8-questions.pdf',
+  },
+  {
+    course: 'cyber-crime',
     type: 'Slides',
     title: 'NEW deck — Cybercrime and Criminological Theory (129 slides, PDF)',
-    desc: 'Latest course material: theory families, trait theories, social learning and differential association, rational choice, labeling, situational crime prevention, technology-facilitated sexual violence, space transition theory and routine activity theory. Questions 4 and 10 in the exam bank follow it.',
+    desc: 'Latest course material: theory families, trait theories, social learning and differential association, rational choice, labeling, situational crime prevention, technology-facilitated sexual violence, space transition theory and routine activity theory. Exam questions 6 (theories) and 2 (case studies) use it.',
     file: 'resources/cyber-crime/slides/criminology-theory-and-cyber-crime.pdf',
   },
   {
     course: 'cyber-crime',
     type: 'Slides',
     title: 'NEW deck — Cyber Laws and Strategies of Bangladesh (28 slides, PDF)',
-    desc: 'Latest course material: ICT Act 2006 to the Cyber Security Act 2026, Personal Data Protection Act 2026, Telecommunication (Amendment) Act 2026, Pornography Control Act 2012, Gambling Prevention Act 2026, national strategy, ICT Roadmap 2025–30, treaties, forums and Interpol. Questions 5, 6 and 9 in the exam bank follow it.',
+    desc: 'Latest course material: ICT Act 2006 to the Cyber Security Act 2026, Personal Data Protection Act 2026, Telecommunication (Amendment) Act 2026, Pornography Control Act 2012, Gambling Prevention Act 2026, national strategy, ICT Roadmap 2025–30, treaties, forums and Interpol. Exam questions 7 (collaboration) and 8 (gambling laws) use it.',
     file: 'resources/cyber-crime/slides/cyber-laws-and-strategies-bd.pdf',
   },
   {

@@ -124,9 +124,9 @@ HUB.add('notices', {
 
 HUB.add('notices', {
   course: 'cyber-crime',
-  date: '2026-11-29',
-  title: 'Cyber Crime final: question concepts and two new decks',
-  body: 'The paper has 8 questions, 4 technical and 4 non-technical. The teacher\'s concepts: (1) an insider stealing or leaking data; (2) forensic tools, where to collect evidence, restoring deleted data and from which devices; (3) the whole forensic investigation, including MAC address and IMEI; (4) criminological theories and offender psychology for a case such as an online scam; (5) investigating and prosecuting online gambling or pornography under the law; (6) as IO in a case involving Bangladesh and abroad; (7) measures after an AI-driven attack; (8) the mid-term questions. Questions 1–8 in the exam bank answer them in that order, built on the two newest decks (Cybercrime and Criminological Theory; Cyber Laws and Strategies of Bangladesh), which are now under Resources. Questions 9 (cyber laws of Bangladesh) and 10 (technology-facilitated sexual violence) are the two most likely extras; the bank has 10 questions in all.',
+  date: '2026-12-02',
+  title: 'Cyber Crime final: the professor\'s final suggestions — 8 questions and a PDF note',
+  body: 'The professor gave his final list of 10 points: the forensic process for computer, mobile and cloud; exhibit handling (on/off, isolation, documentation, first responder vs IO); artifacts in FTK/EnCase, case studies and establishing an insider leak; AI for big-data analysis and threat prediction; unlocking locked devices; do\'s and don\'ts for malware, phishing and social engineering; insider-threat prevention; matching statements to criminological theories; local and international collaboration (bank malware, North Korea, crypto); and online gambling laws. The exam bank now has these as 8 questions with 3-part answers mapped to the slides, and a 26-page PDF note (English + Bangla) is under Resources.',
   link: '#/exams/cyber-final/essay',
 });
 

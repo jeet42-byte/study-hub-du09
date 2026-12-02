@@ -47,7 +47,7 @@
 
 <div class="toc">
 <ol start="0">
-  <li><a href="#concepts"><b>The teacher's question concepts</b></a></li>
+  <li><a href="#concepts"><b>The professor's final suggestions</b></a></li>
   <li><a href="#start">How to answer scenario questions</a></li>
   <li><a href="#df">What digital forensics is</a></li>
   <li><a href="#evidence">Digital evidence</a></li>
@@ -71,20 +71,22 @@
 </ol>
 </div>
 
-<h2 id="concepts">0. The teacher's question concepts (announced in class)</h2>
-<p>The paper has <b>8 questions: 4 technical and 4 non-technical</b>; answer any 5. The teacher named the concepts the questions will come from. Each row shows where to study it; the Exams page has a full 10-mark answer with diagrams for each, in the same order.</p>
+<h2 id="concepts">0. The professor's final suggestions (given in class)</h2>
+<p>The paper has <b>8 questions: 4 technical and 4 non-technical</b>; answer any 5. The professor gave 10 final points. They are arranged as <b>8 exam questions</b> (points 1–2 share question 1, points 6–7 share question 5), each answered in 3 parts on the <a href="../../#/exams/cyber-final/essay">Exams page</a> and in the <a href="cyber-final-note-8-questions.pdf">8-question PDF note</a>.</p>
 <table>
-  <tr><th>#</th><th>Concept</th><th>Type</th><th>Full answer</th><th>Background in these notes</th></tr>
-  <tr><td>1</td><td>An insider stealing or leaking data: how to analyse and investigate</td><td>Technical</td><td><a href="../../#/exams/cyber-final/essay">Exams page, question 1</a></td><td><a href="#mid">Mid-term recap: insider threat</a>, <a href="#evidence">Digital evidence</a>, <a href="#analysis">Analysis</a></td></tr>
-  <tr><td>2</td><td>Digital forensic tools, how to investigate, where to collect evidence, restoring deleted data and from which devices</td><td>Technical</td><td><a href="../../#/exams/cyber-final/essay">Exams page, question 2</a></td><td><a href="#imaging">Imaging &amp; hashing</a>, <a href="#analysis">Analysis</a>, <a href="#tools">Tool cheat sheet</a></td></tr>
-  <tr><td>3</td><td>The whole forensic investigation, evidence sources, deleted data, MAC address and IMEI</td><td>Technical</td><td><a href="../../#/exams/cyber-final/essay">Exams page, question 3</a></td><td><a href="#scene">Crime scene</a>, <a href="#custody">Chain of custody</a>, <a href="#mobile">Mobile forensics</a> (IMEI vs ICCID)</td></tr>
-  <tr><td>4</td><td>Criminological theories applied to a case such as an online scam; the offender's psychology</td><td>Non-technical</td><td><a href="../../#/exams/cyber-final/essay">Exams page, question 4</a></td><td>The new deck <i>Cybercrime and Criminological Theory</i> (under Resources); exam question 10 covers its TFSV section</td></tr>
-  <tr><td>5</td><td>Prosecuting a case (online gambling, pornography…) under the relevant law, focusing on the investigation part</td><td>Non-technical</td><td><a href="../../#/exams/cyber-final/essay">Exams page, question 5</a></td><td>The new deck <i>Cyber Laws and Strategies of BD</i>; exam question 9</td></tr>
-  <tr><td>6</td><td>As IO in a case involving Bangladesh and abroad: organisations to contact, forensic analysis and investigation</td><td>Non-technical</td><td><a href="../../#/exams/cyber-final/essay">Exams page, question 6</a></td><td><a href="#cloud">Cloud forensics</a> (cross-border data)</td></tr>
-  <tr><td>7</td><td>AI and cybercrime investigation: measures after an AI-driven attack</td><td>Technical / non-technical</td><td><a href="../../#/exams/cyber-final/essay">Exams page, question 7</a></td><td><a href="#ai">AI in criminal investigation</a>, <a href="#gov">NIST cycle</a></td></tr>
-  <tr><td>8</td><td>Revise the mid-term questions</td><td>Both</td><td><a href="../../#/exams/cyber-final/essay">Exams page, question 8</a></td><td><a href="#mid">Mid-term recap</a> (now part of the final)</td></tr>
+  <tr><th>#</th><th>Professor's point</th><th>Exam question</th><th>Background in these notes</th></tr>
+  <tr><td>1</td><td>The forensic process: main 5 steps for computer, mobile and cloud forensics</td><td><a href="../../#/exams/cyber-final/essay">Question 1</a></td><td><a href="#scene">Crime scene</a>, <a href="#mobile">Mobile</a>, <a href="#cloud">Cloud</a></td></tr>
+  <tr><td>2</td><td>Exhibit handling: device ON vs OFF, isolation, documentation, preservation to the lab; first responder vs IO</td><td><a href="../../#/exams/cyber-final/essay">Question 1</a></td><td><a href="#scene">First responder &amp; scene</a></td></tr>
+  <tr><td>3</td><td>Cloud case artifacts (timestamps, MAC ID, USB, files, memory dump) in FTK/EnCase; the case studies; establishing an insider leak</td><td><a href="../../#/exams/cyber-final/essay">Question 2</a></td><td><a href="#imaging">Imaging</a>, <a href="#analysis">Analysis</a>, <a href="#tools">Tools</a></td></tr>
+  <tr><td>4</td><td>AI: high-speed big-data analysis, AI-made attacks hard to classify, prediction and threat intelligence</td><td><a href="../../#/exams/cyber-final/essay">Question 3</a></td><td><a href="#ai">AI in criminal investigation</a></td></tr>
+  <tr><td>5</td><td>Locked devices: the forensic challenge, unlocking techniques, process names, tools</td><td><a href="../../#/exams/cyber-final/essay">Question 4</a></td><td><a href="#mobile">Mobile forensics</a></td></tr>
+  <tr><td>6</td><td>Malware, phishing, social engineering: do's and don'ts before and after, at personal level</td><td><a href="../../#/exams/cyber-final/essay">Question 5</a></td><td><a href="#gov">Government cybersecurity</a>, <a href="#mid">Mid-term recap</a></td></tr>
+  <tr><td>7</td><td>Insider threat prevention measures before a problem occurs</td><td><a href="../../#/exams/cyber-final/essay">Question 5</a></td><td><a href="#mid">Mid-term recap: insider threat</a></td></tr>
+  <tr><td>8</td><td>Which theory supports which statement about cybercrime, with justification</td><td><a href="../../#/exams/cyber-final/essay">Question 6</a></td><td>New deck: Cybercrime and Criminological Theory</td></tr>
+  <tr><td>9</td><td>Local and international collaboration: malware in a bank, North Korea (no treaty), crypto</td><td><a href="../../#/exams/cyber-final/essay">Question 7</a></td><td>New deck: Cyber Laws and Strategies of BD (slides 20–25)</td></tr>
+  <tr><td>10</td><td>Cyber laws on online gambling: applicable laws, crypto transactions, local gamblers</td><td><a href="../../#/exams/cyber-final/essay">Question 8</a></td><td>New deck: Cyber Laws and Strategies of BD (slides 4–5, 15–16)</td></tr>
 </table>
-<div class="exam"><b>How to split your answers:</b> technical answers name the device, the tool and the identifier (hash, MAC, IMEI); non-technical answers name the theory and its author, the law and its section, or the organisation and the channel. For the law question, the teacher said to <b>focus on the investigation</b>.</div>
+<div class="exam"><b>How to split your answers:</b> technical answers (questions 1–4) name the device, the tool and the artifact (write blocker, FTK Imager, EnCase, registry USB/MAC, GrayKey); non-technical answers (5–8) name the theory and its author, the law and year (Gambling Prevention Act 2026), or the organisation and channel (Interpol NCB Dhaka, BFIU → Egmont, MLA).</div>
 
 <h2 id="start">1. How to answer scenario questions</h2>
 <p>Every question gives you a short story — a raid, a hacked account, a seized phone — and then asks 2–3 questions about it. The examiner wants to see that you can <b>apply</b> the concepts, not just recite them.</p>
