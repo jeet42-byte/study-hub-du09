@@ -202,8 +202,8 @@ HUB.add(
   {
     course: 'cyber-crime',
     type: 'Notes',
-    title: 'FINAL NOTE — 8 questions from the professor\'s final suggestions (PDF, English + Bangla)',
-    desc: 'Start here. The professor\'s 10 final points as 8 exam questions (10 marks, 3 parts each): forensic process and exhibit handling; artifacts, FTK/EnCase and insider leaks; AI; locked devices; attack and insider prevention; criminological theories; local and international collaboration; online gambling laws. Each question maps to slide numbers, with diagrams and English–Bangla note boxes on every page. 26 pages.',
+    title: 'FINAL NOTE — 8 questions from the professor\'s final suggestions (PDF)',
+    desc: 'Start here. The professor\'s 10 final points as 8 exam questions (10 marks, 3 parts each), written as full exam answers with diagrams to draw. Scenarios follow the slide case studies (insider IP theft, the executive leak, the banking-fraud AI example, Ghost Exodus). Each question maps every part to its slide numbers. 26 pages.',
     file: 'resources/cyber-crime/cyber-final-note-8-questions.pdf',
   },
   {

@@ -126,7 +126,7 @@ HUB.add('notices', {
   course: 'cyber-crime',
   date: '2026-12-02',
   title: 'Cyber Crime final: the professor\'s final suggestions — 8 questions and a PDF note',
-  body: 'The professor gave his final list of 10 points: the forensic process for computer, mobile and cloud; exhibit handling (on/off, isolation, documentation, first responder vs IO); artifacts in FTK/EnCase, case studies and establishing an insider leak; AI for big-data analysis and threat prediction; unlocking locked devices; do\'s and don\'ts for malware, phishing and social engineering; insider-threat prevention; matching statements to criminological theories; local and international collaboration (bank malware, North Korea, crypto); and online gambling laws. The exam bank now has these as 8 questions with 3-part answers mapped to the slides, and a 26-page PDF note (English + Bangla) is under Resources.',
+  body: 'The professor gave his final list of 10 points: the forensic process for computer, mobile and cloud; exhibit handling (on/off, isolation, documentation, first responder vs IO); artifacts in FTK/EnCase, case studies and establishing an insider leak; AI for big-data analysis and threat prediction; unlocking locked devices; do\'s and don\'ts for malware, phishing and social engineering; insider-threat prevention; matching statements to criminological theories; local and international collaboration (bank malware, North Korea, crypto); and online gambling laws. The exam bank now has these as 8 questions with 3-part answers mapped to the slides, and a 26-page PDF note with exam-style answers and diagrams is under Resources.',
   link: '#/exams/cyber-final/essay',
 });
 
