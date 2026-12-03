@@ -5,6 +5,13 @@ HUB.add(
   {
     course: 'research-methods',
     type: 'Notes',
+    title: 'DIAGRAM BOOK — 60 diagrams, charts and tables to draw in the final (PDF)',
+    desc: 'Start here for presentation. All 10 exam questions, 4–8 figures each, in the form that suits the topic: flowcharts for processes, trees for types, matrices and tables for comparisons, bar charts, histograms, dot and box plots for data, causal diagrams for the elaboration model, a timeline for ethics. Each figure says which part (a/b/c) to use it in and how to draw it quickly. Opens with ten layout rules for the exam. 27 pages.',
+    file: 'resources/research-methods/rm-diagrams-for-the-exam.pdf',
+  },
+  {
+    course: 'research-methods',
+    type: 'Notes',
     title: 'End-term notes in plain language — Research Methodology (all chapters)',
     desc: 'The predicted final syllabus with verified page ranges (content analysis now dropped), every chapter explained simply (terms, grounded theory and coding, ethnography, sampling, surveys and questionnaires, central tendency and bivariate percentage tables with worked calculations, research ethics, drafting reports and literature reviews), a comparison sheet, names to remember and exam traps. Printable to PDF.',
     file: 'resources/research-methods/rm-final-notes.html',
