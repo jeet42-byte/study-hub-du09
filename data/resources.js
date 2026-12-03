@@ -5,8 +5,8 @@ HUB.add(
   {
     course: 'research-methods',
     type: 'Notes',
-    title: 'DIAGRAM BOOK — 60 diagrams, charts and tables to draw in the final (PDF)',
-    desc: 'Start here for presentation. All 10 exam questions, 4–8 figures each, in the form that suits the topic: flowcharts for processes, trees for types, matrices and tables for comparisons, bar charts, histograms, dot and box plots for data, causal diagrams for the elaboration model, a timeline for ethics. Each figure says which part (a/b/c) to use it in and how to draw it quickly. Opens with ten layout rules for the exam. 27 pages.',
+    title: 'DIAGRAM BOOK — 61 diagrams, charts and tables to draw in the final (PDF)',
+    desc: 'Start here for presentation. All 10 exam questions, 4–8 figures each, in the form that suits the topic: flowcharts for processes, trees for types, matrices and tables for comparisons, bar charts, histograms, dot and box plots for data, causal diagrams for the elaboration model, a timeline for ethics. Sampling covers the non-probability methods only (convenience, purposive, snowball, quota), as in the syllabus. Each figure says which part (a/b/c) to use it in and how to draw it quickly. Opens with ten layout rules for the exam. 28 pages.',
     file: 'resources/research-methods/rm-diagrams-for-the-exam.pdf',
   },
   {
