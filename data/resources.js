@@ -210,7 +210,7 @@ HUB.add(
     course: 'cyber-crime',
     type: 'Notes',
     title: 'FINAL NOTE — 8 questions from the professor\'s final suggestions (PDF)',
-    desc: 'Start here. The professor\'s 10 final points as 8 exam questions (10 marks, 3 parts each), written as full exam answers with diagrams to draw. Scenarios follow the slide case studies (insider IP theft, the executive leak, the banking-fraud AI example, Ghost Exodus). Each question maps every part to its slide numbers. 26 pages.',
+    desc: 'Start here. The professor\'s 10 final points as 8 exam questions (10 marks, 3 parts each), written as full exam answers with diagrams to draw. Scenarios follow the slide case studies (insider IP theft, the executive leak, the banking-fraud AI example, Ghost Exodus). Each question maps every part to its slide numbers. Question 1(b) sets out the first responder's four jobs from slide 17 (secure, document, record, preserve) with how each is done (slides 18–21, 23, 64). 27 pages.',
     file: 'resources/cyber-crime/cyber-final-note-8-questions.pdf',
   },
   {
