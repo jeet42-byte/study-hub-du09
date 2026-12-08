@@ -16,7 +16,7 @@ HUB.add('courses', {
   title: 'Organized Crime and Corruption',
   subtitle: 'MCCJ 527',
   short: 'OC',
-  textbook: 'Lecture decks: OC-4 Human Trafficking, OC-5 Drug Trafficking, Smuggling (Arms & Gold), OC-7 Counterfeiting',
+  textbook: 'Final syllabus (8 Dec 2026): UNTOC, Gold smuggling, PCN, Counterfeiting, Drug smuggling, Arms trafficking, Human trafficking, Corruption, White-collar crime. Decks: OC-4, OC-5, Smuggling (Arms & Gold), OC-7 PCN, OC-8 Counterfeiting, OC-9 Corruption, UNTOC legal document, Crime Typologies Part 2 (white-collar).',
   color: '#b0452c',
 });
 
