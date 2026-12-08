@@ -312,3 +312,105 @@ HUB.add(
     file: 'resources/cyber-crime/assignment/mccj-525-assignment-guidelines.pdf',
   }
 );
+
+HUB.add(
+  'resources',
+  {
+    course: 'forensic-science',
+    type: 'Syllabus',
+    title: 'Forensic Science final syllabus (8 questions)',
+    desc: 'The 8 final-exam questions shared by Ms. Shampa Yeasmin. 1 page, PDF.',
+    file: 'resources/forensic-science/forensic-final-syllabus.pdf',
+  },
+  {
+    course: 'forensic-science',
+    type: 'Slides',
+    title: 'Digital Forensic — digital evidence, mobile and voice forensics',
+    desc: 'Syllabus Q1 (and Q6 chain of custody). Types and phases of digital forensics, tools, mobile data extraction (logical, physical, file system), seizing digital evidence, voice forensics. 48 pages, PDF.',
+    file: 'resources/forensic-science/slides/digital-forensic.pdf',
+  },
+  {
+    course: 'forensic-science',
+    type: 'Slides',
+    title: 'Fingerprint',
+    desc: 'Syllabus Q2. Ridges and patterns, why fingerprints are unique, types, impressions and development techniques. 50 pages, PDF.',
+    file: 'resources/forensic-science/slides/fingerprint.pdf',
+  },
+  {
+    course: 'forensic-science',
+    type: 'Slides',
+    title: 'AFIS — Automated Fingerprint Identification System',
+    desc: 'Syllabus Q2. What AFIS is, how it works and why it matters, with Bangladesh use. 31 pages, PDF.',
+    file: 'resources/forensic-science/slides/afis.pdf',
+  },
+  {
+    course: 'forensic-science',
+    type: 'Slides',
+    title: 'Fingerprint lifting equipment',
+    desc: 'Syllabus Q2. Powders, brushes, lifting tape and other kit for developing and lifting prints. 25 pages, PDF (mostly pictures).',
+    file: 'resources/forensic-science/slides/fingerprint-lifting-equipment.pdf',
+  },
+  {
+    course: 'forensic-science',
+    type: 'Slides',
+    title: 'Crime scene, evidence and fingerprint collection equipment',
+    desc: 'Syllabus Q3 (and Q6). Types of crime-scene evidence and the tools used to collect it. 77 pages, PDF (mostly pictures, about 9 MB).',
+    file: 'resources/forensic-science/slides/crime-scene-evidence-fingerprint-equipment.pdf',
+  },
+  {
+    course: 'forensic-science',
+    type: 'Slides',
+    title: 'Handwriting and questioned documents',
+    desc: 'Syllabus Q4. Types of questioned documents, characteristics of individual handwriting, disguised writing, and how experts examine documents. 32 pages, PDF.',
+    file: 'resources/forensic-science/slides/handwriting.pdf',
+  },
+  {
+    course: 'forensic-science',
+    type: 'Slides',
+    title: 'Alcohol and its effects on the human body',
+    desc: 'Syllabus Q5. Sources of alcohol, its effects on the body, and types of drugs. 50 pages, PDF.',
+    file: 'resources/forensic-science/slides/alcohol-effects.pdf',
+  },
+  {
+    course: 'forensic-science',
+    type: 'Slides',
+    title: 'Counterfeit currency',
+    desc: 'Syllabus Q7. Security features of banknotes, how government currency is produced, and the elements of counterfeit notes. 52 pages, PDF.',
+    file: 'resources/forensic-science/slides/counterfeit-currency.pdf',
+  },
+  {
+    course: 'forensic-science',
+    type: 'Slides',
+    title: 'DNA forensic',
+    desc: 'Syllabus Q8. What DNA is, its features and double-helix structure, DNA evidence at a crime scene, collection and packaging, and parentage from a DNA profile. 47 pages, PDF.',
+    file: 'resources/forensic-science/slides/dna-forensic.pdf',
+  },
+  {
+    course: 'forensic-science',
+    type: 'Legal document',
+    title: 'The DNA Act, 2014 (Bangla)',
+    desc: 'The Deoxyribonucleic Acid (DNA) Act 2014 of Bangladesh. 12 pages, PDF.',
+    file: 'resources/forensic-science/legal/dna-act-2014-bangla.pdf',
+  },
+  {
+    course: 'forensic-science',
+    type: 'Legal document',
+    title: 'DNA Regulation, October 2018',
+    desc: 'Rules made under the DNA Act 2014. 19 pages, PDF.',
+    file: 'resources/forensic-science/legal/dna-regulation-2018.pdf',
+  },
+  {
+    course: 'forensic-science',
+    type: 'Guideline',
+    title: 'DNA sample collection guideline',
+    desc: 'How to collect and send DNA samples. 2 pages, PDF.',
+    file: 'resources/forensic-science/legal/dna-sample-guideline.pdf',
+  },
+  {
+    course: 'forensic-science',
+    type: 'Form',
+    title: 'Forensic DNA test application form',
+    desc: 'The form used to request a forensic DNA test. 1 page, PDF.',
+    file: 'resources/forensic-science/legal/forensic-dna-application-form.pdf',
+  }
+);
