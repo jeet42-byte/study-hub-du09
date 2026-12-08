@@ -145,6 +145,20 @@ HUB.add('notices', {
 });
 
 HUB.add('notices', {
+  course: 'organized-crime',
+  date: '2026-12-08',
+  title: 'Final syllabus for MCCJ 527 (9 topics)',
+  body: '1. UNTOC  2. Gold smuggling  3. PCN (Political-Criminal Nexus)  4. Counterfeiting  5. Drug smuggling  6. Arms trafficking  7. Human trafficking  8. Corruption  9. White-collar crime. All decks are on the Resources page, including the new OC-7 PCN, OC-9 Corruption and the UNTOC legal document.',
+});
+
+HUB.add('notices', {
+  course: 'forensic-science',
+  date: '2026-12-08',
+  title: 'Final syllabus for Forensic Science (8 questions)',
+  body: '1. Digital and mobile forensics: types, software, phases, data extraction (logical, physical, file system), digital evidence and chain of custody, seizing procedure, voice forensics. 2. Fingerprints: ridges, uniqueness, types, extraction, impressions, AFIS. 3. Forensic science and forensic labs in Bangladesh; crime-scene evidence and collection tools. 4. Questioned documents and handwriting examination. 5. Alcohol, its effects and types of drugs. 6. Chain of custody and crime-scene photography. 7. Banknote security features, currency production and counterfeit elements. 8. DNA: features, double helix, crime-scene DNA evidence, packaging, parentage from a DNA profile.',
+});
+
+HUB.add('notices', {
   course: 'forensic-science',
   date: '2026-10-25',
   title: 'Forensic Science written assignment (20 marks)',
