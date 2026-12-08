@@ -419,6 +419,7 @@
   //   "[layers] Caption" + "Label | note" lines, outermost first        nested layers
   //   "[hub] Caption" + "= centre" + "Label | note" lines               hub and partners
   //   "[tip] text" / "[trap] text" / "[key] text"                       callout box
+  //   "[img] path | caption" lines                                     slide image(s), click to enlarge
   // "**bold**" and "*italic*" work inline, and a short label before " — " in a list item is bolded.
   function inline(text) {
     return U.esc(text)
@@ -522,6 +523,17 @@
   }
 
   // [tip] / [trap] / [key] one-paragraph callouts
+  // Only site-relative image paths under resources/ are allowed.
+  function images(lines) {
+    const figs = lines
+      .map((l) => split2(l.replace(/^\[img\]\s*/, '')))
+      .filter(([src]) => /^resources\/[\w./-]+\.(jpe?g|png|svg|webp)$/i.test(src))
+      .map(
+        ([src, cap]) => `<figure class="slide-img"><a href="${U.esc(src)}" target="_blank" rel="noopener"><img src="${U.esc(src)}" alt="${U.esc(cap || 'Slide image')}" loading="lazy"></a>${cap ? `<figcaption>${inline(cap)}</figcaption>` : ''}</figure>`
+      );
+    return `<div class="slide-imgs${figs.length > 1 ? ' two' : ''}">${figs.join('')}</div>`;
+  }
+
   function callout(lines) {
     const m = lines[0].match(/^\[(tip|trap|key)\]\s*/);
     const label = { tip: 'Exam tip', trap: 'Trap', key: 'Write this line' }[m[1]];
@@ -567,6 +579,7 @@
         if (lines[0].startsWith('[timeline]')) return head + timeline(lines);
         if (lines[0].startsWith('[layers]')) return head + layers(lines);
         if (lines[0].startsWith('[hub]')) return head + hubFig(lines);
+        if (lines[0].startsWith('[img]')) return head + images(lines);
         if (/^\[(tip|trap|key)\]/.test(lines[0])) return head + callout(lines);
         if (lines.every((l) => l.startsWith('|'))) return head + table(lines);
         const whole = asList(lines);
@@ -748,7 +761,7 @@
     body.innerHTML = `
       <div class="card">
         <h2>Exam pattern</h2>
-        <p style="margin:0"><b>${pat.total || 50} marks</b> — answer <b>${k}</b> of <b>${of.join('–')}</b> questions, <b>${pat.each || 10} marks each</b>, every question made of 2–3 parts. ${U.esc(pat.scope || '')}</p>
+        <p style="margin:0">${pat.text ? `<b>${U.esc(pat.text)}</b>` : `<b>${pat.total || 50} marks</b> — answer <b>${k}</b> of <b>${of.join('–')}</b> questions, <b>${pat.each || 10} marks each</b>, every question made of 2–3 parts.`} ${U.esc(pat.scope || '')}</p>
       </div>
       ${syllabusCard(quiz)}
 

@@ -493,3 +493,11 @@ mark.sim.dim[class*='c'] { background: none; box-shadow: none; }
 .callout.trap { border-left-color: var(--bad); background: var(--bad-soft); }
 .callout.key { border-left-color: var(--good); background: var(--good-soft); font-weight: 600; }
 .callout-label { display: block; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.05em; font-weight: 800; margin-bottom: 2px; color: var(--muted); }
+
+/* Slide images inside model answers */
+.slide-imgs { display: grid; gap: 10px; margin: 6px 0 14px; }
+.slide-imgs.two { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.slide-img { margin: 0; border: 1px solid var(--border); border-radius: 10px; overflow: hidden; background: #fff; }
+.slide-img img { display: block; width: 100%; height: auto; }
+.slide-img figcaption { font-size: 0.8rem; color: var(--muted); padding: 6px 10px; background: var(--card, transparent); }
+.slide-imgs:not(.two) .slide-img { max-width: 720px; }
