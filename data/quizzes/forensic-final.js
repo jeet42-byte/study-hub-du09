@@ -3,6 +3,7 @@
 HUB.add('quizzes', {
  "id": "forensic-final",
  "course": "forensic-science",
+ "pdf": "resources/forensic-science/forensic-final-questions.pdf",
  "title": "Final — Forensic Science (teacher's suggestion)",
  "scope": "Final: the teacher's 8-question suggestion (Forensic_Final), set as 7 questions — suggestion Q6 (chain of custody and crime-scene photography) is answered inside question 3 (crime scene, evidence and tools). Every sub-question of the suggestion is a part, in the same order and wording.",
  "format": "Suggestion questions with model answers",

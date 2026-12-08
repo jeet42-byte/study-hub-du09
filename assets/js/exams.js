@@ -73,7 +73,7 @@
         <a href="#/exams" class="muted">← All exams</a>
         <h1 style="margin-top:6px">${U.esc(quiz.title)}</h1>
         <p><span class="chip">${U.esc(course ? course.title : '')}</span> ${U.esc(quiz.scope)}</p>
-        ${quiz.notes ? `<div class="row"><a class="btn small primary" href="${U.esc(quiz.notes)}" target="_blank" rel="noopener">📘 Plain-language study notes</a></div>` : ''}
+        ${quiz.notes || quiz.pdf ? `<div class="row">${quiz.notes ? `<a class="btn small primary" href="${U.esc(quiz.notes)}" target="_blank" rel="noopener">📘 Plain-language study notes</a>` : ''}${quiz.pdf ? `<a class="btn small" href="${U.esc(quiz.pdf)}" download>⬇ Download PDF (all questions &amp; answers)</a>` : ''}</div>` : ''}
       </div>
       <div class="tabs">
         ${tabs
