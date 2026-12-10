@@ -93,6 +93,8 @@ HUB.add(
     date: '2026-12-11T15:00',
     time: '3:00–6:00 pm',
     room: 'Room 704, 6th floor, FSS, DU',
+    note: 'The teacher gave a NEW 8-question suggestion. Read all 8 questions of the Forensic bank — each has detailed answers with slide pictures and diagrams; the full set is also a PDF.',
+    link: '#/exams/forensic-final',
   },
   {
     id: 'comprehensive-final',
@@ -153,9 +155,9 @@ HUB.add('notices', {
 
 HUB.add('notices', {
   course: 'forensic-science',
-  date: '2026-12-08',
-  title: 'Final syllabus for Forensic Science (8 questions)',
-  body: '1. Digital and mobile forensics: types, software, phases, data extraction (logical, physical, file system), digital evidence and chain of custody, seizing procedure, voice forensics. 2. Fingerprints: ridges, uniqueness, types, extraction, impressions, AFIS. 3. Forensic science and forensic labs in Bangladesh; crime-scene evidence and collection tools. 4. Questioned documents and handwriting examination. 5. Alcohol, its effects and types of drugs. 6. Chain of custody and crime-scene photography. 7. Banknote security features, currency production and counterfeit elements. 8. DNA: features, double helix, crime-scene DNA evidence, packaging, parentage from a DNA profile.',
+  date: '2026-12-10',
+  title: 'NEW final suggestion for Forensic Science (8 questions) — replaces the earlier set',
+  body: '1. DNA and DNA profile, structure of DNA (with picture); types of biological evidence and packaging; paternity test from a chart. 2. Alcohol: definition and sources; types of drugs; effects on the brain, liver, heart and kidneys. 3. What forensic science is and its importance; types of crime-scene evidence; forensic labs in Bangladesh; short brief on the DNA lab. 4. Chain of custody and its importance; its 10 steps; patterns of crime-scene photography. 5. Digital evidence and its seizing procedure; digital forensics, its types and software; phases and mobile forensic examination in the lab. 6. Fingerprint and its unique characteristics; types and lifting from a white surface; activities and importance of AFIS. 7. Questioned documents and their types; individual handwriting characteristics and objectives; examination equipment and forensic analysis of forged handwriting. 8. Counterfeit currency and its four key elements; security features of genuine notes; six steps of banknote production. The Exams page and the PDF now follow this new set, with detailed answers, slide pictures and diagrams.',
 });
 
 HUB.add('notices', {

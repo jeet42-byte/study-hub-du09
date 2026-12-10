@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" font-family="Arial, Helvetica, sans-serif">
+<rect width="960" height="600" fill="#fff"/>
+<text x="480" y="34" text-anchor="middle" font-size="24" font-weight="bold" fill="#111">Pattern of crime-scene photography — from wide to close</text>
+<defs><marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b91c1c"/></marker><marker id="ab" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker><marker id="ag" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#047857"/></marker></defs>
+<rect x="70" y="80" width="500" height="420" fill="#f8fafc" stroke="#111" stroke-width="4"/>
+<rect x="270" y="496" width="90" height="8" fill="#fff"/><text x="315" y="524" text-anchor="middle" font-size="14">Entrance (door)</text>
+<text x="320.0" y="70" text-anchor="middle" font-size="15" fill="#555">Top view of the scene (room)</text>
+<rect x="100" y="110" width="130" height="80" fill="#e5e7eb" stroke="#6b7280"/><text x="165" y="155" text-anchor="middle" font-size="13">Bed</text>
+<rect x="450" y="380" width="90" height="60" fill="#e5e7eb" stroke="#6b7280"/><text x="495" y="415" text-anchor="middle" font-size="13">Table</text>
+<ellipse cx="330" cy="280" rx="70" ry="22" fill="none" stroke="#111" stroke-width="2" stroke-dasharray="6 4"/><text x="330" y="285" text-anchor="middle" font-size="13">body</text>
+<polygon points="245,231 257,253 233,253" fill="#facc15" stroke="#111"/><text x="245" y="250" text-anchor="middle" font-size="12" font-weight="bold">1</text>
+<polygon points="415,306 427,328 403,328" fill="#facc15" stroke="#111"/><text x="415" y="325" text-anchor="middle" font-size="12" font-weight="bold">2</text>
+<polygon points="490,356 502,378 478,378" fill="#facc15" stroke="#111"/><text x="490" y="375" text-anchor="middle" font-size="12" font-weight="bold">3</text>
+<rect x="75" y="89" width="26" height="18" rx="3" fill="#b91c1c"/><circle cx="88" cy="98" r="5" fill="#fff"/>
+<line x1="88" y1="98" x2="216" y2="204" stroke="#b91c1c" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="539" y="89" width="26" height="18" rx="3" fill="#b91c1c"/><circle cx="552" cy="98" r="5" fill="#fff"/>
+<line x1="552" y1="98" x2="424" y2="204" stroke="#b91c1c" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="75" y="473" width="26" height="18" rx="3" fill="#b91c1c"/><circle cx="88" cy="482" r="5" fill="#fff"/>
+<line x1="88" y1="482" x2="216" y2="376" stroke="#b91c1c" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="539" y="473" width="26" height="18" rx="3" fill="#b91c1c"/><circle cx="552" cy="482" r="5" fill="#fff"/>
+<line x1="552" y1="482" x2="424" y2="376" stroke="#b91c1c" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="302" y="541" width="26" height="18" rx="3" fill="#b91c1c"/><circle cx="315" cy="550" r="5" fill="#fff"/>
+<line x1="315" y1="550" x2="318" y2="407" stroke="#b91c1c" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="487" y="221" width="26" height="18" rx="3" fill="#1d4ed8"/><circle cx="500" cy="230" r="5" fill="#fff"/>
+<line x1="500" y1="230" x2="430" y2="308" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#ab)"/>
+<rect x="207" y="286" width="26" height="18" rx="3" fill="#047857"/><circle cx="220" cy="295" r="5" fill="#fff"/>
+<line x1="220" y1="287" x2="238" y2="260" stroke="#047857" stroke-width="2.5" marker-end="url(#ag)"/>
+<rect x="256" y="230" width="40" height="7" fill="#111"/><text x="276" y="225" text-anchor="middle" font-size="11">scale</text>
+<rect x="610" y="80" width="320" height="112" rx="10" fill="#fff" stroke="#b91c1c" stroke-width="3"/>
+<text x="626" y="106" font-size="18" font-weight="bold" fill="#b91c1c">1. Overall (establishing)</text>
+<text x="626" y="130" font-size="14" fill="#111">Whole scene from all 4 corners</text>
+<text x="626" y="152" font-size="14" fill="#111">and from the entrance</text>
+<text x="626" y="174" font-size="14" fill="#111">Outside → inside; before anything moves</text>
+<rect x="610" y="210" width="320" height="112" rx="10" fill="#fff" stroke="#1d4ed8" stroke-width="3"/>
+<text x="626" y="236" font-size="18" font-weight="bold" fill="#1d4ed8">2. Mid-range</text>
+<text x="626" y="260" font-size="14" fill="#111">Each item with nearby fixed objects</text>
+<text x="626" y="282" font-size="14" fill="#111">(door, bed, table) to show position</text>
+<text x="626" y="304" font-size="14" fill="#111">Evidence marker visible in frame</text>
+<rect x="610" y="340" width="320" height="112" rx="10" fill="#fff" stroke="#047857" stroke-width="3"/>
+<text x="626" y="366" font-size="18" font-weight="bold" fill="#047857">3. Close-up</text>
+<text x="626" y="390" font-size="14" fill="#111">Item fills the frame</text>
+<text x="626" y="412" font-size="14" fill="#111">First WITHOUT scale, then WITH a</text>
+<text x="626" y="434" font-size="14" fill="#111">photographic scale (EQ slides 43–45)</text>
+<text x="610" y="500" font-size="14" fill="#111">Also: 360° scanning camera and video</text>
+<text x="610" y="520" font-size="14" fill="#111">walk-through (EQ slides 40–41); keep a photo log.</text>
+<text x="480" y="585" text-anchor="middle" font-size="13" fill="#555">Red = overall shots · Blue = mid-range · Green = close-up with scale · Yellow tents = numbered evidence markers</text>
+</svg>
